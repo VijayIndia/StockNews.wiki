@@ -11,6 +11,12 @@ Suggestions by AI:<br>
 &emsp;&emsp;&emsp;&emsp;3)Building a simple trading algorithm using backtesting frameworks like Backtrader or Zipline<br>
 
 
+Machine Learning Models to predict Stock Price:<br>
+&emsp;&emsp;&emsp;&emsp;i)Time Series Analysis - Predicting using historical data to forecast future values<br>
+&emsp;&emsp;&emsp;&emsp;ii)Regression Analysis - Statistical technique to predict variable value based on two or more variables<br>
+&emsp;&emsp;&emsp;&emsp;iii)Neural Networks - Predict by training the model and make predictions on new data<br> 
+&emsp;&emsp;&emsp;&emsp;iv)Deep Learning - Analyze large amounts of data from News article,Social media to identify patterns and trends to predict <br>
+&emsp;&emsp;&emsp;&emsp;v)Reinforcement Learning - Training based on rewards and punishments <br>
 
 
 
