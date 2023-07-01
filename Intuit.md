@@ -1,7 +1,7 @@
 Positives|Negatives
 --|--
-Integrated with OpenAI for Intuit GenOs|
-Intuit MailChimp is trying to incorporate ML to solve Marketing efficient|
+Integrated with OpenAI for Intuit GenOs|From May 2023,TurboTax customers are gonna move to use IRS electronically filing,so expecting 0.75% decline soon because of the Inflation Reduction Act 2022 budget sanction
+Intuit MailChimp is trying to incorporate ML to solve Marketing efficient|2% People filing Taxes inorder to receive Pandemic stimulus check and Tax credits has stopped
 Year-On-Year Revenue and Earnings are increasing|
 
 Companies of Intuit:<br>
