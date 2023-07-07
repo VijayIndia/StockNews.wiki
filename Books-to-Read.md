@@ -9,3 +9,7 @@ Books on Economics:<br>
 &emsp;&emsp;&emsp;&emsp;8.Atomic Habits (James Clear)<br>
 &emsp;&emsp;&emsp;&emsp;9.The Intelligent Investor<br>
 &emsp;&emsp;&emsp;&emsp;10.market wizards by jack swagger<br>
+&emsp;&emsp;&emsp;&emsp;11.One Up On Wall Street by Peter Lynch<br>
+&emsp;&emsp;&emsp;&emsp;12.Beating the Street by Peter Lynch<br>
+&emsp;&emsp;&emsp;&emsp;13.Learn to Earn<br>
+
