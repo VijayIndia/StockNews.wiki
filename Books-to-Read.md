@@ -13,3 +13,5 @@ Books on Economics:<br>
 &emsp;&emsp;&emsp;&emsp;12.Beating the Street by Peter Lynch<br>
 &emsp;&emsp;&emsp;&emsp;13.Learn to Earn<br>
 
+**News Paper:**<br>
+&emsp;&emsp;&emsp;&emsp;Business Standard and Mint(for India)<br>
