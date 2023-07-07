@@ -7,3 +7,5 @@ Books on Economics:<br>
 &emsp;&emsp;&emsp;&emsp;6.Contagious: Why things catch on (Jonah Berger)<br>
 &emsp;&emsp;&emsp;&emsp;7.ArmChair Economist (Steven Landsburg)<br>
 &emsp;&emsp;&emsp;&emsp;8.Atomic Habits (James Clear)<br>
+&emsp;&emsp;&emsp;&emsp;9.The Intelligent Investor<br>
+&emsp;&emsp;&emsp;&emsp;10.market wizards by jack swagger<br>
