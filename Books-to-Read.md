@@ -17,7 +17,8 @@ Books on Economics:<br>
 &emsp;&emsp;&emsp;&emsp;16.Stress Test by Timothy Giffner<br>
 &emsp;&emsp;&emsp;&emsp;17.Essays of Warren buffett<br>
 
-
+Compounding Quality books:<br>
+&emsp;&emsp;&emsp;&emsp;https://www.compoundingquality.net/p/100-great-books-for-life-and-investing?utm_source=%2Fsearch%2Fbooks&utm_medium=reader2<br>
 
 
 **News Paper:**<br>
