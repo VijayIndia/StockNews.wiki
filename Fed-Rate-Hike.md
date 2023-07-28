@@ -1,0 +1,18 @@
+**Fed Rate Hike :**<br>
+     &emsp;&emsp;&emsp;Fed Rate Hike Probability can be watched from this url https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html (This is correctly predicted from 2009)
+
+**Fed Rate vs Core CPI vs Regular CPI graph can be seen here**<br> 
+
+&emsp;&emsp;&emsp;Step 1: Go to https://fred.stlouisfed.org/graph/?g=rocU#0<br>
+&emsp;&emsp;&emsp;Step 2: Edit Graph -> Add Line -> Search for "Federal Funds Effective Rate" and click "Add Data Series"<br>
+&emsp;&emsp;&emsp;Step 3: Select Units to "Percent" and look for the duration between 1986 to current<br>
+
+It looks like this <br>
+
+<img width="1318" alt="Screenshot 2023-07-27 at 9 26 06 PM" src="https://github.com/VijayIndia/StockNews/assets/15185122/dc41133e-df5f-4f70-9e1f-30d101663156">
+
+Fed Rate Hike won't reduce until Fed Rate is higher than Core CPI
+
+Core CPI<br>
+Regular CPI<br>
+Fed Rate <br>
