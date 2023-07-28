@@ -1,0 +1,12 @@
+**Bear Market:**<br>
+
+When Stock Market declines below 20% is called as Bear Market <br>
+
+Percentage decline|Time taken
+--|--
+\>10%|Every 11 Months
+\>15% | Every 2 years
+\>20% | Every 4 years
+\>30% | Every 10 years
+
+![Screenshot 2023-07-28 at 9 53 34 AM](https://github.com/VijayIndia/StockNews/assets/15185122/ecad2d0b-69ff-445b-a721-a029b19e4b10)
