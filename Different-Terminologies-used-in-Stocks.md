@@ -13,4 +13,8 @@ EPS | Earnings Per Share |
 
  
 
+Terminology | Meaning | Usage
+-----|------|----
+CPI| Consumer Price Index| -
+PPI | Producer Price Index| -
 
