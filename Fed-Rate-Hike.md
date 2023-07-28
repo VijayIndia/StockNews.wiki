@@ -11,7 +11,9 @@ It looks like this <br>
 
 <img width="1318" alt="Screenshot 2023-07-27 at 9 26 06 PM" src="https://github.com/VijayIndia/StockNews/assets/15185122/dc41133e-df5f-4f70-9e1f-30d101663156">
 
-Fed Rate Hike won't reduce until Fed Rate is higher than Core CPI & Regular CPI in this chart
+**Till What Fed Rate Hike will happen :**<br>
+&emsp;&emsp;&emsp;i)Fed Rate Hike won't reduce until Fed Rate is higher than Core CPI & Regular CPI in this chart<br>
+&emsp;&emsp;&emsp;ii)Till Inflation is <2%
 
 **Inverted Yield Curve:** <br>
 
