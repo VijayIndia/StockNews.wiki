@@ -18,3 +18,9 @@ It looks like this <br>
 **Inverted Yield Curve:** <br>
 
  &emsp;&emsp;&emsp;In bond Market , bonds which are for 1 month,2 month are providing more interest than the 10 year,5 year bonds 
+
+**Fed Rate Expectations :**<br>
+
+&emsp;&emsp;&emsp;5.6 at the end of 2023<br>
+&emsp;&emsp;&emsp;4.6 at the end of 2024<br>
+&emsp;&emsp;&emsp;3.6 at the end of 2025<br>
