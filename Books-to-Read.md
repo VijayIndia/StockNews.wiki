@@ -1,7 +1,7 @@
 Books on Economics:<br>
-&emsp;&emsp;&emsp;&emsp;1.Wealth of Nations - Adam Smith<br>
+&emsp;&emsp;&emsp;&emsp;1.Wealth of Nations - Adam Smith - (Starting of Economics)<br>
 &emsp;&emsp;&emsp;&emsp;2.An Essay on Economic Theory - Mark Thornton and Richard Cantillon <br>
-&emsp;&emsp;&emsp;&emsp;3.The Alchemy of Finance - by George Soros<br>
+&emsp;&emsp;&emsp;&emsp;3.The Alchemy of Finance - by George Soros (Learn about MacroEconomics)<br>
 &emsp;&emsp;&emsp;&emsp;4.Zero to One (Peter Theil)<br>
 &emsp;&emsp;&emsp;&emsp;5.All Marketers Tell Stories (Seth Godin)<br>
 &emsp;&emsp;&emsp;&emsp;6.Contagious: Why things catch on (Jonah Berger)<br>
