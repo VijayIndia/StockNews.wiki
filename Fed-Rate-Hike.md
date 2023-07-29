@@ -28,7 +28,8 @@ It looks like this <br>
 
 **How Fed Hike controls Inflation rate :**<br> 
 
-&emsp;&emsp;&emsp;i)Home buyers Needed to pay more interest , so they will spend less on Other expenses (like food & gas) -> Core Inflation will come down<br>
+&emsp;&emsp;&emsp;i)Home buyers Needed to pay more interest(For Variable pay interest) , so they will spend less on Other expenses (like food & gas) -> Core Inflation will come down<br>
+&emsp;&emsp;&emsp;ii)Home buyers who have fixed Pay interest like in US, they don't have direct impact whereas they do have indirect impact.Due to new interest rate hikes, New Home buyers won't be likely to buy a new house, so house prices come down, so already brought persons might feel poorer and will spend less on Other Expenses(like food & gas) -> Core Inflation will come down<br> 
 &emsp;&emsp;&emsp;ii)Business Needed to pay more interest , so they will try to take less loan ->So they will fire employees or hire less employees and less bonus -> Job scarcity -> People joining companies with low wages than earlier -> Wage & Employment rate will come down -> Core Inflation will come down<br>
 
 
