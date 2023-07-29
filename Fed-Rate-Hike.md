@@ -24,3 +24,13 @@ It looks like this <br>
 &emsp;&emsp;&emsp;5.6 at the end of 2023<br>
 &emsp;&emsp;&emsp;4.6 at the end of 2024<br>
 &emsp;&emsp;&emsp;3.6 at the end of 2025<br>
+
+
+**How Fed Hike controls Inflation rate :**<br> 
+
+&emsp;&emsp;&emsp;i)Home buyers Needed to pay more interest , so they will spend less on Other expenses (like food & gas) -> Core Inflation will come down<br>
+&emsp;&emsp;&emsp;ii)Business Needed to pay more interest , so they will try to take less loan ->So they will fire employees or hire less employees and less bonus -> Job scarcity -> People joining companies with low wages than earlier -> Wage & Employment rate will come down -> Core Inflation will come down<br>
+
+
+
+
