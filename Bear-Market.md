@@ -10,3 +10,6 @@ Percentage decline|Time taken
 \>30% | Every 10 years
 
 ![Screenshot 2023-07-28 at 9 53 34 AM](https://github.com/VijayIndia/StockNews/assets/15185122/ecad2d0b-69ff-445b-a721-a029b19e4b10)
+
+Reasons for Bear Market :<br>
+1)When US govt debt reaches debt ceiling limit , then US govt will raise the debt ceiling limit , whereas credit rating agency will downgrade the Long term Foreign Currency issuer rating from AAA to AA+.This might create Bear Market <br>
