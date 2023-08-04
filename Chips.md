@@ -10,3 +10,21 @@ Nvidia Sectors|Usage|Current Version
 Nvidia Drive Hyperion | Self Driving cars|Hyperion 8 platform
 
 Nvidia GPU Technology Conference(GTC) happens in March,2023<br>
+
+**News:**<br>
+
+Data Bridge Market Research - said Hardware required for AI will be around $422.55 billion by 2029, which will increase at 44% annual rate<br>
+International Data Corp - estimates that 20% of Total DataCenter capacity is used for AI<br>
+
+**AI DataCenters:**<br>
+CoreWeave - DataCenter startup ,Already has 7 datacenters , and planning to construct 7 by end of this year<br>
+Turner Construction<br>
+Holder Construction<br>
+DPR Construction<br>
+DataBank<br>
+Meta -Plans 3 DataCenters<br>
+
+
+**AI applications:**<br>
+Stability AI's stable diffusion - AI powered Image generator<br> 
+ChatGPT 
