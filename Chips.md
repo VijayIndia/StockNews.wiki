@@ -28,3 +28,8 @@ Meta -Plans 3 DataCenters<br>
 **AI applications:**<br>
 Stability AI's stable diffusion - AI powered Image generator<br> 
 ChatGPT 
+
+**Competitors:**<br>
+Chips|Usage
+--|--
+Google AI chips | Its chips are 1.7 times faster than Nvidia chips and its used for Waymo self driving car and 
