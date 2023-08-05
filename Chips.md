@@ -33,3 +33,10 @@ ChatGPT
 Chips|Usage
 --|--
 Google AI chips | Its chips are 1.7 times faster than Nvidia chips and its used for Waymo self driving car and 
+
+**Other Normal Chip Manufacturing Companies:**<br>
+
+Company Name|Work
+--|--
+Taiwan Semiconductor Manufacturing|--
+Texas Instruments| --
