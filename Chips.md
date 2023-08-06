@@ -38,7 +38,8 @@ Google AI chips | Its chips are 1.7 times faster than Nvidia chips and its used 
 
 Company Name|Work
 --|--
-Taiwan Semiconductor Manufacturing|--
+Taiwan Semiconductor Manufacturing(TSM)|It manufactures GPU chips ordered by Nvidia
+ASML | TSM orders ASML to produce machines required for creating Semiconductors
 Texas Instruments| --
 
 
@@ -60,3 +61,7 @@ Google Cloud | | Nvidia L4 Tensor Core GPU |-| Q1 2023
  &emsp;&emsp;&emsp;&emsp;iv)
 
 NVIDIA DGX™ H100
+
+Nvidia A100, 
+Nvidia A30, 
+Nvidia H100
