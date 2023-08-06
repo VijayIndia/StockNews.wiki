@@ -40,3 +40,23 @@ Company Name|Work
 --|--
 Taiwan Semiconductor Manufacturing|--
 Texas Instruments| --
+
+
+Nvidia Chips | Cloud Provider | Availability |Released
+--|--|--
+ Nvidia L4 Tensor Core GPU | Google Cloud |  |Q1 2023
+
+Cloud Provider | Technology | Nvidia Chips | Availability | Release Date
+---|----|----|---|--
+Oracle Cloud Infrastructure(OCI)| -|Nvidia H100 Tensor Core GPU | Limited | Q1 2023
+AWS | EC2 UltraClusters EC2 P5 instances ,<br> connecting 20,000 H100 GPU's | Nvidia H100 Tensor Core GPU |Upcoming| Q1 2023
+Meta|Grand Teton AI supercomputer | Nvidia H100 Tensor Core GPU | Internal | Q1 2023
+Google Cloud | | Nvidia L4 Tensor Core GPU |-| Q1 2023
+
+**General Partnership:**<br>
+ &emsp;&emsp;&emsp;&emsp;i)ServiceNow<br>
+ &emsp;&emsp;&emsp;&emsp;ii)Medtronic - Medical Devices<br>
+ &emsp;&emsp;&emsp;&emsp;iii)Dell - Project Helix<br>
+ &emsp;&emsp;&emsp;&emsp;iv)
+
+NVIDIA DGX™ H100
