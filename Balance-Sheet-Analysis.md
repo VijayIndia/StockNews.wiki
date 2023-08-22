@@ -8,3 +8,8 @@ Cost Of Revenue - Cost spent on manufacturing Cars
 Operation Income - Last Years Profit 
 
 
+Balance Sheet - What company owns and owes<br>
+Income Statement - How much Money business earned<br>
+Statement of Cash flow - Cash went in & out <br>
+
+
