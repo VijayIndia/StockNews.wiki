@@ -14,7 +14,7 @@ Percentage decline|Time taken
 Reasons for Bear Market :<br>
 1)When US govt debt reaches debt ceiling limit , then US govt will raise the debt ceiling limit , whereas credit rating agency will downgrade the Long term Foreign Currency issuer rating from AAA to AA+.This might create Bear Market (Happened in 2011,S&P went down 8%)<br>
 
-2)When inversion-yield curve occurs, there are chances of recession to come<br> 
+2)When inversion-yield curve occurs, on average within 15 months there are chances of recession to come<br> 
 
 3)September is the Weakest month of year because it doesn't have any quarterly earnings<br>
 
