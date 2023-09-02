@@ -21,6 +21,4 @@ When interest rate goes low:<br>
 When Economy is bad:<br>
     &emsp;&emsp;&emsp;i)Stimulus Check is given, iPhone Sales went up as people used that money to buy iPhones<br>
 
-To know whether more money is floating in the market:<br>
-        &emsp;&emsp;&emsp;For Ex:Nifty 50's P/E ratio is on avg 16, but it can go till 18 , but if its more than that then it will correct itself at some point<br>
 
