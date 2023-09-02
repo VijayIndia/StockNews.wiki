@@ -19,3 +19,8 @@ Reasons for Bear Market :<br>
 3)September is the Weakest month of year because it doesn't have any quarterly earnings<br>
 
 4)When interest rate is raised heavily more than 5%, People can get stable returns in bonds ,so they will pull some money out of stocks and invest in bonds<br>
+
+Recession:<br>
+
+&emsp;&emsp;&emsp;i)2 Quarters or 6months of Economic slowdown is called Recession<br>
+&emsp;&emsp;&emsp;ii)We will know about recession only after we have crossed recession i.e after recession is over<br>
