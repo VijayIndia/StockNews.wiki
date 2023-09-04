@@ -32,8 +32,9 @@ The following provides Analyst reports<br>
 
 i)Morning star <br>
 ii)Yahoo Finance - Morning Start and Argus<br>
-iii)Mergent <br>
+iii)Mergent (Only for Academic purpose)<br>
 
 AlphaResearch or Atom.finance - 10-K,10-Q,Transcripts<br>
+Vickers Insider Trades
 
 
