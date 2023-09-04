@@ -24,3 +24,20 @@ Recession:<br>
 
 &emsp;&emsp;&emsp;i)2 Quarters or 6months of Economic slowdown is called Recession<br>
 &emsp;&emsp;&emsp;ii)We will know about recession only after we have crossed recession i.e after recession is over<br>
+
+**Different Economic Indicators to Watch :**<br>
+
+If count of below indicators count is negative then the economy is in bad situation<br>
+
+|Economic Indicators|Explanation|Expected Range|
+|-----|---|--|
+|Inflation||Inflation should be lesser than 4%(Need to Update)<br>|
+|Wages(Inflation vs Wage Growth)|Inflation-> Increase in price of goods<br> Wage Growth -> Increase in Salary<br>If wage growth is more or equal to Inflation, then there is nothing to worry ,if there is an inverse then there is a problem<br>|Wage Growth rate > Inflation rate <br>Wage Growth rate > 3.6 (Avg Wage growth rate from 1999) |
+|Rates|US Home Mortgage 30 Year Fixed Avg|Current US Home Mortgage 30 Year Fixed Rate < Avg US Home Mortgage 30 Year Fixed Rate|
+|Housing|||
+|Jobs|||
+|Debt|||
+|Manufacturing|||
+|Consumer Confidence|||
+|Yield Curve|||
+
