@@ -2,8 +2,8 @@ Welcome to the StockNews wiki!
 
 In US,
  
-Short Term Capital Gain : 22% (<1 year)<br>
-Long Term Capital Gain : 15% (>1 year)<br>
+Short Term Capital Gain Tax: 22% (<1 year)<br>
+Long Term Capital Gain Tax : 15% (>1 year)<br>
 
 Futures expire on Every third friday on every third Month(not financial year, regular year) <br>
 &emsp;&emsp;&emsp;Mar 17,2023(1st 3rd Friday)<br>
@@ -23,3 +23,5 @@ When Economy is bad:<br>
 
 Magnificient 5 Indian stocks <br>
     &emsp;&emsp;&emsp;Infosys,Reliance,HDFC,TCS,ITC<br>
+
+Avg P/E ratio of S&P 500 is 18<br>
