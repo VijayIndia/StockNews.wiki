@@ -25,3 +25,6 @@ Compounding Quality books:<br>
 **News Paper:**<br>
 &emsp;&emsp;&emsp;&emsp;Business Standard and Mint(for India)<br>
 Margin of Safety<br>
+
+**Courses:**<br>
+&emsp;&emsp;&emsp;&emsp;Investopedia Academy (https://academy.investopedia.com/collections/investing-courses-catalog):<br>
