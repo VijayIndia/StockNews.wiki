@@ -16,6 +16,7 @@ Books on Economics:<br>
 &emsp;&emsp;&emsp;&emsp;15.Common Stocks and Uncommon Profits Philip Fisher<br>
 &emsp;&emsp;&emsp;&emsp;16.Stress Test by Timothy Giffner<br>
 &emsp;&emsp;&emsp;&emsp;17.Essays of Warren buffett<br>
+&emsp;&emsp;&emsp;&emsp;18.Warren Buffett and the Interpretation of Financial Statements: The Search for the Company with a Durable Competitive<br>
 
 Compounding Quality books:<br>
 &emsp;&emsp;&emsp;&emsp;https://www.compoundingquality.net/p/100-great-books-for-life-and-investing?utm_source=%2Fsearch%2Fbooks&utm_medium=reader2<br>
