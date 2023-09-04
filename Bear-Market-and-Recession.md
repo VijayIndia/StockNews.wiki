@@ -34,10 +34,10 @@ If count of below indicators count is negative then the economy is in bad situat
 |Inflation||Inflation should be lesser than 4%(Need to Update)<br>|
 |Wages(Inflation vs Wage Growth)|Inflation-> Increase in price of goods<br> Wage Growth -> Increase in Salary<br>If wage growth is more or equal to Inflation, then there is nothing to worry ,if there is an inverse then there is a problem<br>|Wage Growth rate > Inflation rate <br>Wage Growth rate > 3.6 (Avg Wage growth rate from 1999) |
 |Rates|US Home Mortgage 30 Year Fixed Avg|Current US Home Mortgage 30 Year Fixed Rate < Avg US Home Mortgage 30 Year Fixed Rate|
-|Housing|||
-|Jobs|||
-|Debt|||
-|Manufacturing|||
-|Consumer Confidence|||
-|Yield Curve|||
+|Housing|i)Avg Price of Existing Home sales<br>ii)Starting price of houses being built<br>|Avg Price of Existing Home sales & Starting price of houses being built if it got reduced largely then its a bad sign <br> If mortgage rates are increased very high and if price is not reduced yet then atleast it will take some more time and at some point time it will get reduced|
+|Jobs||Unemployment rate < Avg Unemployment rate|
+|Household Debt vs GDP|Household Debt comparison to GDP<br> Household Debt & Credit Balance<br>|i)Household Debt comparison to GDP should be ok if they are in both range<br> ii)Household Debt & Credit Card Balance should be decreasing<br> (This needed to be analyzed and updated in detail)|
+|Manufacturing|ISM Manufacturing Index|If its above 50 , its Positive growth,<br> whereas if its less than 50, then its negative growth<br>|
+|Consumer Confidence|Consumer Spends then economy flourishes <br>whereas when Consumer doesn't spend then economy struggles, it goes down|It should be better than Avg Consumer Confidence<br>|
+|Yield Curve|i)if Short term yield is lesser than Long term yield is yield Curve<br>ii)If Short term yield is greater than Long term yield then its called Inverted Yield curve<br>|if its an Inverted yield curve then its a negative sign to the economy|
 
