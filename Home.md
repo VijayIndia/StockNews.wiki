@@ -25,3 +25,13 @@ Magnificient 5 Indian stocks <br>
     &emsp;&emsp;&emsp;Infosys,Reliance,HDFC,TCS,ITC<br>
 
 Avg P/E ratio of S&P 500 is 18<br>
+
+Analyst Reports:<br>
+
+The following provides Analyst reports<br>
+
+i)Morning star <br>
+ii)Yahoo Finance - Morning Start and Argus<br>
+iii)
+
+AlphaResearch - 10-K,10-Q,Transcripts<br>
