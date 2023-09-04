@@ -28,3 +28,6 @@ Margin of Safety<br>
 
 **Courses:**<br>
 &emsp;&emsp;&emsp;&emsp;Investopedia Academy (https://academy.investopedia.com/collections/investing-courses-catalog):<br>
+
+**Analyst Report:**<br>
+&emsp;&emsp;&emsp;&emsp;Inorder to find Analyst report for a specific stock Search the following in google "company/industry + equity research filetype:pdf"
