@@ -1,1 +1,1 @@
-i)Kelly Criterion for Investing Money<br>
+i)Kelly Criterion for Asset Allocation<br>
