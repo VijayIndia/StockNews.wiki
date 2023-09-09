@@ -7,12 +7,12 @@ Books on Economics:<br>
 &emsp;&emsp;&emsp;&emsp;6.Contagious: Why things catch on (Jonah Berger)<br>
 &emsp;&emsp;&emsp;&emsp;7.ArmChair Economist (Steven Landsburg)<br>
 &emsp;&emsp;&emsp;&emsp;8.Atomic Habits (James Clear)<br>
-&emsp;&emsp;&emsp;&emsp;9.The Intelligent Investor by Benjamin Graham<br>
+&emsp;&emsp;&emsp;&emsp;9.The Intelligent Investor by Benjamin Graham - AS<br>
 &emsp;&emsp;&emsp;&emsp;10.market wizards by jack swagger<br>
 &emsp;&emsp;&emsp;&emsp;11.One Up On Wall Street by Peter Lynch - AS <br>
 &emsp;&emsp;&emsp;&emsp;12.Beating the Street by Peter Lynch<br>
 &emsp;&emsp;&emsp;&emsp;13.Learn to Earn<br>
-&emsp;&emsp;&emsp;&emsp;14.Security Analysis by Benjamin Graham<br>
+&emsp;&emsp;&emsp;&emsp;14.Security Analysis by Benjamin Graham and Dodd - AS<br>
 &emsp;&emsp;&emsp;&emsp;15.Common Stocks and Uncommon Profits Philip Fisher<br>
 &emsp;&emsp;&emsp;&emsp;16.Stress Test by Timothy Giffner<br>
 &emsp;&emsp;&emsp;&emsp;17.Essays of Warren buffett<br>
@@ -32,3 +32,15 @@ Margin of Safety<br>
 
 **Analyst Report:**<br>
 &emsp;&emsp;&emsp;&emsp;Inorder to find Analyst report for a specific stock Search the following in google "company/industry + equity research filetype:pdf"
+
+
+**Value Investing Influential People:**<br>
+
+i)Philp Fischer<br>
+ii)Benjamin Graham<br>
+iii)Warren Buffet<br>
+iv)Carret<br>
+v)Peter Lynch<br>
+vi)Fredrich Von Hayek<br>
+vii)Richard Cantillon of 17th Century <br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;- a)Missipi bubble both profit Selling and Shorting<br> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;- b)Essay he wrote on how markets are organized .There is a Scholarly biography written by Scottish Professor<br>
+viii)Adam Smith 
