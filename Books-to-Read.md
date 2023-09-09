@@ -1,7 +1,7 @@
 Books on Economics:<br>
 &emsp;&emsp;&emsp;&emsp;1.Wealth of Nations - Adam Smith - (Starting of Economics)<br>
 &emsp;&emsp;&emsp;&emsp;2.An Essay on Economic Theory - Mark Thornton and Richard Cantillon <br>
-&emsp;&emsp;&emsp;&emsp;3.The Alchemy of Finance - by George Soros (Learn about MacroEconomics)<br>
+&emsp;&emsp;&emsp;&emsp;3.The Alchemy of Finance - by George Soros (Learn about MacroEconomics) -AS<br>
 &emsp;&emsp;&emsp;&emsp;4.Zero to One (Peter Theil)<br>
 &emsp;&emsp;&emsp;&emsp;5.All Marketers Tell Stories (Seth Godin)<br>
 &emsp;&emsp;&emsp;&emsp;6.Contagious: Why things catch on (Jonah Berger)<br>
@@ -9,7 +9,7 @@ Books on Economics:<br>
 &emsp;&emsp;&emsp;&emsp;8.Atomic Habits (James Clear)<br>
 &emsp;&emsp;&emsp;&emsp;9.The Intelligent Investor by Benjamin Graham<br>
 &emsp;&emsp;&emsp;&emsp;10.market wizards by jack swagger<br>
-&emsp;&emsp;&emsp;&emsp;11.One Up On Wall Street by Peter Lynch<br>
+&emsp;&emsp;&emsp;&emsp;11.One Up On Wall Street by Peter Lynch - AS <br>
 &emsp;&emsp;&emsp;&emsp;12.Beating the Street by Peter Lynch<br>
 &emsp;&emsp;&emsp;&emsp;13.Learn to Earn<br>
 &emsp;&emsp;&emsp;&emsp;14.Security Analysis by Benjamin Graham<br>
@@ -17,6 +17,7 @@ Books on Economics:<br>
 &emsp;&emsp;&emsp;&emsp;16.Stress Test by Timothy Giffner<br>
 &emsp;&emsp;&emsp;&emsp;17.Essays of Warren buffett<br>
 &emsp;&emsp;&emsp;&emsp;18.Warren Buffett and the Interpretation of Financial Statements: The Search for the Company with a Durable Competitive<br>
+&emsp;&emsp;&emsp;&emsp;19.Beating the Street<br>
 
 Compounding Quality books:<br>
 &emsp;&emsp;&emsp;&emsp;https://www.compoundingquality.net/p/100-great-books-for-life-and-investing?utm_source=%2Fsearch%2Fbooks&utm_medium=reader2<br>
