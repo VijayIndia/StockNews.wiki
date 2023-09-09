@@ -37,4 +37,7 @@ iii)Mergent (Only for Academic purpose)<br>
 AlphaResearch or Atom.finance - 10-K,10-Q,Transcripts<br>
 Vickers Insider Trades
 
+Suggestions from AS:<br>
+  &emsp;&emsp;&emsp;i)Liquidity and Self-discipline are the two pillars of a stock portfolio<br>
+ &emsp;&emsp;&emsp;ii)Buy Small quantity of stocks of companies which is available for long term which is not affected by economic cycles booms and bust<br>
 
