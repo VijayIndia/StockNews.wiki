@@ -1,0 +1,1 @@
+i)S&P 500 Index rebalances third Friday at the end of Each Calendar year<br>
