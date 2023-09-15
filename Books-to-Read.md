@@ -18,6 +18,11 @@ Books on Economics:<br>
 &emsp;&emsp;&emsp;&emsp;17.Essays of Warren buffett<br>
 &emsp;&emsp;&emsp;&emsp;18.Warren Buffett and the Interpretation of Financial Statements: The Search for the Company with a Durable Competitive<br>
 &emsp;&emsp;&emsp;&emsp;19.Beating the Street<br>
+&emsp;&emsp;&emsp;&emsp;20.Conservative investors sleep well(SS)<br>
+&emsp;&emsp;&emsp;&emsp;21.The Psychology of Money - Morgan Housel(SS)<br>
+&emsp;&emsp;&emsp;&emsp;22.How Buffett does it Pardoe(SS)<br>
+&emsp;&emsp;&emsp;&emsp;23.The zurich Axioms - Max Gunther(SS)<br>
+&emsp;&emsp;&emsp;&emsp;24.The interpretation of financial statements benjamin graham (SS)<br>
 
 Compounding Quality books:<br>
 &emsp;&emsp;&emsp;&emsp;https://www.compoundingquality.net/p/100-great-books-for-life-and-investing?utm_source=%2Fsearch%2Fbooks&utm_medium=reader2<br>
