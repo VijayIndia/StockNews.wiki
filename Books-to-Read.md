@@ -23,6 +23,10 @@ Books on Economics:<br>
 &emsp;&emsp;&emsp;&emsp;22.How Buffett does it Pardoe(SS)<br>
 &emsp;&emsp;&emsp;&emsp;23.The zurich Axioms - Max Gunther(SS)<br>
 &emsp;&emsp;&emsp;&emsp;24.The interpretation of financial statements benjamin graham (SS)<br>
+&emsp;&emsp;&emsp;&emsp;25.Coffee Can investing by Saurabh Mukherjea<br>
+&emsp;&emsp;&emsp;&emsp;26.The Unusual Billionaires<br>
+&emsp;&emsp;&emsp;&emsp;27.Diamonds in the dust<br>
+&emsp;&emsp;&emsp;28.Of Long term value - Bharat Shah<br>
 
 Compounding Quality books:<br>
 &emsp;&emsp;&emsp;&emsp;https://www.compoundingquality.net/p/100-great-books-for-life-and-investing?utm_source=%2Fsearch%2Fbooks&utm_medium=reader2<br>
