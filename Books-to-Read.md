@@ -28,7 +28,8 @@ Books on Economics:<br>
 &emsp;&emsp;&emsp;&emsp;27.Diamonds in the dust<br>
 &emsp;&emsp;&emsp;&emsp;28.Of Long term value - Bharat Shah<br>
 &emsp;&emsp;&emsp;&emsp;29.Financial Shenanigans<br>
-&emsp;&emsp;&emsp;&emsp;30.The Most Important Thing - Howard Marks<br>
+&emsp;&emsp;&emsp;&emsp;30.The Most Important Thing - Howard Marks(AS)<br>
+&emsp;&emsp;&emsp;&emsp;31.Common Stocks Uncommon Profits(AS)<br>
 
 Compounding Quality books:<br>
 &emsp;&emsp;&emsp;&emsp;https://www.compoundingquality.net/p/100-great-books-for-life-and-investing?utm_source=%2Fsearch%2Fbooks&utm_medium=reader2<br>
