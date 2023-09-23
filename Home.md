@@ -5,6 +5,7 @@ In US,
 Short Term Capital Gain Tax: 22% (<1 year)<br>
 Long Term Capital Gain Tax : 15% (>1 year)<br>
 
+
 Futures expire on Every third friday on every third Month(not financial year, regular year) <br>
 &emsp;&emsp;&emsp;Mar 17,2023(1st 3rd Friday)<br>
 &emsp;&emsp;&emsp;June 16,2023(2nd 3rd Friday)<br>
