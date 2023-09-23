@@ -1,2 +1,0 @@
-i)When inflation is too high, then investing in land is a better idea, whereas when interest rate is high and inflation is low , land rate won't get much appreciated<br>
-ii)Return On Capital is very less<br>
