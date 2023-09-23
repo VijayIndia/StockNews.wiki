@@ -1,5 +1,22 @@
-# Fundamentals :
+# Fundamentals Terminologies:
 
+|Terminologies|Meaning|
+|--|--|
+|Total Revenue|EBITA(or Top-line growth)|
+|Operation Expense|Spending|
+|Net Income|Total Profit they have from all the years|
+|Operation Income|Last Years Profit|
+|Cost of Revenue|Cost spent on Manufacturing things|
+
+# 3 Most Important Things:
+
+|Important Things|Meaning|
+|--|--|
+|Balance Sheet | What company owns and owes|
+|Income Statement | How much Money business earned|
+|Statement of Cash flow | Cash went in & out|
+
+# Resources :
 |Materials|Available sources|
 |--|--|
 |10-K,10-Q|AlphaResearch or Atom.finance|
