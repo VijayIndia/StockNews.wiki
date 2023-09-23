@@ -31,3 +31,5 @@
 |Yahoo Finance - Morning Start and Argus|AI generated|
 |Mergent (Only for Academic purpose)|Only available to Students|
 |Bloomberg Terminal|Very Expensive|
+
+&emsp;&emsp;&emsp;&emsp;Inorder to find Analyst report for a specific stock Search the following in google "company/industry + equity research filetype:pdf" or for India we will get it in 'trendlyne'
