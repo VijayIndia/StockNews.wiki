@@ -1,6 +1,6 @@
 # **Netflix:**<br>
 
-## How Interest Rate Affects the Number of Users :
+## How Interest Rate Affects the Number of Subscribed Users :
 
 &emsp;Reasons to increase the Number of Users:<br>
 &emsp;&emsp;&emsp;i)When interest rates are low, they will get lot of debt and spending to acquire the market, by buying movies and giving offers  <br>
@@ -15,6 +15,8 @@ According to Aswath for Netflix , <br>
 &emsp;&emsp;&emsp;Total Revenue = Number of Subscribers * Subscription Amount
 
 # Spotify:
-Even though Monthly Active Users are increasing, Gross Margin is not increasing 
+
+As spotify is free, its dependent on Revenue = Ad Revenue + (Number of Subscribed Users - Number of Non-Subscibed Users)<br>
+Even though Monthly Active Users are increasing, Gross Margin is not increasing <br><br>
 ![Spotify_Monthly_Active_Users](https://github.com/VijayIndia/StockNews/assets/15185122/5ef6b553-661b-4e66-af4d-d1480a3c1da0)
 ![Spotify_Gross_Margin](https://github.com/VijayIndia/StockNews/assets/15185122/6c6f7804-921b-4590-8088-56109b8788e2)
