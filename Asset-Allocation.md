@@ -1,1 +1,0 @@
-i)Kelly Criterion for Asset Allocation<br>
