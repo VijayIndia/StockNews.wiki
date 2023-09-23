@@ -7,6 +7,12 @@
 |Q3|Apr,May,Jun|
 |Q4|July,Aug,Sep|
 
+# Index Rebalancing:
+
+|Index Name|Rebalancing date|
+|--|--|
+|S&P 500 Index|3rd Friday at end of Calendar year(not financial year)|
+
 # Futures expiry:
 Futures expire on Every third friday on every third Month(not financial year, regular year)
 Third Friday |Example Date
