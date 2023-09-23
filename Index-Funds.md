@@ -1,4 +1,12 @@
-**Don't buy Mutual Funds:**<br>
+# Average Index P/E ration:
+
+|Index Name|Avg P/E ratio|
+|--|--|
+|S&P Index|18|
+|QQQ(Nasdaq 100)||
+|Nasdaq composite||
+
+# Don't buy Mutual Funds:
 
 i)If a Mutual fund is providing higher returns,<br> 
            &emsp;&emsp;&emsp;&emsp;a)Then other mutual fund companies will copy their strategy<br> 
@@ -6,7 +14,7 @@ i)If a Mutual fund is providing higher returns,<br>
 ii)Their Expense ratio will be 1-2%,<br>
            &emsp;&emsp;&emsp;&emsp;a)Which means, we needed to pay 20% out of commissions<br> 
 
-**Buy Index funds:**<br>
+# Buy Index funds:
 
 i)Buy Index funds<br> 
      &emsp;&emsp;&emsp;&emsp;i)During dips , so we can easily make 12% returns<br>
