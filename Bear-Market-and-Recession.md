@@ -1,3 +1,30 @@
+# Business Cycle:
+
+&emsp;&emsp;&emsp;i)Expanison - Growth Phase<br>
+&emsp;&emsp;&emsp;ii)Recession/Contract - Negative Phase<br>
+&emsp;&emsp;&emsp;iii)Trough - Recovery phase from Recession<br>
+
+<img width="724" alt="BusinessCycle" src="https://github.com/VijayIndia/StockNews/assets/15185122/f194cc3f-e187-402d-b933-8ce9ee556185">
+
+
+# GDP (Gross Domestic Product):
+
+To Measure Expansion & Recession in a business cycle , we measure it using GDP<br>
+
+It can be measured in any of these 3 places
+
+&emsp;&emsp;&emsp;i)Measure at Production<br>
+&emsp;&emsp;&emsp;ii)Measure at Consumption - In US they measure using Consumption<br>
+&emsp;&emsp;&emsp;iii)Measure as Income<br>
+
+
+|GDP = Business Investments + Govt Spending + Consumer Spending + Net Exports<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;where Net Exports = Export-Import // In US, Net Exports is always negative , as Import is more than Export<br>|
+|---|
+
+During Expansion period , GDP growth is positive , whereas during recession period , GDP growth is negative <br>
+On Average GDP growth is around 2-3% in US<br>
+
+
 # Bear Market :
 
 When Stock Market declines below 20% is called as Bear Market <br>
@@ -11,7 +38,7 @@ Percentage decline|Time taken
 
 ![Screenshot 2023-07-28 at 9 53 34 AM](https://github.com/VijayIndia/StockNews/assets/15185122/ecad2d0b-69ff-445b-a721-a029b19e4b10)
 
-# Reasons for Bear Market :
+# Factors Contributing to Bear Market :
 
 1)When US govt debt reaches debt ceiling limit , then US govt will raise the debt ceiling limit , whereas credit rating agency will downgrade the Long term Foreign Currency issuer rating from AAA to AA+.This might create Bear Market (Happened in 2011,S&P went down 8%)<br>
 
@@ -23,8 +50,11 @@ Percentage decline|Time taken
 
 # Recession:
 
-&emsp;&emsp;&emsp;i)2 Quarters or 6months of Economic slowdown is called Recession<br>
+&emsp;&emsp;&emsp;i)2 Quarters or 6months of Economic slowdown(GDP growth) is called Recession<br>
 &emsp;&emsp;&emsp;ii)We will know about recession only after we have crossed recession i.e after recession is over<br>
+&emsp;&emsp;&emsp;iii)Consumer Spending is becoming less then that also contributes to recession
+
+
 
 # Different Economic Indicators to Watch :
 
