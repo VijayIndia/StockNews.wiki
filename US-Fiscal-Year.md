@@ -1,4 +1,8 @@
-Oct,Nov,Dec - Q1<br>
-Jan,Feb,Mar - Q2<br>
-Apr,May,Jun - Q3<br>
-July,Aug,Sep - Q4<br>
+# US Fiscal Year:
+
+|Quarters|Months|
+|--|--|
+|Q1|Oct,Nov,Dec|
+|Q2|Jan,Feb,Mar|
+|Q3|Apr,May,Jun|
+|Q4|July,Aug,Sep|
