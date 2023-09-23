@@ -9,6 +9,10 @@
 &emsp;&emsp;&emsp;i)When interest rates goes high, they won't get debt and try to give offers or buy more movies, so their users will go down.<br>
 &emsp;&emsp;&emsp;ii)Netflix doesn't have other sources of income, whereas competitors like Disney ,Amazon has other sources of income to capture the market.<br>
 
+# How Number of Users contribute to Revenuw :
+
+According to Aswath for Netflix , <br>
+&emsp;&emsp;&emsp;Total Revenue = Number of Subscribers * Subscription Amount
 
 # Spotify:
 Even though Monthly Active Users are increasing, Gross Margin is not increasing 
