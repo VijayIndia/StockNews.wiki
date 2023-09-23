@@ -1,14 +1,15 @@
-**Business Cycle:**<br>
+# Business Cycle:
 
-Expanison - Growth Phase<br>
-Recession/Contract - Negative Phase<br>
-Trough - Recovery phase from Recession<br>
+&emsp;&emsp;&emsp;i)Expanison - Growth Phase<br>
+&emsp;&emsp;&emsp;ii)Recession/Contract - Negative Phase<br>
+&emsp;&emsp;&emsp;iii)Trough - Recovery phase from Recession<br>
 
 <img width="724" alt="BusinessCycle" src="https://github.com/VijayIndia/StockNews/assets/15185122/f194cc3f-e187-402d-b933-8ce9ee556185">
 
-To Measure Expansion & Recession in a business cycle , we measure it using GDP<br>
 
-**GDP (Gross Domestic Product):**<br>
+# GDP (Gross Domestic Product):
+
+To Measure Expansion & Recession in a business cycle , we measure it using GDP<br>
 
 It can be measured in any of these 3 places
 
@@ -22,7 +23,10 @@ It can be measured in any of these 3 places
 
 During Expansion period , GDP growth is positive , whereas during recession period , GDP growth is negative <br>
 On Average GDP growth is around 2-3% in US<br>
-If we have 2 continuous quarters GDP growth is negative then we call it as recession<br> 
-Consumer Spending is becoming less then that also contributes to recession<br>
+
+# Factors Contributing to Recession:
+
+i)If we have 2 continuous quarters GDP growth is negative then we call it as recession<br> 
+ii)Consumer Spending is becoming less then that also contributes to recession<br>
 
 
