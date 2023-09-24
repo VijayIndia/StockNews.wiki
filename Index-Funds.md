@@ -21,6 +21,11 @@ i)Buy Index funds<br>
 ii)Buy always Direct funds<br> 
      &emsp;&emsp;&emsp;&emsp;i)Regular(through different broker) vs Direct(Directly by the company itself), so always buy Direct Mutual funds,(It will be available in Groww or Robinhood)<br> 
 
+# Types of Index Funds:
+
+&emsp;&emsp;&emsp;i)Market Weighted Index Mutual Fund<br>
+&emsp;&emsp;&emsp;ii)Equal Weighted Index Mutual Fund<br>
+
 # Index variations by Cap:
 
 Nifty Index|Rank|
