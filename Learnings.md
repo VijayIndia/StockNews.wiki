@@ -6,6 +6,7 @@
 
 # Seth Klarman Learnings:
 &emsp;&emsp;&emsp;i)Matching the Market returns is the best, instead if tried to outperform market will incur high transaction costs and taxes inturn make them underperform<br> 
+&emsp;&emsp;&emsp;ii)Market participants justify buying Overvalued Securities and make lot of money,and explain to us why this time is different from anything that came before,We needed to remember that its gonna be only for short term so we needed to stay away from that stock<br> 
 
 
 # Asset Location:
