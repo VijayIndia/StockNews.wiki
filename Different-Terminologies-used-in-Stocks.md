@@ -19,8 +19,15 @@ CPI| Consumer Price Index| -
 PPI | Producer Price Index| -
 
 
-**General Terminologies:**<br>
+# General Terminologies:
+
 Terminology | Meaning
 ---|--
 |Fiat Currency|Printing Dollars more than equivalent Gold
 
+# Call vs Put Option:
+
+Call option| Put option
+--|-- 
+Its used for buying a stock |Its used for selling a stock 
+Its used when price is going to increase | Its used when price is going to decrease
