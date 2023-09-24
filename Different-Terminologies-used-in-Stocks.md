@@ -29,5 +29,5 @@ Terminology | Meaning
 
 Call option| Put option
 --|-- 
-Its used for buying a stock |Its used for selling a stock 
+Locked-in price to buy a stock |Locked-in price to sell a stock 
 Its used when price is going to increase | Its used when price is going to decrease
