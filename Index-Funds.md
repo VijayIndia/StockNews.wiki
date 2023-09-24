@@ -33,3 +33,4 @@ Nifty Index|Rank|
 Large Cap |1 to 100|
 Mid Cap |101 to 250|
 Small Cap|> 250|
+Small and Medium Enterprises ||
