@@ -31,3 +31,4 @@ Call option| Put option
 --|-- 
 Locked-in price to buy a stock |Locked-in price to sell a stock 
 Its used when price is going to increase | Its used when price is going to decrease
+Ex: Buy Now-> Sell Later | Ex: Sell Now -> Buy Later
