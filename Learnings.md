@@ -5,7 +5,8 @@
 &emsp;&emsp;&emsp;iv)Stock Market Indices are used to capture the Overall performance of Equity Market<br>
 
 # Seth Klarman Learnings:
-&emsp;&emsp;&emsp;i)Matching the Market returns is the best, instead if tried to outperform market will incur high transaction costs and taxes.<br>  
+&emsp;&emsp;&emsp;i)Matching the Market returns is the best, instead if tried to outperform market will incur high transaction costs and taxes inturn make them underperform<br> 
+
 
 # Asset Location:
 
