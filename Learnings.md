@@ -3,6 +3,7 @@
  &emsp;&emsp;&emsp;ii)Buy Small quantity of stocks of companies which is available for long term which is not affected by economic cycles booms and bust<br>
 &emsp;&emsp;&emsp;iii)Debt & Leverage are the greatest destroyers of value<br>
 &emsp;&emsp;&emsp;iv)Stock Market Indices are used to capture the Overall performance of Equity Market<br>
+&emsp;&emsp;&emsp;v)Don't buy shares from Countries which are closed, because they may close doors at any unexpected time and crash Ex: China,Russia<br>
 
 # Seth Klarman Learnings:
 &emsp;&emsp;&emsp;i)Matching the Market returns is the best, instead if tried to outperform market will incur high transaction costs and taxes inturn make them underperform<br> 
