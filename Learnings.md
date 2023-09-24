@@ -4,6 +4,9 @@
 &emsp;&emsp;&emsp;iii)Debt & Leverage are the greatest destroyers of value<br>
 &emsp;&emsp;&emsp;iv)Stock Market Indices are used to capture the Overall performance of Equity Market<br>
 
+# Seth Klarman Learnings:
+&emsp;&emsp;&emsp;i)Matching the Market returns is the best, instead if tried to outperform market will incur high transaction costs and taxes.<br>  
+
 # Asset Location:
 
 &emsp;&emsp;&emsp;i)Kelly Criterion for Asset Allocation
