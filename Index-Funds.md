@@ -13,6 +13,7 @@ i)If a Mutual fund is providing higher returns,<br>
            &emsp;&emsp;&emsp;&emsp;b)Their Fund size will grow, so difficult to buy-sell<br>
 ii)Their Expense ratio will be 1-2%,<br>
            &emsp;&emsp;&emsp;&emsp;a)Which means, we needed to pay 20% out of commissions<br> 
+iii)If Churn ratio(Buying-Selling) is high, then when market is down we might even lose the money , but also in bull market these might make good money<br>
 
 # Buy Index funds:
 
