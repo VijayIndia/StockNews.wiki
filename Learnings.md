@@ -10,6 +10,7 @@
 &emsp;&emsp;&emsp;ii)Market participants justify buying Overvalued Securities and make lot of money,and explain to us why this time is different from anything that came before,We needed to remember that its gonna be only for short term so we needed to stay away from that stock<br>
 &emsp;&emsp;&emsp;iii)Investing in Mortgage bonds, is not a suitable investment as there is a risk of capital<br>
 &emsp;&emsp;&emsp;iv)When bond yields are low,Stock prices are likely to be high because yield seeking investors rush to stock market when yield is low<br>
+&emsp;&emsp;&emsp;v)SharePrice-to-Earnings ratio(P/E) is not a valid way to look for stocks.The reason is in Lower P/E , SharePrice has already corrected based on the prediction that Earnings will be less in future and Once earnings really drops,(aka Earnings is in denominator) so P/E looks like it got increased.
 
 # Asset Location:
 
