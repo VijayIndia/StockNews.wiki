@@ -12,6 +12,12 @@
 &emsp;&emsp;&emsp;iv)When bond yields are low,Stock prices are likely to be high because yield seeking investors rush to stock market when yield is low<br>
 &emsp;&emsp;&emsp;v)SharePrice-to-Earnings ratio(P/E) is not a valid way to look for stocks.The reason is in Lower P/E , SharePrice has already corrected based on the prediction that Earnings will be less in future and Once earnings really drops,(aka Earnings is in denominator) so P/E looks like it got increased.
 
+# SS Learnings:
+&emsp;&emsp;&emsp;i)Don't sell the stock if its little bit overvalued and entire sector is gonna correct itself, whereas when P/E ratio is 100 its very highly overvalued,so in such scenarios we needed to sell.
+
+# VM Learnings:
+&emsp;&emsp;&emsp;i)To utilize 1 lakh of Capital Gain taxes,Sell the stock till you utilize 1 lakh and rebuy the same stock immediately
+
 # Asset Location:
 
 &emsp;&emsp;&emsp;i)Kelly Criterion for Asset Allocation
