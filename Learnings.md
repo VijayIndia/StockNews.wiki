@@ -13,7 +13,7 @@
 &emsp;&emsp;&emsp;v)SharePrice-to-Earnings ratio(P/E) is not a valid way to look for stocks.The reason is in Lower P/E , SharePrice has already corrected based on the prediction that Earnings will be less in future and Once earnings really drops,(aka Earnings is in denominator) so P/E looks like it got increased.<br>
 &emsp;&emsp;&emsp;vi)Underwritings(Recommendation letter) provided by financial firms for IPO's are adultered by hiding the risk factors & Overprice as they get more commissions and sometimes they might own(i.e buy from original company)the IPO,Also the Stock brokers get very high commission when they sell IPO stocks(30 cents) vs already listed stocks (2 cents).So never ever buy new IPO's<br>
 &emsp;&emsp;&emsp;vii)When Close-Ended Mutual funds are at a high Premium than Net Asset Value(NAV) of stocks&bonds in that portfolio, its an overall sentiment that Market is booming,or if the premium is available at a discounted price than NAV,then market is not good.<br>
-&emsp;&emsp;&emsp;viii)WallStreet stock recommendations always suggests 'buy' option because anyone with money can buy , whereas only less people who own those stocks can 'sell' 
+&emsp;&emsp;&emsp;viii)WallStreet stock recommendations always suggests 'buy' option(bullish) because anyone with money can buy , whereas only less people who own those stocks can 'sell'.Even regulators like SEBI,S&P 500 would like to see bullish.<br>
 
 # SS Learnings:
 &emsp;&emsp;&emsp;i)Don't sell the stock if its little bit overvalued and entire sector is gonna correct itself, whereas when P/E ratio is 100 its very highly overvalued,so in such scenarios we needed to sell.
