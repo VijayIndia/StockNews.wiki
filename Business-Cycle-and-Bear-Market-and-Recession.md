@@ -72,3 +72,7 @@ If count of below indicators count is negative then the economy is in bad situat
 |Consumer Confidence|Consumer Spends then economy flourishes <br>whereas when Consumer doesn't spend then economy struggles, it goes down|It should be better than Avg Consumer Confidence<br>|
 |Yield Curve|i)if Short term yield is lesser than Long term yield is yield Curve<br>ii)If Short term yield is greater than Long term yield then its called Inverted Yield curve<br>|if its an Inverted yield curve then its a negative sign to the economy|
 
+# To-do's:
+
+&emsp;&emsp;&emsp;i)Home builder Confidence Index<br>
+&emsp;&emsp;&emsp;ii)New Home Sales<br>
