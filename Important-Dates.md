@@ -21,3 +21,6 @@ Third Friday |Example Date
 (2nd 3rd Friday) | June 16,2023
 (3rd 3rd Friday) | Sep 15,2023
 (4th 3rd Friday) | Dec 15,2023
+
+# Economic Calendar:
+ Economic reports - https://www.tipranks.com/calendars/economic (Doesn't require Premium, Select Impact type as '3')<br>
