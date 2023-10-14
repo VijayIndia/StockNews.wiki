@@ -26,7 +26,7 @@ ii)Buy always Direct funds<br>
 
 &emsp;&emsp;&emsp;i)Market Weighted Index Mutual Fund<br>
 &emsp;&emsp;&emsp;ii)Equal Weighted Index Mutual Fund<br>
-&emsp;&emsp;&emsp;iii)Price Weighted Index fund - Higher price shares will get more weightage than lower price stocks Ex: Dow-Jones<br>
+&emsp;&emsp;&emsp;iii)Price Weighted Index fund - Higher price shares will get more weightage than lower price stocks irrespective of business size Ex: Dow-Jones<br>
 
 # Index variations by Cap:
 
