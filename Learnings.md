@@ -29,3 +29,5 @@
 # General Learnings:
 
 &emsp;&emsp;&emsp;i)When a demerged company(Jio financial) from already listed company(Reliance) is listed, it will hit lower circuit for initial few days as Index funds which own parent company(Reliance) will have no other choice other than selling those demerged company stocks(Jio financial)<br> 
+
+&emsp;&emsp;&emsp;ii)Rule of 72 , Divide 72/Yearly growth % to know in how many years your money will double<br>
