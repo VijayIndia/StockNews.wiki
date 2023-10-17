@@ -1,15 +1,15 @@
 
-Terminology | Meaning | Usage
-----|----|-----
-ROI| Return on Investment |
-ROC| Return on Capital | 
-Free CashFlow| |
-EBITDA |Companies Earnings before Taxes,Interest and any other expenses|Its also called top-line growth
-P/E |Profit-to-Earnings ration|
-P/B | Profit-to |
-Industry P/E | |
-Debt to Equity | |
-EPS | Earnings Per Share | 
+Terminology | Meaning | Usage | Not useful Scenarios|
+----|----|-----|---
+ROI| Return on Investment | |
+ROC| Return on Capital | |
+Free CashFlow| ||
+EBITDA |Companies Earnings before Taxes,Interest and any other expenses|Its also called top-line growth|
+P/E |Profit-to-Earnings ratio|Lower the PE ratio, its better to buy|i)company growing rapidly but don't have earnings yet<br> ii)company is in a industry which is gonna disappear in 5 years<br>
+P/B | Profit-to ||
+Industry P/E | ||
+Debt to Equity | ||
+EPS | Earnings Per Share | |
 
  
 
