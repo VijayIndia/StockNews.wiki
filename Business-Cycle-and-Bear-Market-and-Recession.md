@@ -76,3 +76,15 @@ If count of below indicators count is negative then the economy is in bad situat
 
 &emsp;&emsp;&emsp;i)Home builder Confidence Index<br>
 &emsp;&emsp;&emsp;ii)New Home Sales<br>
+
+# Different Reasons which triggered Market Crash:
+
+&emsp;&emsp;&emsp;i)Wars,<br> 
+&emsp;&emsp;&emsp;ii)Presidential assassinations,<br>
+&emsp;&emsp;&emsp;iii)Changes in government policies,<br>
+&emsp;&emsp;&emsp;iv)Natural disasters,<br>
+&emsp;&emsp;&emsp;v)High inflation,<br>
+&emsp;&emsp;&emsp;vi)Terrorist attacks,<br> 
+&emsp;&emsp;&emsp;vii)Too much debt,<br>
+&emsp;&emsp;&emsp;viii)Too much greed,<br> 
+&emsp;&emsp;&emsp;ix)Financial crises<br>
