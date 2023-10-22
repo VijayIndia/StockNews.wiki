@@ -44,6 +44,6 @@ Type|Pros|Cons|
 --|---|--|
 Mutual Funds | Instant diversification<br>Chance to outperform the market<br>Lots of choices<br>|Most mutual funds underperform index funds<br>Higher costs<br>Tax inefficient<br>
 Exchange-Traded Funds (ETFs)|Easy to buy<br>Instant diversification<br>Lots of choices<br>Low cost<br>Some are tax-efficient<br>|Some are expensive
-Index Funds|Instant diversification<br>Low cost<br>Outperform most mutual funds<br>Tax efficient<br>No chance to outperform the market
-Individual Stocks|Lots of choices<br>Chance to outperform the market<br>Low cost<br>Very time intensive<br>|You might do much worse than the market
+Index Funds|Instant diversification<br>Low cost<br>Outperform most mutual funds<br>Tax efficient<br>|No chance to outperform the market
+Individual Stocks|Lots of choices<br>Chance to outperform the market<br>Low cost<br>|Very time intensive<br>You might do much worse than the market
 Target-Date Retirement Funds|Easy to buy<br>Instant diversification<br>One fund for life<br>|Can be too conservative or too aggressive”
