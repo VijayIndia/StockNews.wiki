@@ -14,6 +14,20 @@
 &emsp;&emsp;&emsp;&emsp;4.The zurich Axioms - Max Gunther(SS)<br>
 &emsp;&emsp;&emsp;&emsp;5.The interpretation of financial statements benjamin graham (SS)<br>
 
+# BF books:
+
+&emsp;&emsp;&emsp;&emsp;1.The Dumb Things Smart People Do with Their Money by Jill Schlesinger<br>
+&emsp;&emsp;&emsp;&emsp;2.The Index Card by Helaine Olen and Harold Pollack<br>
+&emsp;&emsp;&emsp;&emsp;3.The Millionaire Next Door by Thomas J. Stanley and William D. Danko<br>
+&emsp;&emsp;&emsp;&emsp;4.The Motley Fool’s Rule Breakers Rule Makers by David Gardner and Tom Gardner<br>
+&emsp;&emsp;&emsp;&emsp;5.The One-Page Financial Plan by Carl Richards<br>
+&emsp;&emsp;&emsp;&emsp;6.The Richest Man in Babylon by George S. Clason<br>
+&emsp;&emsp;&emsp;&emsp;7.The Simple Path to Wealth by J. L. Collins<br>
+&emsp;&emsp;&emsp;&emsp;8.The Wealthy Barber by David Chilton<br>
+&emsp;&emsp;&emsp;&emsp;9.Your Money or Your Life by Vicki Robin and Joe Dominguez<br>
+&emsp;&emsp;&emsp;&emsp;10.Choose FI: Your Blueprint to Financial Independence by Chris Mamula, Brad Barrett, and Jonathan Mendonsa<br>
+
+
 # Value Investing Influential People
 
 i)Philp Fischer<br>
@@ -49,13 +63,16 @@ viii)Adam Smith
 &emsp;&emsp;&emsp;&emsp;21.Financial Shenanigans<br>
 
 
-Compounding Quality books:<br>
+# Compounding Quality books:
+
 &emsp;&emsp;&emsp;&emsp;https://www.compoundingquality.net/p/100-great-books-for-life-and-investing?utm_source=%2Fsearch%2Fbooks&utm_medium=reader2<br>
 
 
-**News Paper:**<br>
+# News Paper:
+
 &emsp;&emsp;&emsp;&emsp;Business Standard and Mint(for India)<br>
 
 
-**Courses:**<br>
+# Courses:
+
 &emsp;&emsp;&emsp;&emsp;Investopedia Academy (https://academy.investopedia.com/collections/investing-courses-catalog):<br>
