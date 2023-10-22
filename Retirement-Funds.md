@@ -11,4 +11,4 @@
 
 # Target Date Retirement Funds:<br>
 
-Based on the retirement date , last few years they will invest conservatively . before the last few years it will try to invest aggresively or in stocks atleast.
+Based on the retirement date ,it will try to invest aggresively or in stocks atleast, but the last few years they will invest conservatively to avoid risk at the time of delivery 
