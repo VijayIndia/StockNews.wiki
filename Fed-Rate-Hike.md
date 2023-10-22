@@ -1,7 +1,8 @@
-**Fed Rate Hike :**<br>
-     &emsp;&emsp;&emsp;Fed Rate Hike Probability can be watched from this url https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html (This is correctly predicted from 2009)
+# Fed Rate Hike :
+     
+&emsp;&emsp;&emsp; Fed Rate Hike Probability can be watched from this url https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html (This is correctly predicted from 2009)
 
-**Fed Rate vs Core CPI vs Regular CPI graph can be seen here**<br> 
+# Fed Rate vs Core CPI vs Regular CPI graph can be seen here
 
 &emsp;&emsp;&emsp;Step 1: Go to https://fred.stlouisfed.org/graph/?g=rocU#0<br>
 &emsp;&emsp;&emsp;Step 2: Edit Graph -> Add Line -> Search for "Federal Funds Effective Rate" and click "Add Data Series"<br>
@@ -11,27 +12,30 @@ It looks like this <br>
 
 <img width="1318" alt="Screenshot 2023-07-27 at 9 26 06 PM" src="https://github.com/VijayIndia/StockNews/assets/15185122/dc41133e-df5f-4f70-9e1f-30d101663156">
 
-**Till What Fed Rate Hike will happen :**<br>
+# Till What Fed Rate Hike will happen :
 &emsp;&emsp;&emsp;i)Fed Rate Hike won't reduce until Fed Rate is higher than Core CPI & Regular CPI in this chart<br>
 &emsp;&emsp;&emsp;ii)Till Inflation is <2%
 
-**Inverted Yield Curve:** <br>
+# Inverted Yield Curve:
 
  &emsp;&emsp;&emsp;In bond Market , bonds which are for 1 month,2 month are providing more interest than the 10 year,5 year bonds 
 
-**Fed Rate Expectations :**<br>
+# Fed Rate Expectations :
 
 &emsp;&emsp;&emsp;5.6 at the end of 2023<br>
 &emsp;&emsp;&emsp;4.6 at the end of 2024<br>
 &emsp;&emsp;&emsp;3.6 at the end of 2025<br>
 
 
-**How Fed Hike controls Inflation rate :**<br> 
+# How Fed Hike controls Inflation rate :
 
 &emsp;&emsp;&emsp;i)Home buyers Needed to pay more interest(For Variable pay interest) , so they will spend less on Other expenses (like food & gas) -> Core Inflation will come down<br>
 &emsp;&emsp;&emsp;ii)Home buyers who have fixed Pay interest like in US, they don't have direct impact whereas they do have indirect impact.Due to new interest rate hikes, New Home buyers won't be likely to buy a new house, so house prices come down, so already brought persons might feel poorer and will spend less on Other Expenses(like food & gas) -> Core Inflation will come down<br> 
 &emsp;&emsp;&emsp;ii)Business Needed to pay more interest , so they will try to take less loan ->So they will fire employees or hire less employees and less bonus -> Job scarcity -> People joining companies with low wages than earlier -> Wage & Employment rate will come down -> Core Inflation will come down<br>
 
 
+# Fed Main General Priorities:
+ &emsp;&emsp;&emsp;i)Maximize employment<br>
+ &emsp;&emsp;&emsp;ii)Keep prices stable<br>
 
 
