@@ -34,3 +34,4 @@
 
 # Brian Feroldi Learnings:
 &emsp;&emsp;&emsp;i)In short term, Stock price goes up or down based on how investors feel about the company, whereas in long-term it moves based on earnings<br>
+&emsp;&emsp;&emsp;ii)When a dividend yield is high,needed to check whether its because stock prices came down(because of bad business model), if so there is a chaunce to lose the capital itself<br>
