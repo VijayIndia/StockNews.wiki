@@ -45,3 +45,12 @@ It helps to decide the future plans of the company |
 |Bloomberg Terminal|Very Expensive|
 
 &emsp;&emsp;&emsp;&emsp;Inorder to find Analyst report for a specific stock Search the following in google "company/industry + equity research filetype:pdf" or for India we will get it in 'trendlyne'
+
+# Investing in Individual Stocks challenges:
+The investor needs to know<br> 
+         &emsp;&emsp;&emsp;i)Accounting,<br> 
+        &emsp;&emsp;&emsp;ii)Data gathering,<br>
+       &emsp;&emsp;&emsp;iii)Data analysis,<br> 
+        &emsp;&emsp;&emsp;iv)How to read financial statements,<br>
+         &emsp;&emsp;&emsp;v)How to judge a management team,<br>
+        &emsp;&emsp;&emsp;vi)How to read SEC filings<br>
