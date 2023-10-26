@@ -27,7 +27,7 @@ On Average GDP growth is around 2-3% in US<br>
 
 # Bear Market :
 
-When Stock Market declines below 20% is called as Bear Market <br>
+When Stock Market Index declines below 20% is called as Bear Market <br>
 
 Percentage decline|Time taken
 --|--
