@@ -2,6 +2,9 @@
  "You have to understand accounting,unless you are willing to put in the effort to learn accounting,you really shouldn't select stocks yourself"<br> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; -- Warren buffett 
 
 
-Facts:<br>
+**Facts:**<br>
 
 i)Companies that are bsy misleading the IRS are usually are usually misleading their shareholders as well<br>
+ii)**Net earnings:**<br>
+        &emsp;&emsp;&emsp;&emsp;Net earning showing a historical upwards trend<br>
+        &emsp;&emsp;&emsp;&emsp;Companies with durable competative advantage will report higher percentage of net earnings to total revenue<br>
