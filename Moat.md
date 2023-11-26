@@ -37,8 +37,13 @@
 &emsp;&emsp;&emsp;&emsp;Found:Capital Expenditure for property,plant,equipment(Cash Flow Statement), Net Income(Income Statement)<br>
 &emsp;&emsp;&emsp;&emsp;Note:Capital Expenditure can vary greatly from year-to-year, Avg the result over 10+ years is best<br>
 8)Total Liabilities to Adjusted Shareholder Equity:<br>
-&emsp;&emsp;&emsp;&emsp;Reason:<br>
-&emsp;&emsp;&emsp;&emsp;Formula: <br>
-&emsp;&emsp;&emsp;&emsp;Moat:<br>
+&emsp;&emsp;&emsp;&emsp;Reason:Moat business finance themselves with profit,not debt.Consistently <0.8 , if it doesn't have moat, then its >2.0 <br>
+&emsp;&emsp;&emsp;&emsp;Formula: Result = Total Liabilities/Shareholder Equity <br>
+&emsp;&emsp;&emsp;&emsp;Moat:Consistently < 0.8<br>
 &emsp;&emsp;&emsp;&emsp;Found:Treasury Stock(Balance Sheet),Shareholder Equity(Balance Sheet),Current Liabilities(Balance Sheet),Long-term libabilities(Balance Sheet)<br>
-9)
+&emsp;&emsp;&emsp;&emsp;Note:Stock buybacks can throw off this equation,Adjust for this by adding back any treasury stock to shareholder equity number<br>
+9)Return On Shareholder's Equity:<br>
+&emsp;&emsp;&emsp;&emsp;Reason:Return on Equity shows how effectively management is reinvesting its profits,it should be consistently > 15%, whereas when its under <10% then the business is struggling from competition<br>
+&emsp;&emsp;&emsp;&emsp;Formula: Result = Net Income/Shareholder Equity<br>
+&emsp;&emsp;&emsp;&emsp;Moat: Result Consistently above > 15%<br>
+&emsp;&emsp;&emsp;&emsp;Found: Shareholders Equity(Balance Sheet),Net Income(Income Statement)<br>
