@@ -1,4 +1,4 @@
-# Buffets Logic to identify Moat:<br>
+# Buffets Logic to identify Moat:(These work only for companies which are in Phase4(Operating Leverage),Phase5(Capital Return))<br>
 
 1)Gross Margin > 40%(Only IncomeStatement)<br>
      &emsp;&emsp;&emsp;&emsp;Reason:Companies which has high Gross Margin(Profit Margin) usually means it isn't competing in price<br>
