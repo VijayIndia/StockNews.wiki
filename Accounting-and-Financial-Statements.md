@@ -11,3 +11,7 @@ i)Companies that are bsy misleading the IRS are usually are usually misleading t
 ii)**Net earnings:**<br>
         &emsp;&emsp;&emsp;&emsp;Net earning showing a historical upwards trend<br>
         &emsp;&emsp;&emsp;&emsp;Companies with durable competative advantage will report higher percentage of net earnings to total revenue<br>
+
+Financial Statements Dissected:<br>
+![finstatement](https://github.com/VijayIndia/StockNews/assets/15185122/5e654705-a7d5-4522-a459-69c51b4d9012)<br>
+
