@@ -30,3 +30,15 @@
 &emsp;&emsp;&emsp;&emsp;Formula: Result = Net Income/Revenue<br>
 &emsp;&emsp;&emsp;&emsp;Moat:Consistently Result should be > 20%<br>
 &emsp;&emsp;&emsp;&emsp;Found:Net Income(Income Statement),Revenue(Income Statement)<br>
+7)Capital Expenditure(Income Statement,Cash Flow Statement):<br>
+&emsp;&emsp;&emsp;&emsp;Reason:Capital Expenditures eats profits, so companies that doesn't spend much on Capex will reward its shareholders,Moat companies have < 25% whereas companies >75% doesn't have moat<br>
+&emsp;&emsp;&emsp;&emsp;Formula: Result = Capital Expenditure/ Net income<br>
+&emsp;&emsp;&emsp;&emsp;Moat: Consistently Result should be under < 25%<br>
+&emsp;&emsp;&emsp;&emsp;Found:Capital Expenditure for property,plant,equipment(Cash Flow Statement), Net Income(Income Statement)<br>
+&emsp;&emsp;&emsp;&emsp;Note:Capital Expenditure can vary greatly from year-to-year, Avg the result over 10+ years is best<br>
+8)Total Liabilities to Adjusted Shareholder Equity:<br>
+&emsp;&emsp;&emsp;&emsp;Reason:<br>
+&emsp;&emsp;&emsp;&emsp;Formula: <br>
+&emsp;&emsp;&emsp;&emsp;Moat:<br>
+&emsp;&emsp;&emsp;&emsp;Found:Treasury Stock(Balance Sheet),Shareholder Equity(Balance Sheet),Current Liabilities(Balance Sheet),Long-term libabilities(Balance Sheet)<br>
+9)
