@@ -47,3 +47,7 @@
 &emsp;&emsp;&emsp;&emsp;Formula: Result = Net Income/Shareholder Equity<br>
 &emsp;&emsp;&emsp;&emsp;Moat: Result Consistently above > 15%<br>
 &emsp;&emsp;&emsp;&emsp;Found: Shareholders Equity(Balance Sheet),Net Income(Income Statement)<br>
+
+![WarrenBuffettRuleOfthumb](https://github.com/VijayIndia/StockNews/assets/15185122/6123b8f6-a631-410c-ad44-db80246496db)
+
+
