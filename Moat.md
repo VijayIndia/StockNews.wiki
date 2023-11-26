@@ -1,0 +1,32 @@
+# Buffets Logic to identify Moat:<br>
+
+1)Gross Margin > 40%(Only IncomeStatement)<br>
+     &emsp;&emsp;&emsp;&emsp;Reason:Companies which has high Gross Margin(Profit Margin) usually means it isn't competing in price<br>
+     &emsp;&emsp;&emsp;&emsp;Formula : Gross Margin = Gross Profit/Revenue<br>
+     &emsp;&emsp;&emsp;&emsp;Moat:Consistent Gross Margin > 40%<br>
+     &emsp;&emsp;&emsp;&emsp;Found:Gross Profit(IncomeStatement)<br>
+2)Sales,General, and Administrative Expenses:(Only IncomeStatement)<br>
+        &emsp;&emsp;&emsp;&emsp;Reason:Moat companies don't needed to spend a lot on overhead expenses to operate<br>
+        &emsp;&emsp;&emsp;&emsp;Formula: Result = SG&A/Gross Profit<br>
+        &emsp;&emsp;&emsp;&emsp;Moat:Consistently result should be under < 30%<br>
+        &emsp;&emsp;&emsp;&emsp;Found:Gross Profit(IncomeStatement)<br>
+3)Depreciating Expense:(Income Statement & CashFlow Statement)<br>
+        &emsp;&emsp;&emsp;&emsp;Reason:Company doesn't need a lot of capital expenditure to maintain its assets which is a competitive advantage<br>
+        &emsp;&emsp;&emsp;&emsp;Formula: Result = Depreciation/Gross Profit<br>
+        &emsp;&emsp;&emsp;&emsp;Moat: Consistently under <10%<br>
+        &emsp;&emsp;&emsp;&emsp;Found:Gross Profit(IncomeStatement),Non-Cash changes aka Depreciation(CashFlow Statement)<br>
+4)Interest Expense:(Income Statement)<br>
+        &emsp;&emsp;&emsp;&emsp;Reason:Good Companies will have good economics , so they don't needed to rely on debt<br>
+        &emsp;&emsp;&emsp;&emsp;Formula: Result = Interest Expense/Operating Income<br>
+        &emsp;&emsp;&emsp;&emsp;Moat:Consistently interest expenses should be under < 15% on operating income(This number varies from industry to industry,but this is the average)<br>
+        &emsp;&emsp;&emsp;&emsp;Found:Operating Income(Income Statement),Interest Expenses(Income Statement)<br>
+5)Income Tax Expense:(Income Statement)<br>
+&emsp;&emsp;&emsp;&emsp;Reason:Moat Companies will have so much money, they consistently forced to pay full share of taxes,if it doesn't pay properly then it doesn't have moat<br>
+&emsp;&emsp;&emsp;&emsp;Formula: Result = IncomeTax paid/Pre-Tax Income(Earnings before tax)<br>
+&emsp;&emsp;&emsp;&emsp;Moat:Consistently pays the full amount(Tax rate = 21%)<br>
+&emsp;&emsp;&emsp;&emsp;Found:Pre-Tax Income(Income Statement),IncomeTax paid(Income Statement)<br>
+6)Profit Margin(aka Net Margin)(Income Statement):<br>
+&emsp;&emsp;&emsp;&emsp;Reason:Moat Companies converts 20% of their revenue into net income, if its <10%, then it has high competition<br>
+&emsp;&emsp;&emsp;&emsp;Formula: Result = Net Income/Revenue<br>
+&emsp;&emsp;&emsp;&emsp;Moat:Consistently Result should be > 20%<br>
+&emsp;&emsp;&emsp;&emsp;Found:Net Income(Income Statement),Revenue(Income Statement)<br>
