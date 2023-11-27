@@ -15,3 +15,5 @@ ii)**Net earnings:**<br>
 # Financial Statements Dissected:
 ![finstatement](https://github.com/VijayIndia/StockNews/assets/15185122/5e654705-a7d5-4522-a459-69c51b4d9012)<br>
 
+![FinancialStatements](https://github.com/VijayIndia/StockNews/assets/15185122/b768a963-8a1e-4d39-9b6a-0fc24cedba58)<br>
+
