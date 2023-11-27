@@ -1,3 +1,10 @@
+# Fake Moats:<br>
+1)Boom Times - Ex: Zoom,Covid vaccines are 1 time success stories because right product at right time for only for a short duration<br>
+2)Market Share - Dominant Market share which can also be broken<br>
+3)Popular Product - Ex: Beyond Meat in 2020, it was popular doesn't mean that competitors can't copy<br>
+4)Management - Visionary founder,management which can't create demand and products all the time and he can leave the company<br>
+
+
 # Buffets Logic to identify Moat:(These work only for companies which are in Phase4(Operating Leverage),Phase5(Capital Return))<br>
 
 1)Gross Margin > 40%(Only IncomeStatement)<br>
