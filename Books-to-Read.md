@@ -26,7 +26,7 @@
 &emsp;&emsp;&emsp;&emsp;8.The Wealthy Barber by David Chilton<br>
 &emsp;&emsp;&emsp;&emsp;9.Your Money or Your Life by Vicki Robin and Joe Dominguez<br>
 &emsp;&emsp;&emsp;&emsp;10.Choose FI: Your Blueprint to Financial Independence by Chris Mamula, Brad Barrett, and Jonathan Mendonsa<br>
-
+&emsp;&emsp;&emsp;&emsp;11.The little book that builds wealth(Book on Moat)<br>
 
 # Value Investing Influential People
 
