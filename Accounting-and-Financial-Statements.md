@@ -4,6 +4,9 @@
 "I've seen more people fail because of liquor and leverage - leverage being borrowed money"<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; -- Warren buffett 
 
+## Income Statement:
+   Its otherwise called as P & L statement<br>
+   Its the most important statement of all the 3 statements<br>
 
 **Facts:**<br>
 
