@@ -4,7 +4,7 @@
 "I've seen more people fail because of liquor and leverage - leverage being borrowed money"<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; -- Warren buffett 
 
-**Facts:**<br>
+##### Facts:
 
 i)Companies that are bsy misleading the IRS are usually are usually misleading their shareholders as well<br>
 ii)**Net earnings:**<br>
@@ -19,17 +19,17 @@ The following are the individual components of Income Statement:<br>
    &emsp;&emsp;&emsp;&emsp;1)`Revenue` is the total sales happened for the company which is otherwise called as `Top-line growth`<br>
    &emsp;&emsp;&emsp;&emsp;2)`Operating Expenses` can be spending on R&D,TV commercials,rents,Selling(Sales,Marketing,Advertising),General & Administrative costs(rents,buildings,insurance,salaries,corporate buildings) which can also be called as overhead to the company<br>
    &emsp;&emsp;&emsp;&emsp;3)`Non Operating Expenses` can be Paying Debt Interest<br>
-  ### Formulas:<br>
+  ##### Formulas:<br>
    &emsp;&emsp;&emsp;&emsp;1)`Gross Profit = Revenue - Cost of Goods sold` , <br>
    &emsp;&emsp;&emsp;&emsp;2)`Operating Income = Gross Profit - Operating Expenses`, Operating income is almost the profit without reducing Non Operating expenses<br>
    &emsp;&emsp;&emsp;&emsp;3)`Pre-Tax Income = Operating Income - Non Operating Expenses`, which is the most accurate profit which we have achieved before taxes<br>
    &emsp;&emsp;&emsp;&emsp;4)`Net Income = Pre-Tax Income - Income Tax`, which is the `actual profit` which is also called as the `Bottom-line growth`<br>
   &emsp;&emsp;&emsp;&emsp;5)`Earnings per share = Net Income/Number of Shares` , which is the Profit per share obtained<br>
-### Margins(divided by Revenue):
+##### Margins(divided by Revenue):
   &emsp;&emsp;&emsp;&emsp;6)`Gross Margin = Gross Profit/ Revenue` , which is also called as Gross Profit Margin<br> 
   &emsp;&emsp;&emsp;&emsp;7)`Operating Margin = Operating Income/Revenue` <br>
   &emsp;&emsp;&emsp;&emsp;8)`Net Margin = Net Income/Revenue` <br>
-### Valuation Metrics(dividing Marketcap by following):
+##### Valuation Metrics(dividing Marketcap by following):
   &emsp;&emsp;&emsp;&emsp;9)`Price-to-Sales ratio = Market Cap/Total Revenue`<br>
   &emsp;&emsp;&emsp;&emsp;10)`Price-to-Gross Profit ratio = Market Cap/Gross Profit`<br>
   &emsp;&emsp;&emsp;&emsp;11)`Price-to-EBIT ratio = Market cap/Operating income` <br>
@@ -47,7 +47,7 @@ The following are the individual components of Income Statement:<br>
 &emsp;&emsp;&emsp;&emsp;`Long term Investments` - which are investments like buying shares in other companies which they don't have plans to sell in less than an year<br>
 &emsp;&emsp;&emsp;&emsp;`Intangible Assets` - Non-Physical property which is obtained by acquiring a different company like Intellectual Property,Goodwill-Premium paid to accquire other companies<br>
 &emsp;&emsp;&emsp;&emsp;`Long-Term Debt` is otherwise called as Long-Term notes or bonds<br>
-### Formulas : 
+##### Formulas : 
 &emsp;&emsp;&emsp;&emsp;`Shareholder Equity(aka Networth) = Assets - Liabilities` which is represented in Balance sheet as<br>
 &emsp;&emsp;&emsp;&emsp;`Assets = libabilties+Shareholder Equity(aka Networth)`<br>
 &emsp;&emsp;&emsp;&emsp;`Retained earnings: Total Earnings earned by company in all these years - Dividends - Share buybacks` <br>
