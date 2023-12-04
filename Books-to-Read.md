@@ -27,6 +27,9 @@
 &emsp;&emsp;&emsp;&emsp;9.Your Money or Your Life by Vicki Robin and Joe Dominguez<br>
 &emsp;&emsp;&emsp;&emsp;10.Choose FI: Your Blueprint to Financial Independence by Chris Mamula, Brad Barrett, and Jonathan Mendonsa<br>
 &emsp;&emsp;&emsp;&emsp;11.The little book that builds wealth(Book on Moat)<br>
+&emsp;&emsp;&emsp;&emsp;12.Financial Shenanigans: How to Detect Accounting Gimmicks & Fraud in Financial Reports" by Howard Schilit and Jeremy Perler<br>
+
+
 
 # Value Investing Influential People
 
@@ -60,7 +63,6 @@ viii)Adam Smith
 &emsp;&emsp;&emsp;&emsp;18.The Unusual Billionaires<br>
 &emsp;&emsp;&emsp;&emsp;19.Diamonds in the dust<br>
 &emsp;&emsp;&emsp;&emsp;20.Of Long term value - Bharat Shah<br>
-&emsp;&emsp;&emsp;&emsp;21.Financial Shenanigans<br>
 
 
 # Compounding Quality books:
