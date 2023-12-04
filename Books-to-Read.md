@@ -26,7 +26,6 @@
 &emsp;&emsp;&emsp;&emsp;8.The Wealthy Barber by David Chilton<br>
 &emsp;&emsp;&emsp;&emsp;9.Your Money or Your Life by Vicki Robin and Joe Dominguez<br>
 &emsp;&emsp;&emsp;&emsp;10.Choose FI: Your Blueprint to Financial Independence by Chris Mamula, Brad Barrett, and Jonathan Mendonsa<br>
-&emsp;&emsp;&emsp;&emsp;11.The little book that builds wealth(Book on Moat)<br>
 
 
 # Understanding Financial Statements :
@@ -34,9 +33,13 @@
  &emsp;&emsp;&emsp;&emsp;2)Financial Statements: A step by step guide<br>
  &emsp;&emsp;&emsp;&emsp;3)How To Read A Financial Report - Wringing Vital Signs Out of the Numbers<br>
 
+
 # Identify Redflags in Financial Statements :
  &emsp;&emsp;&emsp;&emsp;1.Financial Shenanigans: How to Detect Accounting Gimmicks & Fraud in Financial Reports" by Howard Schilit and Jeremy Perler<br>
  &emsp;&emsp;&emsp;&emsp;2.Quality of Earnings by Thornton L. O'glove<br>
+
+# Moat :
+&emsp;&emsp;&emsp;&emsp;1.The little book that builds wealth<br>
 
 # Value Investing Influential People
 
