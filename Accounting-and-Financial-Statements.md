@@ -4,16 +4,35 @@
 "I've seen more people fail because of liquor and leverage - leverage being borrowed money"<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; -- Warren buffett 
 
-## Income Statement:
-   Its otherwise called as P & L statement<br>
-   Its the most important statement of all the 3 statements<br>
-
 **Facts:**<br>
 
 i)Companies that are bsy misleading the IRS are usually are usually misleading their shareholders as well<br>
 ii)**Net earnings:**<br>
         &emsp;&emsp;&emsp;&emsp;Net earning showing a historical upwards trend<br>
         &emsp;&emsp;&emsp;&emsp;Companies with durable competative advantage will report higher percentage of net earnings to total revenue<br>
+
+## Income Statement:
+   &emsp;&emsp;&emsp;&emsp;Its otherwise called as `P & L` statement<br>
+   &emsp;&emsp;&emsp;&emsp;Each company reports a different details of Income statement either in more detail or less detail.Also Banks and insurance companies reports in a different style<br>
+The following are the individual components of Income Statement:<br>
+   &emsp;&emsp;&emsp;&emsp;1)`Revenue` is the total sales happened for the company which is otherwise called as `Top-line growth`<br>
+   &emsp;&emsp;&emsp;&emsp;2)`Operating Expenses` can be spending on R&D,TV commercials,Salary,Sales & Marketing,General & Administrative costs which can also be called as overhead to the company<br>
+   &emsp;&emsp;&emsp;&emsp;3)`Non Operating Expenses` can be Paying Debt Interest<br>
+  ### Formulas:<br>
+   &emsp;&emsp;&emsp;&emsp;1)`Gross Profit = Revenue - Cost of Goods sold` , <br>
+   &emsp;&emsp;&emsp;&emsp;2)`Operating Income = Gross Profit - Operating Expenses`, Operating income is almost the profit without reducing Non Operating expenses<br>
+   &emsp;&emsp;&emsp;&emsp;3)`Pre-Tax Income = Operating Income - Non Operating Expenses`, which is the most accurate profit which we have achieved before taxes<br>
+   &emsp;&emsp;&emsp;&emsp;4)`Net Income = Pre-Tax Income - Income Tax`, which is the `actual profit` which is also called as the `Bottom-line growth`<br>
+  &emsp;&emsp;&emsp;&emsp;5)`Earnings per share = Net Income/Number of Shares` , which is the Profit per share obtained<br>
+### Margins(divided by Revenue):
+  &emsp;&emsp;&emsp;&emsp;6)`Gross Margin = Gross Profit/ Revenue` , which is also called as Gross Profit Margin<br> 
+  &emsp;&emsp;&emsp;&emsp;7)`Operating Margin = Operating Income/Revenue` <br>
+  &emsp;&emsp;&emsp;&emsp;8)`Net Margin = Net Income/Revenue` <br>
+### Valuation Metrics(dividing Marketcap by following):
+  &emsp;&emsp;&emsp;&emsp;9)`Price-to-Sales ratio = Market Cap/Total Revenue`<br>
+  &emsp;&emsp;&emsp;&emsp;10)`Price-to-Gross Profit ratio = Market Cap/Gross Profit`<br>
+  &emsp;&emsp;&emsp;&emsp;11)`Price-to-EBIT ratio = Market cap/Operating income` <br>
+  &emsp;&emsp;&emsp;&emsp;12)`Price-to-Earnings ratio = Market cap/Net income` <br>
 
 # Financial Statements Dissected:
 ![finstatement](https://github.com/VijayIndia/StockNews/assets/15185122/5e654705-a7d5-4522-a459-69c51b4d9012)<br>
