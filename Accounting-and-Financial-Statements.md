@@ -35,6 +35,26 @@ The following are the individual components of Income Statement:<br>
   &emsp;&emsp;&emsp;&emsp;11)`Price-to-EBIT ratio = Market cap/Operating income` <br>
   &emsp;&emsp;&emsp;&emsp;12)`Price-to-Earnings ratio = Market cap/Net income` <br>
 
+## Balance Sheet:
+
+&emsp;&emsp;&emsp;&emsp;1)It shows Equity and liabilities at a point in time<br>
+
+The following are the individual components of Income Statement:<br>
+
+&emsp;&emsp;&emsp;&emsp;`Current Assets` - Assets the company owns, which plans to use in the next 12 months<br>
+&emsp;&emsp;&emsp;&emsp;`Long term Assets` - Assets which the company owns , but it doesn't plan to use in the next 12 months<br>
+&emsp;&emsp;&emsp;&emsp;`Marketable Securities` - Which are similar to Cash & Equivalents section , either T-bills or CD's which will mature in > 3 months & < 12 months<br>
+&emsp;&emsp;&emsp;&emsp;`Long term Investments` - which are investments like buying shares in other companies which they don't have plans to sell in less than an year<br>
+&emsp;&emsp;&emsp;&emsp;`Intangible Assets` - Non-Physical property which is obtained by acquiring a different company like Intellectual Property,Goodwill-Premium paid to accquire other companies<br>
+&emsp;&emsp;&emsp;&emsp;`Long-Term Debt` is otherwise called as Long-Term notes or bonds<br>
+### Formulas : 
+&emsp;&emsp;&emsp;&emsp;`Shareholder Equity(aka Networth) = Assets - Liabilities` which is represented in Balance sheet as<br>
+&emsp;&emsp;&emsp;&emsp;`Assets = libabilties+Shareholder Equity(aka Networth)`<br>
+&emsp;&emsp;&emsp;&emsp;`Retained earnings: Total Earnings earned by company in all these years - Dividends - Share buybacks` <br>
+
+![BalanceSheet_Detailed](https://github.com/VijayIndia/StockNews/assets/15185122/84e2a5f4-bdbf-4ffa-9df8-12222ca6abb8)
+
+
 # Financial Statements Dissected:
 ![finstatement](https://github.com/VijayIndia/StockNews/assets/15185122/5e654705-a7d5-4522-a459-69c51b4d9012)<br>
 
