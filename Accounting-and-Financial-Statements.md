@@ -12,8 +12,9 @@ ii)**Net earnings:**<br>
         &emsp;&emsp;&emsp;&emsp;Companies with durable competative advantage will report higher percentage of net earnings to total revenue<br>
 
 ## Income Statement:
-   &emsp;&emsp;&emsp;&emsp;Its otherwise called as `P & L` statement<br>
-   &emsp;&emsp;&emsp;&emsp;Each company reports a different details of Income statement either in more detail or less detail.Also Banks and insurance companies reports in a different style<br>
+   &emsp;&emsp;&emsp;&emsp;i)Its otherwise called as `P & L` statement<br>
+   &emsp;&emsp;&emsp;&emsp;ii)Each company reports Income statement either in more detail or less detail.Also Banks and insurance companies reports in a different style<br>
+  &emsp;&emsp;&emsp;&emsp;iii)Its an `yearly` statement<br><br><br>
 The following are the individual components of Income Statement:<br>
    &emsp;&emsp;&emsp;&emsp;1)`Revenue` is the total sales happened for the company which is otherwise called as `Top-line growth`<br>
    &emsp;&emsp;&emsp;&emsp;2)`Operating Expenses` can be spending on R&D,TV commercials,rents,Selling(Sales,Marketing,Advertising),General & Administrative costs(rents,buildings,insurance,salaries,corporate buildings) which can also be called as overhead to the company<br>
