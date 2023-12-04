@@ -39,7 +39,7 @@
  &emsp;&emsp;&emsp;&emsp;2.Quality of Earnings by Thornton L. O'glove<br>
 
 # Moat :
-&emsp;&emsp;&emsp;&emsp;1.The little book that builds wealth<br>
+&emsp;&emsp;&emsp;&emsp;1.The little book that builds wealth by Pat Dorsey<br>
 
 # Value Investing Influential People
 
