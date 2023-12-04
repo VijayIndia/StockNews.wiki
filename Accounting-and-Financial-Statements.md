@@ -43,7 +43,7 @@ The following are the individual components of Income Statement:<br>
 
 &emsp;&emsp;&emsp;&emsp;`Current Assets` - Assets the company owns, which plans to use in the next 12 months<br>
 &emsp;&emsp;&emsp;&emsp;`Long term Assets` - Assets which the company owns , but it doesn't plan to use in the next 12 months<br>
-&emsp;&emsp;&emsp;&emsp;`Marketable Securities` - Which are similar to Cash & Equivalents section , either T-bills or CD's which will mature in > 3 months & < 12 months<br>
+&emsp;&emsp;&emsp;&emsp;`Marketable Securities` - Its similar to Cash & Equivalents section like T-bills or CD's but they 12 months < maturity > 3 months<br>
 &emsp;&emsp;&emsp;&emsp;`Long term Investments` - which are investments like buying shares in other companies which they don't have plans to sell in less than an year<br>
 &emsp;&emsp;&emsp;&emsp;`Intangible Assets` - Non-Physical property which is obtained by acquiring a different company like Intellectual Property,Goodwill-Premium paid to accquire other companies<br>
 &emsp;&emsp;&emsp;&emsp;`Long-Term Debt` is otherwise called as Long-Term notes or bonds<br>
