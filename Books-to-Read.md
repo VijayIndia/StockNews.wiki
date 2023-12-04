@@ -27,9 +27,16 @@
 &emsp;&emsp;&emsp;&emsp;9.Your Money or Your Life by Vicki Robin and Joe Dominguez<br>
 &emsp;&emsp;&emsp;&emsp;10.Choose FI: Your Blueprint to Financial Independence by Chris Mamula, Brad Barrett, and Jonathan Mendonsa<br>
 &emsp;&emsp;&emsp;&emsp;11.The little book that builds wealth(Book on Moat)<br>
-&emsp;&emsp;&emsp;&emsp;12.Financial Shenanigans: How to Detect Accounting Gimmicks & Fraud in Financial Reports" by Howard Schilit and Jeremy Perler<br>
 
 
+# Understanding Financial Statements :
+ &emsp;&emsp;&emsp;&emsp;1)Warren Buffett & The Interpretation of Financial Statement<br>
+ &emsp;&emsp;&emsp;&emsp;2)Financial Statements: A step by step guide<br>
+ &emsp;&emsp;&emsp;&emsp;3)How To Read A Financial Report - Wringing Vital Signs Out of the Numbers<br>
+
+# Identify Redflags in Financial Statements :
+ &emsp;&emsp;&emsp;&emsp;1.Financial Shenanigans: How to Detect Accounting Gimmicks & Fraud in Financial Reports" by Howard Schilit and Jeremy Perler<br>
+ &emsp;&emsp;&emsp;&emsp;2.Quality of Earnings by Thornton L. O'glove<br>
 
 # Value Investing Influential People
 
@@ -57,12 +64,11 @@ viii)Adam Smith
 &emsp;&emsp;&emsp;&emsp;12.Common Stocks and Uncommon Profits Philip Fisher<br>
 &emsp;&emsp;&emsp;&emsp;13.Stress Test by Timothy Giffner<br>
 &emsp;&emsp;&emsp;&emsp;14.Essays of Warren buffett<br>
-&emsp;&emsp;&emsp;&emsp;15.Warren Buffett and the Interpretation of Financial Statements: The Search for the Company with a Durable Competitive<br>
-&emsp;&emsp;&emsp;&emsp;16.Beating the Street<br>
-&emsp;&emsp;&emsp;&emsp;17.Coffee Can investing by Saurabh Mukherjea<br>
-&emsp;&emsp;&emsp;&emsp;18.The Unusual Billionaires<br>
-&emsp;&emsp;&emsp;&emsp;19.Diamonds in the dust<br>
-&emsp;&emsp;&emsp;&emsp;20.Of Long term value - Bharat Shah<br>
+&emsp;&emsp;&emsp;&emsp;15.Beating the Street<br>
+&emsp;&emsp;&emsp;&emsp;16.Coffee Can investing by Saurabh Mukherjea<br>
+&emsp;&emsp;&emsp;&emsp;17.The Unusual Billionaires<br>
+&emsp;&emsp;&emsp;&emsp;18.Diamonds in the dust<br>
+&emsp;&emsp;&emsp;&emsp;19.Of Long term value - Bharat Shah<br>
 
 
 # Compounding Quality books:
