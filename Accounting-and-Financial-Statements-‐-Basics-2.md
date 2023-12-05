@@ -16,7 +16,7 @@
 &emsp;&emsp;&emsp;&emsp;iv)Not all undervalued business which he bought , were revalued upward.with every batch of winners, there were a few losers. They were undervalued even after 2 years<br>
 
 ## Warren buffet :
-**Ways he introduced Value Investing:** <br>
+#### How Warren overcame shortcomings of Graham: <br>
 &emsp;&emsp;&emsp;&emsp;i)He observed that some companies which graham sold after 50% up, continued to prosper year-over-year.He learned that some kind of competitive advantage that created monopoly-like economies allowing them to charge more or to sell-more of their products.<br>
 &emsp;&emsp;&emsp;&emsp;ii)He understood that if a companies competitive advantage could be maintained for a long period of time, then underlying value of business would continue to increase<br>
 &emsp;&emsp;&emsp;&emsp;iii)Those companies with durable competitive advantage had incredible business economics , so there is 0% chance of bankruptchy.<br>
@@ -25,3 +25,6 @@
 &emsp;&emsp;&emsp;&emsp;v)He thought instead of buying the stocks at a bargained price , buying a competitive advantage company at a fair price is fine.<br>
 &emsp;&emsp;&emsp;&emsp;vi)Holding a company for longer duration , also avoided capital gains tax<br>
 
+#### How to identify Monopoly companies: <br>
+&emsp;&emsp;&emsp;&emsp;i)Warren considers 3 basic business models<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a)Sell unique product <br> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b)Sell unique service<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;c)Low-cost buyer & seller of a product or service
