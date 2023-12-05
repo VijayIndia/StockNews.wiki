@@ -27,9 +27,24 @@
 
 #### How to identify Monopoly companies: <br>
 &emsp;&emsp;&emsp;&emsp;i)Warren considers 3 basic business models<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a)Sell unique product <br> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b)Sell unique service<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;c)Low-cost buyer & seller of a product or service
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a)Sell unique product - Coke,Pepsi,Hershey,Budweiser and so on <br> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b)Sell unique service - American express,H&R block<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;c)Low-cost buyer & seller of a product or service - Walmart, Nebraska furniture<br>
 
-#### Don't invest in People specific businesses:<br>
+#### Selling Unique Products: <br>
+&emsp;&emsp;&emsp;&emsp;i)Through promotions and their experience they have fulfilled customer needs ,warren considers it as owning a piece of consumer's mind<br>
+&emsp;&emsp;&emsp;&emsp;ii)When company owns consumer's mind, there is no need to change its products, so company also charges higher price and sell more of its products<br>
 
-&emsp;&emsp;&emsp;&emsp; i)Investment banking,When top talents leave the firm to their clients, he realized its a people specific business.Also in people specific business workers can demand and get large share of the firm's profits, so shareholders profit gets reduced<br>
+#### Selling Unique Services: <br>
+
+&emsp;&emsp;Advantages:<br>
+&emsp;&emsp;&emsp;&emsp;i)Doesn't needed to spend on redesigning its products<br>
+&emsp;&emsp;&emsp;&emsp;ii)Doesn't needed to spend on production plant,warehouses<br>
+&emsp;&emsp;&emsp;&emsp;iii)If it owns a piece of consumer's mind,can produce better margins than selling unique Products<br>
+
+&emsp;&emsp;Disadvantages:<br>
+&emsp;&emsp;&emsp;&emsp;i)These companies should be institution specific not people specific like investment banking Ex: Salomon brothers because top talents can leave the firm to their clients and we can lose clients.Also in people specific business workers can demand and get large share of the firm's profits, so shareholders profit gets reduced
+
+#### Low-cost buyer & seller of a product or service:
+&emsp;&emsp;&emsp;&emsp;i)Instead of profit margins, they concentrate in large volumes with decreased profit margins<br>
+&emsp;&emsp;&emsp;&emsp;ii)Being best price in town which will will beat the competitors and still get higher margins than the competitor<br>
+
    
