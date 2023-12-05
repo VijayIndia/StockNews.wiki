@@ -28,3 +28,8 @@
 #### How to identify Monopoly companies: <br>
 &emsp;&emsp;&emsp;&emsp;i)Warren considers 3 basic business models<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a)Sell unique product <br> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b)Sell unique service<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;c)Low-cost buyer & seller of a product or service
+
+#### Don't invest in People specific businesses:<br>
+
+&emsp;&emsp;&emsp;&emsp; i)Investment banking,When top talents leave the firm to their clients, he realized its a people specific business.Also in people specific business workers can demand and get large share of the firm's profits, so shareholders profit gets reduced<br>
+   
