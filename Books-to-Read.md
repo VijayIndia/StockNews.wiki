@@ -50,7 +50,8 @@ iv)Carret<br>
 v)Peter Lynch<br>
 vi)Fredrich Von Hayek<br>
 vii)Richard Cantillon of 17th Century <br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;- a)Missipi bubble both profit Selling and Shorting<br> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;- b)Essay he wrote on how markets are organized .There is a Scholarly biography written by Scottish Professor<br>
-viii)Adam Smith 
+viii)Adam Smith <br>
+ix)Walter Schloss - he trained warren to spot undervalued stocks, while he was working in Grahams office<br>
 
 # Books on Economics:
 
