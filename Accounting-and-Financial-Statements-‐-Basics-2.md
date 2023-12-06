@@ -7,7 +7,8 @@
 &emsp;&emsp;&emsp;&emsp;ii)He invests in companies which were trading at less than half of what they held in cash. He called it "buying a dollar for 50 cents".<br>
 &emsp;&emsp;&emsp;&emsp;iii)Never paying more than 10 times a company's earnings<br>
 &emsp;&emsp;&emsp;&emsp;iv)Selling the stock if it was up 50%<br>
-&emsp;&emsp;&emsp;&emsp;v)He used to have a broadly diversified portfolio containing hundred or more companies.
+&emsp;&emsp;&emsp;&emsp;v)He used to have a broadly diversified portfolio containing hundred or more companies.<br>
+&emsp;&emsp;&emsp;&emsp;vi)He was concentrated to find whether the company earned a profit or not<br>
 
 **Shortcomings of Graham:** <br>
 &emsp;&emsp;&emsp;&emsp;i)he didn't care about what kind of business he was buying<br>
@@ -53,4 +54,12 @@
 &emsp;&emsp;&emsp;&emsp;ii)Consistently carry a little or no debt<br>
 &emsp;&emsp;&emsp;&emsp;iii)Consistently not spend on large sums on R&D<br>
 &emsp;&emsp;&emsp;&emsp;iv)Consistent Earnings<br>
-&emsp;&emsp;&emsp;&emsp;v)Consistent growth in earnings <br>   
+&emsp;&emsp;&emsp;&emsp;v)Consistent growth in earnings <br>  
+
+#### What warren looks in an Income statement: 
+
+&emsp;&emsp;&emsp;&emsp;i)Whether the company needs to spend a lot on R&D to keep its competitive advantage alive<br>
+&emsp;&emsp;&emsp;&emsp;ii)Whether it needed to use a lot of leverage to make money<br>
+&emsp;&emsp;&emsp;&emsp;iii)He digs through expenses, because secret to making more money is spending less money<br>
+
+
