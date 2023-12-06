@@ -10,11 +10,13 @@ i)Companies that are bsy misleading the IRS are usually are usually misleading t
 ii)**Net earnings:**<br>
         &emsp;&emsp;&emsp;&emsp;Net earning showing a historical upwards trend<br>
         &emsp;&emsp;&emsp;&emsp;Companies with durable competative advantage will report higher percentage of net earnings to total revenue<br>
+iii)10Q - Quarterly financial report, 10K - Annual report<br>
 
 ## Income Statement:
    &emsp;&emsp;&emsp;&emsp;i)Its otherwise called as `P & L` statement<br>
    &emsp;&emsp;&emsp;&emsp;ii)Each company reports Income statement either in more detail or less detail.Also Banks and insurance companies reports in a different style<br>
-  &emsp;&emsp;&emsp;&emsp;iii)Its an `yearly` statement<br><br><br>
+  &emsp;&emsp;&emsp;&emsp;iii)It can be `yearly` or 3 month statement<br>
+ &emsp;&emsp;&emsp;&emsp;iv)This statement tells us how much money the `company earned during a set period` of time<br><br><br>
 The following are the individual components of Income Statement:<br>
    &emsp;&emsp;&emsp;&emsp;1)`Revenue` is the total sales happened for the company which is otherwise called as `Top-line growth`<br>
    &emsp;&emsp;&emsp;&emsp;2)`Operating Expenses` can be spending on R&D,TV commercials,rents,Selling(Sales,Marketing,Advertising),General & Administrative costs(rents,buildings,insurance,salaries,corporate buildings) which can also be called as overhead to the company<br>
@@ -38,6 +40,7 @@ The following are the individual components of Income Statement:<br>
 ## Balance Sheet:
 
 &emsp;&emsp;&emsp;&emsp;1)It shows Equity and liabilities at a point in time<br>
+&emsp;&emsp;&emsp;&emsp;2)This statement says `how much money the company has` in the bank and `how much money it owes`<br>
 
 The following are the individual components of Income Statement:<br>
 
@@ -54,6 +57,9 @@ The following are the individual components of Income Statement:<br>
 
 ![BalanceSheet_Detailed](https://github.com/VijayIndia/StockNews/assets/15185122/84e2a5f4-bdbf-4ffa-9df8-12222ca6abb8)
 
+## Cash Flow Statement:
+
+&emsp;&emsp;&emsp;&emsp;It tracks the cash that flows in and out of the business<br>
 
 # Financial Statements Dissected:
 ![finstatement](https://github.com/VijayIndia/StockNews/assets/15185122/5e654705-a7d5-4522-a459-69c51b4d9012)<br>
