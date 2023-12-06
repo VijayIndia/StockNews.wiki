@@ -50,7 +50,7 @@
 
 #### How Durable Competitive advantage of Company is found :
 
-&emsp;&emsp;&emsp;&emsp;i)Consistently high gross margins<br>
+&emsp;&emsp;&emsp;&emsp;i)Consistently high gross margins > 40% <br>
 &emsp;&emsp;&emsp;&emsp;ii)Consistently carry a little or no debt<br>
 &emsp;&emsp;&emsp;&emsp;iii)Consistently not spend on large sums on R&D<br>
 &emsp;&emsp;&emsp;&emsp;iv)Consistent Earnings<br>
@@ -61,5 +61,15 @@
 &emsp;&emsp;&emsp;&emsp;i)Whether the company needs to spend a lot on R&D to keep its competitive advantage alive<br>
 &emsp;&emsp;&emsp;&emsp;ii)Whether it needed to use a lot of leverage to make money<br>
 &emsp;&emsp;&emsp;&emsp;iii)He digs through expenses, because secret to making more money is spending less money<br>
+Gross Margin:<br>
+&emsp;&emsp;&emsp;&emsp;iv)Gross Margin > 40% has competitive advantage<br>
+&emsp;&emsp;&emsp;&emsp;v)Gross Margin < 40% has heavy competition which is affecting profit margins<br>
+&emsp;&emsp;&emsp;&emsp;vi)Gross margin < 20% means Agressive competition<br>
+&emsp;&emsp;&emsp;&emsp;vii)Track the Annual gross profit margin for the last 10 years to ensure that consistency is there <br>
+SGA:<br>
+&emsp;&emsp;&emsp;&emsp;i)Competitive advantage companies spend consistently same SGA every year For Example : 50% of Gross Profit every year,whereas non-competitive companies spending SGA varies <br>
+&emsp;&emsp;&emsp;&emsp;ii)SGA < 30 % consistently is fantastic<br>
+&emsp;&emsp;&emsp;&emsp;iii)Highly competitive advantage are also present in SGA > 30% and SGA < 80% <br>
+&emsp;&emsp;&emsp;&emsp;iv)SGA close to or > 100 % is a highly competitive company<br>
 
 
