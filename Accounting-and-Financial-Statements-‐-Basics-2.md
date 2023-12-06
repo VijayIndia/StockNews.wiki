@@ -17,8 +17,8 @@
 
 ## Warren buffet :
 #### How Warren overcame shortcomings of Graham: <br>
-&emsp;&emsp;&emsp;&emsp;i)He observed that some companies which graham sold after 50% up, continued to prosper year-over-year.He learned that some kind of competitive advantage that created monopoly-like economies allowing them to charge more or to sell-more of their products.<br>
-&emsp;&emsp;&emsp;&emsp;ii)He understood that if a companies competitive advantage could be maintained for a long period of time, then underlying value of business would continue to increase<br>
+&emsp;&emsp;&emsp;&emsp;i)He observed that some companies which graham sold after 50% up, continued to prosper year-over-year.He learned that some kind of competitive <br>&emsp;&emsp;&emsp;&emsp;advantage that created monopoly-like economies allowing them to charge more or to sell-more of their products.<br>
+&emsp;&emsp;&emsp;&emsp;ii)He understood that if a companies competitive advantage could be maintained for a long period of time, then underlying value of business would continue to <br>&emsp;&emsp;&emsp;&emsp;increase<br>
 &emsp;&emsp;&emsp;&emsp;iii)Those companies with durable competitive advantage had incredible business economics , so there is 0% chance of bankruptchy.<br>
 &emsp;&emsp;&emsp;&emsp;iv)When speculators driving the price of this competitive advantage stock is lesser, if we buy at that time then there is a lower risk of losing the money<br>
 &emsp;&emsp;&emsp;&emsp;iv)Lower stock price meaning a great upside potential for gain and longer he held on these positions, the more time he can get profit<br>
@@ -29,22 +29,28 @@
 &emsp;&emsp;&emsp;&emsp;i)Warren considers 3 basic business models<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a)Sell unique product - Coke,Pepsi,Hershey,Budweiser and so on <br> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b)Sell unique service - American express,H&R block<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;c)Low-cost buyer & seller of a product or service - Walmart, Nebraska furniture<br>
 
-#### Selling Unique Products: <br>
-&emsp;&emsp;&emsp;&emsp;i)Through promotions and their experience they have fulfilled customer needs ,warren considers it as owning a piece of consumer's mind<br>
-&emsp;&emsp;&emsp;&emsp;ii)When company owns consumer's mind, there is no need to change its products, so company also charges higher price and sell more of its products<br>
+#### &emsp;&emsp;&emsp;&emsp;Selling Unique Products: <br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)Through promotions and their experience they have fulfilled customer needs ,warren considers it as owning a piece of consumer's mind<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)When company owns consumer's mind, there is no need to change its products, so company also charges higher price and sell more of its products<br>
 
-#### Selling Unique Services: <br>
+#### &emsp;&emsp;&emsp;&emsp;Selling Unique Services: <br>
 
-&emsp;&emsp;Advantages:<br>
-&emsp;&emsp;&emsp;&emsp;i)Doesn't needed to spend on redesigning its products<br>
-&emsp;&emsp;&emsp;&emsp;ii)Doesn't needed to spend on production plant,warehouses<br>
-&emsp;&emsp;&emsp;&emsp;iii)If it owns a piece of consumer's mind,can produce better margins than selling unique Products<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Advantages:<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)Doesn't needed to spend on redesigning its products<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)Doesn't needed to spend on production plant,warehouses<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iii)If it owns a piece of consumer's mind,can produce better margins than selling unique Products<br>
 
-&emsp;&emsp;Disadvantages:<br>
-&emsp;&emsp;&emsp;&emsp;i)These companies should be institution specific not people specific like investment banking Ex: Salomon brothers because top talents can leave the firm to their clients and we can lose clients.Also in people specific business workers can demand and get large share of the firm's profits, so shareholders profit gets reduced
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Disadvantages:<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)These companies should be institution specific not people specific like investment banking Ex: Salomon brothers because top talents can <br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;leave the firm to their clients and we can lose clients.Also in people specific business workers can demand and get large share of the firm's profits,<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; so shareholders profit gets reduced
 
-#### Low-cost buyer & seller of a product or service:
-&emsp;&emsp;&emsp;&emsp;i)Instead of profit margins, they concentrate in large volumes with decreased profit margins<br>
-&emsp;&emsp;&emsp;&emsp;ii)Being best price in town which will will beat the competitors and still get higher margins than the competitor<br>
+#### &emsp;&emsp;&emsp;&emsp;Low-cost buyer & seller of a product or service:
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)Instead of profit margins, they concentrate in large volumes with decreased profit margins<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)Being best price in town which will will beat the competitors and still get higher margins than the competitor<br>
 
-   
+#### How Durable Competitive advantage of Company is found :
+
+&emsp;&emsp;&emsp;&emsp;i)Consistently high gross margins<br>
+&emsp;&emsp;&emsp;&emsp;ii)Consistently carry a little or no debt<br>
+&emsp;&emsp;&emsp;&emsp;iii)Consistently not spend on large sums on R&D<br>
+&emsp;&emsp;&emsp;&emsp;iv)Consistent Earnings<br>
+&emsp;&emsp;&emsp;&emsp;v)Consistent growth in earnings <br>   
