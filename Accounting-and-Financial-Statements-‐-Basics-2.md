@@ -71,5 +71,7 @@ SGA:<br>
 &emsp;&emsp;&emsp;&emsp;ii)SGA < 30 % consistently is fantastic<br>
 &emsp;&emsp;&emsp;&emsp;iii)Highly competitive advantage are also present in SGA > 30% and SGA < 80% <br>
 &emsp;&emsp;&emsp;&emsp;iv)SGA close to or > 100 % is a highly competitive company<br>
+R&D:<br>
+&emsp;&emsp;&emsp;&emsp;i)Companies with high R&D spending needed to invent something new to maintain the competitive advantage or else they might lose their competitive<br>&emsp;&emsp;&emsp;&emsp; advantage<br>
 
 
