@@ -39,3 +39,18 @@ It looks like this <br>
  &emsp;&emsp;&emsp;ii)Keep prices stable<br>
 
 
+Fed Meeting :<br>
+
+**Agenda:** <br>
+ &emsp;&emsp;&emsp;&emsp;i)Strong Job market and stable prices<br>
+ &emsp;&emsp;&emsp;&emsp;ii)Unemployment rate Should be low<br>
+&emsp;&emsp;&emsp;&emsp;iii)Strong wage gains<br>
+&emsp;&emsp;&emsp;&emsp;iv)Inflation rate expected in US around 2%<br>
+&emsp;&emsp;&emsp;&emsp;v)US Economy growth <br> 
+  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a)Growth in China and Europe has impact on it - Even incoming economic data is solid, but surveys on business & consumer sentiments have weaken<br>
+  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b)Reduction in Oil Price will lead to headline inflation
+
+MOM of Jan 2019 :<br>
+     i)
+
+
