@@ -48,7 +48,12 @@ Fed Meeting :<br>
 &emsp;&emsp;&emsp;&emsp;iv)Inflation rate expected in US around 2%<br>
 &emsp;&emsp;&emsp;&emsp;v)US Economy growth <br> 
   &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a)Growth in China and Europe has impact on it - Even incoming economic data is solid, but surveys on business & consumer sentiments have weaken<br>
-  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b)Reduction in Oil Price will lead to headline inflation
+  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b)Reduction in Oil Price will lead to headline inflation lower still
+
+i)Survey based on inflation<br>
+ii)Financial data based on inflation compensation<br>
+iii)balance risk of financial imbalance is lower<br>
+iv)balance sheet normalization - 
 
 MOM of Jan 2019 :<br>
      i)
