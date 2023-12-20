@@ -41,6 +41,9 @@
 # Moat :
 &emsp;&emsp;&emsp;&emsp;1.The little book that builds wealth by Pat Dorsey<br>
 
+# Redit Suggestions:
+&emsp;&emsp;&emsp;&emsp; https://www.reddit.com/r/ValueInvesting/comments/18ignms/the_best_book_for_starters/
+
 # Value Investing Influential People
 
 i)Philp Fischer<br>
