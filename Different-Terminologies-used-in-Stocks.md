@@ -10,7 +10,7 @@ P/B | Profit-to ||
 Industry P/E | ||
 Debt to Equity | ||
 EPS | Earnings Per Share | |
-
+EMEA Revenue| Europe Middle East Africa Revenue||
  
 
 Terminology | Meaning | Usage
