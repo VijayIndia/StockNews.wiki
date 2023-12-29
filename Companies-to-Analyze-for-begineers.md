@@ -1,3 +1,4 @@
+# Easy companies :
 1)Yum Brands - Reason is Franchise they say Restaurant Margins,Payback period, cost for setting up store,Franchise fee<br>
 2)Mcd        - Its also an Franchise, but its more into Real Estate company now , As land price appreciation is difficult to measure , so its difficult to analyze.<br>
 3)Apple      - <br>
@@ -8,7 +9,9 @@
 8)CAVA          - <br>
 9)Netflix       - It has ads other than it should be straightforward <br>
 
-Difficult ones are , As they don't provide granular details :<br>
+# Difficult companies : 
+
+ As they don't provide granular details :<br>
 
 1)Meta <br>
 2)Google <br>
