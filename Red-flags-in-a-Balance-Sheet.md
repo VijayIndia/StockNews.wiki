@@ -7,8 +7,10 @@
 # Company Redflags:
 
 &emsp;&emsp;1)Increase in shares outstanding YOY<br>
-&emsp;&emsp;2)Depending on acquisitions to grow<br>
+&emsp;&emsp;2)Depending on acquisitions to grow - when having more cashflow is fine , but for acquisition if they increase debt or dilute their stock then its bad<br>
 &emsp;&emsp;3)Company investing in an totally different kind of business . Ex: Theatre chain investing in gold mining company<br>
+&emsp;&emsp;4)Company which has High debt to equity and Net Profit is still red , whereas the company is buying fixed assets of significant value.These companies will file bankruptcy and will be acquired by founders for a lesser price.<br>
+&emsp;&emsp;5)If the Account receivables are growing faster than the revenue,that means company is not caring about the money to be paid<br>
 
 
 
@@ -25,6 +27,9 @@
 &emsp;&emsp;5)Recent massive upward momentum in the stock<br>
 &emsp;&emsp;6)Inventories and Account receivable increasing faster than sales (cash flow per share > EPS)<br>
 &emsp;&emsp;7)Current Liabilities > Current Assets<br>
+&emsp;&emsp;8)Weak ROE, FCF yield, or ROA depending on industry<br>
+&emsp;&emsp;9)Unsustainably high dividend yield
+
 
 
 
