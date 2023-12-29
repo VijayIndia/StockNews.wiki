@@ -1,0 +1,20 @@
+1)Yum Brands - Reason is Franchise they say Restaurant Margins,Payback period, cost for setting up store,Franchise fee<br>
+2)Mcd        - Its also an Franchise, but its more into Real Estate company now , As land price appreciation is difficult to measure , so its difficult to analyze.<br>
+3)Apple      - <br>
+4)Sylvamo    - <br>
+5)Sprouts Farmers Market - <br>
+6)Cisco Systems - <br>
+7)Crox          - <br>
+8)CAVA          - <br>
+9)Netflix       - It has ads other than it should be straightforward <br>
+
+Difficult ones are , As they don't provide granular details :<br>
+
+1)Meta <br>
+2)Google <br>
+3)Banks <br>
+4)Private Equity <br>
+
+Don't invest in cyclical stocks (boom and bust cycles,Interest rates) Ex: Car companies,Housing Market,Semiconductor,Recruitement companies<br>
+Don't invest in trendy(fashion) related companies , as we never know when the fashion changes<br>
+<br>
