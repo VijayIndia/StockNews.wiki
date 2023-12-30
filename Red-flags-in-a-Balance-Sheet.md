@@ -1,6 +1,6 @@
 # Management Redflags:
 
-&emsp;&emsp;1)Change in Management <br>
+&emsp;&emsp;1)Change in Management or Auditor or CFO or independent directors<br>
 &emsp;&emsp;2)Low Insider Ownership<br>
 &emsp;&emsp;3)Excessive Compensation with limited Share Ownership by Executives<br>
 
