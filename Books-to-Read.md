@@ -37,6 +37,7 @@
 # Identify Redflags in Financial Statements :
  &emsp;&emsp;&emsp;&emsp;1.Financial Shenanigans: How to Detect Accounting Gimmicks & Fraud in Financial Reports" by Howard Schilit and Jeremy Perler<br>
  &emsp;&emsp;&emsp;&emsp;2.Quality of Earnings by Thornton L. O'glove<br>
+ &emsp;&emsp;&emsp;&emsp;3.What's Behind the Numbers?: A Guide to Exposing Financial Chicanery and Avoiding Huge Losses in Your Portfolio<br>
 
 # Moat :
 &emsp;&emsp;&emsp;&emsp;1.The little book that builds wealth by Pat Dorsey<br>
