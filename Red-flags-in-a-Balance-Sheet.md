@@ -30,6 +30,10 @@
 &emsp;&emsp;8)Weak ROE, FCF yield, or ROA depending on industry<br>
 &emsp;&emsp;9)Unsustainably high dividend yield
 
+# Income Statement Redflags:
 
-
-
+Income statement |Details
+--|--
+Revenue |1)Getting only Advance , but adding it to Revenue even before full purchase is done<br>2)Record bonus revenue - Create fake entity and selling products to it and inflating revenue<br>
+Cost of Goods sold| Say that lot of inventory still exists and cost of Goods is less<br>
+Operating Expenses | 1)R&D - <br>
