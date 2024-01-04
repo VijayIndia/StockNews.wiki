@@ -42,6 +42,10 @@
 # Moat :
 &emsp;&emsp;&emsp;&emsp;1.The little book that builds wealth by Pat Dorsey<br>
 
+# Behavioral Finance :
+   Books written by daniel kahneman and amos tversky<br>
+     &emsp;&emsp;&emsp;&emsp;"Judgment Under Uncertainty: Heuristics and Biases" or "Choices, Values, and Frames" or "Thinking, Fast and Slow"<br>
+
 # Redit Suggestions:
 &emsp;&emsp;&emsp;&emsp; https://www.reddit.com/r/ValueInvesting/comments/18ignms/the_best_book_for_starters/
 
