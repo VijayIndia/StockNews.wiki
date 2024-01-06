@@ -21,6 +21,8 @@ The following are the individual components of Income Statement:<br>
    &emsp;&emsp;&emsp;&emsp;1)`Revenue` is the total sales happened for the company which is otherwise called as `Top-line growth`<br>
    &emsp;&emsp;&emsp;&emsp;2)`Operating Expenses` can be spending on R&D,TV commercials,rents,Selling(Sales,Marketing,Advertising),General & Administrative costs(rents,buildings,insurance,salaries,corporate buildings) which can also be called as overhead to the company<br>
    &emsp;&emsp;&emsp;&emsp;3)`Non Operating Expenses` can be Paying Debt Interest<br>
+   &emsp;&emsp;&emsp;&emsp;4)`Normalized Income` Income after removing recurring revenue and expenses<br>
+
   ##### Formulas:<br>
    &emsp;&emsp;&emsp;&emsp;1)`Gross Profit = Revenue - Cost of Goods sold` , <br>
    &emsp;&emsp;&emsp;&emsp;2)`Operating Income = Gross Profit - Operating Expenses`, Operating income is almost the profit without reducing Non Operating expenses<br>
