@@ -33,6 +33,7 @@ The following are the individual components of Income Statement:<br>
   &emsp;&emsp;&emsp;&emsp;6)`Gross Margin = Gross Profit/ Revenue` , which is also called as Gross Profit Margin<br> 
   &emsp;&emsp;&emsp;&emsp;7)`Operating Margin = Operating Income/Revenue` <br>
   &emsp;&emsp;&emsp;&emsp;8)`Net Margin = Net Income/Revenue` <br>
+  &emsp;&emsp;&emsp;&emsp;9)`EBIT` = Earnings before Interest Expense and Tax(`Whereas Interest income is still present, only interest expense is avoided`) <br>
 ##### Valuation Metrics(dividing Marketcap by following):
   &emsp;&emsp;&emsp;&emsp;9)`Price-to-Sales ratio = Market Cap/Total Revenue`<br>
   &emsp;&emsp;&emsp;&emsp;10)`Price-to-Gross Profit ratio = Market Cap/Gross Profit`<br>
