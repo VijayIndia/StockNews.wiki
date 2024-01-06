@@ -51,7 +51,8 @@ The following are the individual components of Income Statement:<br>
 &emsp;&emsp;&emsp;&emsp;`Long term Assets` - Assets which the company owns , but it doesn't plan to use in the next 12 months<br>
 &emsp;&emsp;&emsp;&emsp;`Marketable Securities` - Its similar to Cash & Equivalents section like T-bills or CD's but they 12 months < maturity > 3 months<br>
 &emsp;&emsp;&emsp;&emsp;`Long term Investments` - which are investments like buying shares in other companies which they don't have plans to sell in less than an year<br>
-&emsp;&emsp;&emsp;&emsp;`Intangible Assets` - Non-Physical property which is obtained by acquiring a different company like Intellectual Property,Goodwill-Premium paid to accquire other companies<br>
+&emsp;&emsp;&emsp;&emsp;`Intangible Assets` - Non-Physical property which is obtained by acquiring a different company like Intellectual Property,<br>
+&emsp;&emsp;&emsp;&emsp;`Goodwill`-Premium paid over the actual share price to acquire other companies(Ex: When actual share price of target firm is $10,we buy it at $12, so $2 is goodwill per share, $2*Number of shares purchased will be goodwill)<br>
 &emsp;&emsp;&emsp;&emsp;`Long-Term Debt` is otherwise called as Long-Term notes or bonds<br>
 ##### Formulas : 
 &emsp;&emsp;&emsp;&emsp;`Shareholder Equity(aka Networth) = Assets - Liabilities` which is represented in Balance sheet as<br>
