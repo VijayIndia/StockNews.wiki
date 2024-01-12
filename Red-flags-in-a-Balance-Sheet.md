@@ -3,6 +3,7 @@
 &emsp;&emsp;1)Change in Management or Auditor or CFO or independent directors<br>
 &emsp;&emsp;2)Low Insider Ownership<br>
 &emsp;&emsp;3)Excessive Compensation with limited Share Ownership by Executives<br>
+&emsp;&emsp;4)Company shareholders pledge shares, we can see that via Quarterly reports. If shareholders pledge more, that is also a bad sign, as it can recovered by Banks and sell those majority stocks which will affect the price<br>
 
 # Company Redflags:
 
