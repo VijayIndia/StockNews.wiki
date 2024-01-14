@@ -25,5 +25,9 @@ i)When inflation is too high, then investing in land is a better idea, whereas w
 ii)Return On Capital is very less<br>
 
 
+Different types of Investing:<br>
+&emsp;&emsp;&emsp;i)PMS - Portfolio Management Service, They don't need to disclose their investments to public.PMS have individual strategy for each investor based on their risk level<br>
+&emsp;&emsp;&emsp;ii)Hedge Fund (AIF) - This is introduced in india only from 2012.Hedge fund have a common strategy for the entire investment<br>
+
 
 
