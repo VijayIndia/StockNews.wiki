@@ -7,7 +7,7 @@
 &emsp;&emsp;&emsp;1)From delivering 100,000 vehicles in 2017 to currently delivering 1.81 million in 2023 , is expected to make 5 million deliveries/year by 2030<br> 
 &emsp;&emsp;&emsp;2)They also started designing its own batteries , instead of buying them.Also planning to reduce Battery Cell cost by 56% over the next several years<br>
 &emsp;&emsp;&emsp;3)Manufacturing cost per vehicle has dropped from $84000 in 2017 to $39,000 in 2022 which is around 50%. by concentrating more on midsize cars and suvs instead of making luxury cars and increasing scale.Their goal is to further reduce manufacturing costs by 50%<br>
-&emsp;&emsp;&emsp;4)Gross Profit Margin has increased from 20% in 2017 to 26% in 2023 excluding sale of Carbon credtis<br>
+&emsp;&emsp;&emsp;4)Gross Profit Margin has increased from 20% in 2017 to 26% in 2022 excluding sale of Carbon credtis. However it got reduced to 19% in 2023 due to price cuts <br>
 
 # Business Strategy:
 
@@ -21,6 +21,7 @@
 &emsp;&emsp;&emsp;3)Sells Solar Panels<br>
 &emsp;&emsp;&emsp;4)Sells Battery for Energy Storage (for home)<br>
 &emsp;&emsp;&emsp;5)Sells Carbon credit<br>
+&emsp;&emsp;&emsp;6)Selling cars to individuals and companies(fleet)<br>
 
 # New Models:
 
