@@ -4,9 +4,10 @@
 &emsp;&emsp;&emsp;EVs to see mass adoption, they need to reach cost and to match with petrol cars, will need to have Adequate range,Reduced Charging times,Availability of Charging infrastructure<br>
 
 # Teslas Goals:
-&emsp;&emsp;&emsp;From delivering 100,000 vehicles in 2017 to currently delivering 1.81 million in 2023 , is expected to make 5 million deliveries/year by 2030<br> 
-&emsp;&emsp;&emsp;They also started designing its own batteries , instead of buying them <br>
-&emsp;&emsp;&emsp;Their goal is to reduce manufacturing costs by 50%<br>
+&emsp;&emsp;&emsp;1)From delivering 100,000 vehicles in 2017 to currently delivering 1.81 million in 2023 , is expected to make 5 million deliveries/year by 2030<br> 
+&emsp;&emsp;&emsp;2)They also started designing its own batteries , instead of buying them.Also planning to reduce Battery Cell cost by 56% over the next several years<br>
+&emsp;&emsp;&emsp;3)Manufacturing cost per vehicle has dropped from $84000 in 2017 to $39,000 in 2022 which is around 50%. by concentrating more on midsize cars and suvs instead of making luxury cars and increasing scale.Their goal is to further reduce manufacturing costs by 50%<br>
+&emsp;&emsp;&emsp;4)Gross Profit Margin has increased from 20% in 2017 to 26% in 2023 excluding sale of Carbon credtis<br>
 
 # Business Strategy:
 
@@ -19,6 +20,7 @@
 &emsp;&emsp;&emsp;2)Sells Autonomous Driving Software<br>
 &emsp;&emsp;&emsp;3)Sells Solar Panels<br>
 &emsp;&emsp;&emsp;4)Sells Battery for Energy Storage (for home)<br>
+&emsp;&emsp;&emsp;5)Sells Carbon credit<br>
 
 # New Models:
 
@@ -48,6 +50,7 @@
 &emsp;&emsp;&emsp;1)Market Leader in EV cars since launch from Model S in 2012<br>
 &emsp;&emsp;&emsp;2)Teslas Extended range Evs already match the adequate range with petrol cars. Ex: Model S Plaid has 390 miles range<br>
 &emsp;&emsp;&emsp;3)Also expanding its Fast Supercharging networks in US,China,Europe<br>
+&emsp;&emsp;&emsp;4)Tesla will outearn its cost of capital over atleast next 10 years, after that with uncertanities from advancement of autonomous vehicle technologies<br>
 
 # Negatives:
  &emsp;&emsp;&emsp;Models with batteries made in china, Govt Subsidy is removed. Ex: Model 3<br>
