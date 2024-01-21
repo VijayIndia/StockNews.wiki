@@ -5,8 +5,8 @@ ROI| Return on Investment | |
 ROC| Return on Capital | |
 Free CashFlow| ||
 EBITDA |Companies Earnings before Taxes,Interest and any other expenses|Its also called top-line growth|
-P/E |Profit-to-Earnings ratio|Lower the PE ratio, its better to buy|i)company growing rapidly but don't have earnings yet<br> ii)company is in a industry which is gonna disappear in 5 years<br>
-P/B | Profit-to ||
+P/E |Price-to-Earnings ratio|Its Share Price/Diluted EPS for Trailing Twelve Months <br> Lower the PE ratio, its better to buy|i)company growing rapidly but don't have earnings yet<br> ii)company is in a industry which is gonna disappear in 5 years<br>
+P/B | Price-to-Book ratio ||
 Industry P/E | ||
 Debt to Equity | ||
 EPS | Earnings Per Share | |
