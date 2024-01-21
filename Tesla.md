@@ -46,6 +46,7 @@
 &emsp;&emsp;&emsp;6)Technology Patent is of less value , as competitors can create alternative designs<br>
 &emsp;&emsp;&emsp;7)More Miles per KWH than competitors Ex: Tesla Model 3 has 4.56 miles per KWH<br>
 &emsp;&emsp;&emsp;8)Building World's largest supercomputers to train self-driving AI <br>
+&emsp;&emsp;&emsp;9)They have avoided Dealership model, which is direct to consumer(Counter Positioning)<br>
 
 # Positives:
 &emsp;&emsp;&emsp;1)Market Leader in EV cars since launch from Model S in 2012<br>
