@@ -53,10 +53,14 @@
 &emsp;&emsp;&emsp;2)Teslas Extended range Evs already match the adequate range with petrol cars. Ex: Model S Plaid has 390 miles range<br>
 &emsp;&emsp;&emsp;3)Also expanding its Fast Supercharging networks in US,China,Europe<br>
 &emsp;&emsp;&emsp;4)Tesla will outearn its cost of capital over atleast next 10 years, after that with uncertanities from advancement of autonomous vehicle technologies<br>
+&emsp;&emsp;&emsp;5)Competitors like Nikola,Protera,Faraday all are running out of cash<br>
+
 
 # Negatives:
  &emsp;&emsp;&emsp;Models with batteries made in china, Govt Subsidy is removed. Ex: Model 3<br>
  &emsp;&emsp;&emsp;Solar Panels and Battery cost will reduce faster than Tesla can reduce <br>
+ &emsp;&emsp;&emsp;Musk consumes drugs<br>
+
 
 # Why Stock price dipped in 2022 to $100:
  &emsp;&emsp;&emsp;1)Tesla has been fined about $2.2 million by a South Korean regulator for providing wrong driving range<br>
