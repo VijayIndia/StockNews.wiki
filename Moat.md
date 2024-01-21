@@ -57,4 +57,13 @@
 
 ![WarrenBuffettRuleOfthumb](https://github.com/VijayIndia/StockNews/assets/15185122/6123b8f6-a631-410c-ad44-db80246496db)
 
+Moat:<br>
 
+&emsp;&emsp;&emsp;&emsp;i)Network Effect<br>
+&emsp;&emsp;&emsp;&emsp;ii)Switching Costs<br>
+&emsp;&emsp;&emsp;&emsp;iii)Low Cost Advantage<br>
+&emsp;&emsp;&emsp;&emsp;iv)Intangible(Brand,Patents)<br>
+&emsp;&emsp;&emsp;&emsp;v)Counter Positioning - Sell Something in a differentiated way , where competitors can't match you<br>
+&emsp;&emsp;&emsp;&emsp;vi)Optionality - Different options to choose within the company<br>
+&emsp;&emsp;&emsp;&emsp;vii)Concentration
+&emsp;&emsp;&emsp;&emsp;viii)Glassdoor reviews
