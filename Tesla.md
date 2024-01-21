@@ -57,3 +57,16 @@
  &emsp;&emsp;&emsp;Models with batteries made in china, Govt Subsidy is removed. Ex: Model 3<br>
  &emsp;&emsp;&emsp;Solar Panels and Battery cost will reduce faster than Tesla can reduce <br>
 
+# Why Stock price dipped in 2022 to $100:
+ &emsp;&emsp;&emsp;1)Tesla has been fined about $2.2 million by a South Korean regulator for providing wrong driving range<br>
+ &emsp;&emsp;&emsp;2)Production issues in Shanghai<br>
+ &emsp;&emsp;&emsp;3)Investment in Twitter<br>
+ &emsp;&emsp;&emsp;4)It didn't bring any new Model<br>
+ &emsp;&emsp;&emsp;5)Musk sold 19 billion worth of tesla shares<br>
+ &emsp;&emsp;&emsp;6)It was fined $130 million in damages for Black former worker<br>
+ &emsp;&emsp;&emsp;7)It recalled 135,000 cars of Model S & Model X in US, 285,000 vehicles in china for its touch screen failures<br>
+
+# Threats to Tesla:<br>
+ &emsp;&emsp;&emsp;1)US-China relationship, as around 30% of overall revenue is generated in china<br>
+ &emsp;&emsp;&emsp;2)Stronger Dollar value, Lower domestic sales & won't be able to compete with the current price in EU & China,so revenue generated will be lesser<br>
+
