@@ -13,7 +13,7 @@
 
 ## Yield Curve:
 &emsp;&emsp;&emsp;i)Bank of Japan(BOJ) buys Government bonds to defend the 0% interest rate<br> 
-&emsp;&emsp;&emsp;ii)Most of the Government issued bonds are bought by BOJ<br> 
+&emsp;&emsp;&emsp;ii)More than 50 % of Japanese Govt bonds issued are owned by BOJ <br> 
 &emsp;&emsp;&emsp;iii)It increased from buying 10 trillion yen to 20 trillion yen (post pandemic)<br>
 
 ## Economic Recovery:
