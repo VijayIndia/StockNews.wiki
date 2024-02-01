@@ -64,13 +64,14 @@ Important Historical facts about Federal Interest Rate:<br>
 
 &emsp;&emsp;&emsp;&emsp;&emsp;i)10-yr Bond is sold by US govt at a fixed interest rate. Interest rate provided by bonds are called as yields<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;ii)These bonds can be resold in bond market.<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;iii)Fed interest rate(Short-term interest rate) vs Bond-yield (Long-term interest rate).Even when Fed interest rate is 0%, Bond yield rate was provided at 2.5% from 2009 to 2017<br>
 Lets assume old bonds are bought from US govt for $1000 at fixed 4% yield which will provide $40/yearly<br>
 
 **When Fed interest rate increases :**<br>
 &emsp;&emsp;&emsp;&emsp; -> Newly issued bonds receive higher yield(Ex:5%) , whereas old issued bond comparitively receive lesser yield(4%), <br>&emsp;&emsp;&emsp;&emsp; ->So inorder to match the old bond yield with new one , Market will downgrade the price of old bond (Ex:from $1000 to $800),<br>&emsp;&emsp;&emsp;&emsp; ->so now as we get $40/yearly and with the old bond trade purchase price of $800(instead of original $1000)which is almost 5% similar to what is received in newer bonds<br> 
 
 **When Fed interest rate decreases :**<br>
-&emsp;&emsp;&emsp;&emsp; -> Newly issued bonds receive lower yield(Ex:3%) , whereas old issued bond comparitively receive higher yield(4%), <br>&emsp;&emsp;&emsp;&emsp; ->So inorder to match the old bond yield with new one , Market will upgrade the price of old bond (Ex:from $1000 to $1333),<br>&emsp;&emsp;&emsp;&emsp; ->so now as we get $40/yearly and with the old bond trade purchase price of $1300(instead of original $1000)which is almost 3% similar to what is received in newer bonds<br> 
+&emsp;&emsp;-> Newly issued bonds receive lower yield(Ex:3%) , whereas old issued bond comparitively receive higher yield(4%),<br>&emsp;&emsp; ->So inorder to match the old bond yield with new one , Market will upgrade the price of old bond (Ex:from $1000 to $1333),<br>&emsp;&emsp; ->so now as we get $40/yearly and with the old bond trade purchase price of $1300(instead of original $1000)which is almost 3% similar to what is received in newer bonds<br> 
 
 So based on the above 2 scenarios, Bond Prices are inversely proportional to Yield<br>
 
