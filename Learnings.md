@@ -39,6 +39,8 @@
 can be because that sector can be in bear market. Ex: Activision blizzard from 2012 to 2015<br>
 &emsp;&emsp;&emsp;iv)Same-Store Sales is a way to measure, retail industry.For Ex: We can identify what part of sales growth is coming from existing shops vs new shops<br>
 &emsp;&emsp;&emsp;v)Moat can change from time-to-time.After 2008 recession , as spending on organic were less, so only whole foods was in market.Ex: Wholefoods was King of Organics in 2008 to 2015 , which was pulled down by competitors like walmart,Kroger,Costco.<br>
-&emsp;&emsp;&emsp;vi)if you see in the image, retail industry has a very thin margin.Even with a gross profit margin increase of 1%, Net profit trippled and similarly while grossprofit & netprofit decreases in a similar fashion.<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;![Screenshot 2024-02-01 at 7 08 55 PM](https://github.com/VijayIndia/StockNews/assets/15185122/0154637c-eef8-49c4-bda8-4e9045c79cf3)
-
+&emsp;&emsp;&emsp;vi)if you see in the image, retail industry has a very thin margin.Even with a gross profit margin increase of 1%, Net profit trippled and similarly while grossprofit & netprofit decreases in a similar fashion.(If similar scenario happens, we needed to watch for 2 or 3 Quarterly earnings and if management is not giving logical explanation ,then exit)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;![Screenshot 2024-02-01 at 7 08 55 PM](https://github.com/VijayIndia/StockNews/assets/15185122/0154637c-eef8-49c4-bda8-4e9045c79cf3)<br>
+&emsp;&emsp;&emsp;vii)Look for Expanding Gross margin,Brand name is more important then check for Low Marketing costs(Sales&Marketing in percentage of Gross Profit),Low cost production<br>
+&emsp;&emsp;&emsp;viii)if a premium brand is chasing growth and selling everywhere, its gonna destroy the brand name and it will crash. Ex: Under Armour,Michael Kors premium clothing brands selling at discount stores<br>
+&emsp;&emsp;&emsp;ix)Valuation for growth Companies is ok for companies with MarketCap < 5 billion , but not ok for MarketCap > 50 billion(Needs to be updated)<br>
