@@ -35,3 +35,10 @@
 # Brian Feroldi Learnings:
 &emsp;&emsp;&emsp;i)In short term, Stock price goes up or down based on how investors feel about the company, whereas in long-term it moves based on earnings<br>
 &emsp;&emsp;&emsp;ii)When a dividend yield is high,needed to check whether its because stock prices came down(because of bad business model), if so there is a chaunce to lose the capital itself<br>
+&emsp;&emsp;&emsp;iii)There can be sector-wise bull and bear markets, A good company with good earnings but still stock price wasn't moving up
+can be because that sector can be in bear market. Ex: Activision blizzard from 2012 to 2015<br>
+&emsp;&emsp;&emsp;iv)Same-Store Sales is a way to measure, retail industry.For Ex: We can identify what part of sales growth is coming from existing shops vs new shops<br>
+&emsp;&emsp;&emsp;v)Moat can change from time-to-time.After 2008 recession , as spending on organic were less, so only whole foods was in market.Ex: Wholefoods was King of Organics in 2008 to 2015 , which was pulled down by competitors like walmart,Kroger,Costco.<br>
+&emsp;&emsp;&emsp;vi)if you see in the image, retail industry has a very thin margin.Even with a gross profit margin increase of 1%, Net profit trippled and similarly while grossprofit & netprofit decreases in a similar fashion.<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;![Screenshot 2024-02-01 at 7 08 55 PM](https://github.com/VijayIndia/StockNews/assets/15185122/0154637c-eef8-49c4-bda8-4e9045c79cf3)
+
