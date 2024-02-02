@@ -1,5 +1,11 @@
 # Japanese Economy :
 
+## Overview :
+
+&emsp;&emsp;&emsp;People spend less money -> Economy is not good -> so inflation is very low or doesn't exist<br>
+&emsp;&emsp;&emsp;So Govt is not increasing short-term interest rates and maintaining interest rate at 0%, so no body is ready to buy the bonds at 0% , <br>
+&emsp;&emsp;&emsp;BOj(Reserve bank) buys more than 50% of the bonds<br>
+
 ## Yen :
 &emsp;&emsp;&emsp;i)Japanese Yen is the 3rd most valued Currency<br>
 &emsp;&emsp;&emsp;ii)Whenever US dollar decreases its value or US goes to recession , Yen is considered as reliable place for investment <br>
@@ -25,3 +31,15 @@
 ## Stocks to buy:<br>
 
 &emsp;&emsp;&emsp;ii)Japanese Stocks which has lower PE<br>
+
+## Reasons to invest in Japan :<br>
+
+&emsp;&emsp;&emsp;i)China-America ties are not going to get better.People are taking out money from China & Russia and investing in Japan<br>
+&emsp;&emsp;&emsp;ii)Japan is trying to increase inflation,because of inflation , the Earnings of the companies will rise <br> 
+&emsp;&emsp;&emsp;iii)Once big electronics companies such as Sony,Sanya,Sharp,Panasonic and soft Core memories were made in japan.So in the future chip makers from japan might get benefited<br>
+ 
+
+ 
+ 
+
+
