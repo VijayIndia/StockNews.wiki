@@ -58,22 +58,33 @@ Next 12 Months(NTM) or forecasted results is used especially for rapidly growing
 
 **Stage of Business Cycle:** <br>
 
-**Startup :** <br>
+**Startup :** (Marc Andressen)<br>
 &emsp;&emsp;&emsp;i)Just Launching a Product or Service & establishing Product Market fit<br>
 &emsp;&emsp;&emsp;ii)Hiring Crazy & building<br>
 &emsp;&emsp;&emsp;iii)Little Revenue & Loses Money are actually growing over time<br>
 
-**Hyper Growth:**<br>
+**Hyper Growth:**(Cathy Wood,David Gardner)<br>
 &emsp;&emsp;&emsp;i)Found Product Market fit <br>
 &emsp;&emsp;&emsp;ii)Spending a lot of money to meet the demand in future<br>
 &emsp;&emsp;&emsp;iii)More Revenue but Loses are peaking and loses are more than the revenue<br>
 
-**Self Funding:**<br>
+**Self Funding:**(Cathy Wood,David Gardner)<br>
 &emsp;&emsp;&emsp;i)Companies in this phase are no longer dependent on outside investors<br> 
 &emsp;&emsp;&emsp;ii)Also they are in Either a) or b) scenarios<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a)They are break-even with the Spendings & Revenue<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b)Also in this phase,Revenue is rapidly growing & has reached profitability<br>
 
+**Operating Leverage:**(Peter Lynch,Mohnish Pabrai)<br>
+&emsp;&emsp;&emsp;i)Revenue growing but at a slower pace than previous stages <br>
+&emsp;&emsp;&emsp;ii)Company is only focused on increasing Profitability<br>
+
+**Capital Return:**(Peter Lynch,Mohnish Pabrai)(Warren buffett,Charlie Munger)<br>
+&emsp;&emsp;&emsp;i)Revenue is still growing<br>
+&emsp;&emsp;&emsp;ii)Returning capital to its shareholders - either a)Debt repayment,b)Acquisition,c)Stock repurchase,d)Stock dividend<br>  
+
+**Decline:**(Ben Graham,Michael Burry)<br>
+&emsp;&emsp;&emsp;i)Revenue will fall and profitability will fall<br> 
+&emsp;&emsp;&emsp;ii)It will either be acquired or bankruptcy filed<br>
 
 
 
