@@ -85,6 +85,5 @@ Next 12 Months(NTM) or forecasted results is used especially for rapidly growing
 **Decline:**(Ben Graham,Michael Burry)<br>
 &emsp;&emsp;&emsp;i)Revenue will fall and profitability will fall<br> 
 &emsp;&emsp;&emsp;ii)It will either be acquired or bankruptcy filed<br>
-
-
+&emsp;&emsp;&emsp;ii)Ben Graham,Michael Burry will also get into this phase as long as the valuations are cheap<br>
 
