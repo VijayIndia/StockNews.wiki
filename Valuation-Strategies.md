@@ -59,34 +59,15 @@ iv)Next 12 Months(NTM) or forecasted results is used especially for rapidly grow
 
 **Stage of Business Cycle:** <br>
 
-**Startup :** (Marc Andressen)<br>
-&emsp;&emsp;&emsp;i)Just Launching a Product or Service & establishing Product Market fit<br>
-&emsp;&emsp;&emsp;ii)Hiring Crazy & building<br>
-&emsp;&emsp;&emsp;iii)Little Revenue & Loses Money are actually growing over time<br>
+Stage | Details | Notable people| Notes
+---|---|---|--
+Startup|i)Just Launching a Product or Service & establishing Product Market fit<br>ii)Hiring Crazy & building<br>iii)Little Revenue & Loses Money are actually growing over time<br>|Marc Andressen|
+Hyper Growth|i)Found Product Market fit <br>ii)Spending a lot of money to meet the demand in future<br>iii)More Revenue but Loses are peaking and loses are more than the revenue<br>|Cathy Wood,David Gardner|
+Self Funding|i)Companies in this phase are no longer dependent on outside investors<br>ii)Also they are in Either a) or b) scenarios<br>&emsp;&emsp;&emsp;a)They are break-even with the Spendings & Revenue<br>&emsp;&emsp;&emsp;b)Also in this phase,Revenue is rapidly growing & has reached profitability<br>|Cathy Wood,David Gardner|
+Operating Leverage|i)Revenue growing but at a slower pace than previous stages <br>ii)Company is only focused on increasing Profitability<br>|Peter Lynch,Mohnish Pabrai|
+Capital Return|i)Revenue is still growing<br>ii)Returning capital to its shareholders - either <br>&emsp;&emsp;&emsp;a)Debt repayment<br>&emsp;&emsp;&emsp;b)Acquisition<br>&emsp;&emsp;&emsp;c)Stock repurchase,<br>&emsp;&emsp;&emsp;d)Stock dividend<br>| Peter Lynch,Mohnish Pabrai<br>Warren buffett,Charlie Munger<br>
+Decline|i)Revenue will fall and profitability will fall<br>ii)It will either be acquired or bankruptcy filed<br>iii)Ben Graham,Michael Burry will also get into this phase as long as the valuations are cheap<br>|Ben Graham,Michael Burry|
 
-**Hyper Growth:**(Cathy Wood,David Gardner)<br>
-&emsp;&emsp;&emsp;i)Found Product Market fit <br>
-&emsp;&emsp;&emsp;ii)Spending a lot of money to meet the demand in future<br>
-&emsp;&emsp;&emsp;iii)More Revenue but Loses are peaking and loses are more than the revenue<br>
-
-**Self Funding:**(Cathy Wood,David Gardner)<br>
-&emsp;&emsp;&emsp;i)Companies in this phase are no longer dependent on outside investors<br> 
-&emsp;&emsp;&emsp;ii)Also they are in Either a) or b) scenarios<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a)They are break-even with the Spendings & Revenue<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b)Also in this phase,Revenue is rapidly growing & has reached profitability<br>
-
-**Operating Leverage:**(Peter Lynch,Mohnish Pabrai)<br>
-&emsp;&emsp;&emsp;i)Revenue growing but at a slower pace than previous stages <br>
-&emsp;&emsp;&emsp;ii)Company is only focused on increasing Profitability<br>
-
-**Capital Return:**(Peter Lynch,Mohnish Pabrai)(Warren buffett,Charlie Munger)<br>
-&emsp;&emsp;&emsp;i)Revenue is still growing<br>
-&emsp;&emsp;&emsp;ii)Returning capital to its shareholders - either a)Debt repayment,b)Acquisition,c)Stock repurchase,d)Stock dividend<br>  
-
-**Decline:**(Ben Graham,Michael Burry)<br>
-&emsp;&emsp;&emsp;i)Revenue will fall and profitability will fall<br> 
-&emsp;&emsp;&emsp;ii)It will either be acquired or bankruptcy filed<br>
-&emsp;&emsp;&emsp;ii)Ben Graham,Michael Burry will also get into this phase as long as the valuations are cheap<br>
 
 // Needed to be updated/formatted 
 Non-Profit Making Companies Metrics:
@@ -105,7 +86,7 @@ High PE ratio Companies Metrics :
     i)High Quality companies are traded at high PE 
     ii)Do DCF & Reverse DCF and see what its providing after 5 years 
     ii)Stronger the moat or Sustainable competitive advantage 
-    iii)Earnings are more reliable 
+    iii)Earnings are more reliable in high quality companies
 
 Tam : 
     -> Investor Relations 
