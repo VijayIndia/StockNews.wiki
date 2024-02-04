@@ -19,8 +19,9 @@ Choosing Valuation Mindset Spectrum based on the following factors :<br>
 &emsp;&emsp;&emsp;&emsp;iii)Bargain Hunter<br>
 &emsp;&emsp;&emsp;&emsp;iv)Upside vs Downside<br>
 
+**Investors to Valuation Methodology:** <br>
 
-Type of Company|Valuation Methodology|People
+Type of Investors|Valuation Methodology|Notable People
 --|--|--
 Venture Capitalist | Total Addressable Market(TAM) | Cathy wood,David Gardner,Marc Andressen
 Growth & Value investor|Multiples - Trailing Twelve Months(TTM) and Next 12 Months(NTM) | Chuck Akre,Peter Lynch,Terry Smith
@@ -61,11 +62,11 @@ iv)Next 12 Months(NTM) or forecasted results is used especially for rapidly grow
 
 Stage | Details | Notable people| Notes
 ---|---|---|--
-Startup|i)Just Launching a Product or Service & establishing Product Market fit<br>ii)Hiring Crazy & building<br>iii)Little Revenue & Loses Money are actually growing over time<br>|Marc Andressen|
+Startup|i)Just Launching a Product or Service & establishing Product Market fit<br>ii)Hiring Crazy & building<br>iii)Little Revenue & Loses Money are actually growing over time<br>|Marc Andressen|Tam related documents are present in <br>&emsp;&emsp;a)Investor Relations<br>&emsp;&emsp;b)SEC doc - 10K or S1<br>&emsp;&emsp;c)Its only useful when the company is in early stage startup and not useful in other places<br>| 
 Hyper Growth|i)Found Product Market fit <br>ii)Spending a lot of money to meet the demand in future<br>iii)More Revenue but Loses are peaking and loses are more than the revenue<br>|Cathy Wood,David Gardner|
 Self Funding|i)Companies in this phase are no longer dependent on outside investors<br>ii)Also they are in Either a) or b) scenarios<br>&emsp;&emsp;&emsp;a)They are break-even with the Spendings & Revenue<br>&emsp;&emsp;&emsp;b)Also in this phase,Revenue is rapidly growing & has reached profitability<br>|Cathy Wood,David Gardner|
 Operating Leverage|i)Revenue growing but at a slower pace than previous stages <br>ii)Company is only focused on increasing Profitability<br>|Peter Lynch,Mohnish Pabrai|
-Capital Return|i)Revenue is still growing<br>ii)Returning capital to its shareholders - either <br>&emsp;&emsp;&emsp;a)Debt repayment<br>&emsp;&emsp;&emsp;b)Acquisition<br>&emsp;&emsp;&emsp;c)Stock repurchase,<br>&emsp;&emsp;&emsp;d)Stock dividend<br>| Peter Lynch,Mohnish Pabrai<br>Warren buffett,Charlie Munger<br>
+Capital Return|i)Revenue is still growing<br>ii)Returning capital to its shareholders - either <br>&emsp;&emsp;&emsp;a)Debt repayment<br>&emsp;&emsp;&emsp;b)Acquisition<br>&emsp;&emsp;&emsp;c)Stock repurchase,<br>&emsp;&emsp;&emsp;d)Stock dividend<br>| Peter Lynch,Mohnish Pabrai<br>Warren buffett,Charlie Munger<br>|**Why do Companies have high PE ?**<br>&emsp;i)High Quality companies are always traded at high PE<br>&emsp;ii)They have Stronger the moat or Sustainable competitive advantage<br>&emsp;iii)Earnings are more reliable in high quality companies<br>**How to evaluate High PE ratio Company?**<br>&emsp;i)Do DCF & Reverse DCF and see what results are after 5 years<br>  |
 Decline|i)Revenue will fall and profitability will fall<br>ii)It will either be acquired or bankruptcy filed<br>iii)Ben Graham,Michael Burry will also get into this phase as long as the valuations are cheap<br>|Ben Graham,Michael Burry|
 
 
@@ -82,13 +83,3 @@ Needed details for the past 12 months
       Free Cash flow - Gas putting in or coming out
       
 
-High PE ratio Companies Metrics : 
-    i)High Quality companies are traded at high PE 
-    ii)Do DCF & Reverse DCF and see what its providing after 5 years 
-    ii)Stronger the moat or Sustainable competitive advantage 
-    iii)Earnings are more reliable in high quality companies
-
-Tam : 
-    -> Investor Relations 
-    -> SEC doc - 10K or S1 
-    -> Its only useful when the company is in early stage startup and not useful in other places 
