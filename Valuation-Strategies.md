@@ -27,6 +27,15 @@ Venture Capitalist | Total Addressable Market(TAM) | Cathy wood,David Gardner,Ma
 Value Investors|Discounted Cash flow|
 Middle of Growth and Value investors|Reverse Discounted Cash Flow|
 
+**1) Total Addressable Market :**<br>
+
+This is an example of Uber<br>
+![Screenshot 2024-02-03 at 8 02 26 PM](https://github.com/VijayIndia/StockNews/assets/15185122/ab0284ab-45fe-41c4-82ea-d66543645a40)<br>
+Total Addressable Markets are not fixed market size, it can grow or shrink as time passes<br>
+Valuation = Annual Revenue Target * How much Market share company can get * How much profit margin the company can get <br>
+
+**2) Multiples:**<br> 
+
 # Valuation Mindset Spectrum:
 
 ![Screenshot 2024-02-02 at 7 45 41 PM](https://github.com/VijayIndia/StockNews/assets/15185122/db463dd7-53f1-480b-bd2c-3b139c42662f)
