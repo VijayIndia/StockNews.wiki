@@ -19,7 +19,7 @@ Choosing Valuation Mindset Spectrum based on the following factors :<br>
 &emsp;&emsp;&emsp;&emsp;iii)Bargain Hunter<br>
 &emsp;&emsp;&emsp;&emsp;iv)Upside vs Downside<br>
 
-**Investors to Valuation Methodology:** <br>
+**Mapping between Investing style to Valuation Methodology:** <br>
 
 Type of Investors|Valuation Methodology|Notable People
 --|--|--
@@ -27,6 +27,8 @@ Venture Capitalist | Total Addressable Market(TAM) | Cathy wood,David Gardner,Ma
 Growth & Value investor|Multiples - Trailing Twelve Months(TTM) and Next 12 Months(NTM) | Chuck Akre,Peter Lynch,Terry Smith
 Value Investors|Discounted Cash flow|
 GARP investors|Reverse Discounted Cash Flow|
+
+## Types of Valuation Methodology:
 
 **1) Total Addressable Market :**<br>
 
@@ -54,10 +56,6 @@ iv)Next 12 Months(NTM) or forecasted results is used especially for rapidly grow
 
 &emsp;&emsp;&emsp; we are assuming the Growth of a company and projecting it.<br>
 
-# Valuation Mindset Spectrum:
-
-![Screenshot 2024-02-02 at 7 45 41 PM](https://github.com/VijayIndia/StockNews/assets/15185122/db463dd7-53f1-480b-bd2c-3b139c42662f)
-
 **Stage of Business Cycle:** <br>
 
 Stage | Details | Notable people| Notes
@@ -69,5 +67,8 @@ Operating Leverage|i)Revenue growing but at a slower pace than previous stages <
 Capital Return|i)Revenue is still growing<br>ii)Returning capital to its shareholders - either <br>&emsp;&emsp;&emsp;a)Debt repayment<br>&emsp;&emsp;&emsp;b)Acquisition<br>&emsp;&emsp;&emsp;c)Stock repurchase,<br>&emsp;&emsp;&emsp;d)Stock dividend<br>| Peter Lynch,Mohnish Pabrai<br>Warren buffett,Charlie Munger<br>|**Why do Companies have high PE ?**<br>&emsp;i)High Quality companies are always traded at high PE<br>&emsp;ii)They have Stronger the moat or Sustainable competitive advantage<br>&emsp;iii)Earnings are more reliable in high quality companies<br>**How to evaluate High PE ratio Company?**<br>&emsp;i)Do DCF & Reverse DCF and see what results are after 5 years<br>  |
 Decline|i)Revenue will fall and profitability will fall<br>ii)It will either be acquired or bankruptcy filed<br>iii)Ben Graham,Michael Burry will also get into this phase as long as the valuations are cheap<br>|Ben Graham,Michael Burry|
 
+# Mapping between Business Growth Cycle and Valuation:
+
+![Screenshot 2024-02-02 at 7 45 41 PM](https://github.com/VijayIndia/StockNews/assets/15185122/db463dd7-53f1-480b-bd2c-3b139c42662f)
       
 
