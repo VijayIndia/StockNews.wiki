@@ -87,3 +87,27 @@ iv)Next 12 Months(NTM) or forecasted results is used especially for rapidly grow
 &emsp;&emsp;&emsp;i)Revenue will fall and profitability will fall<br> 
 &emsp;&emsp;&emsp;ii)It will either be acquired or bankruptcy filed<br>
 &emsp;&emsp;&emsp;ii)Ben Graham,Michael Burry will also get into this phase as long as the valuations are cheap<br>
+
+// Needed to be updated/formatted 
+Non-Profit Making Companies Metrics:
+
+Free Cash flow is important - generating Free Cash flow and be not profitable on a Gaap basis 
+Revenue growth rate - Even if its not profitable, they needed to grow their revenue 
+Gross Margins - Gross Margins needs to be expanding 
+Leverage - 
+Needed details for the past 12 months 
+      Cash position - Its like gas in the tank 
+      Debt Position - 
+      Free Cash flow - Gas putting in or coming out
+      
+
+High PE ratio Companies Metrics : 
+    i)High Quality companies are traded at high PE 
+    ii)Do DCF & Reverse DCF and see what its providing after 5 years 
+    ii)Stronger the moat or Sustainable competitive advantage 
+    iii)Earnings are more reliable 
+
+Tam : 
+    -> Investor Relations 
+    -> SEC doc - 10K or S1 
+    -> Its only useful when the company is in early stage startup and not useful in other places 
