@@ -71,4 +71,5 @@ Decline|i)Revenue will fall and profitability will fall<br>ii)It will either be 
 
 ![Screenshot 2024-02-02 at 7 45 41 PM](https://github.com/VijayIndia/StockNews/assets/15185122/db463dd7-53f1-480b-bd2c-3b139c42662f)
       
+![Screenshot 2024-02-04 at 1 04 40 PM](https://github.com/VijayIndia/StockNews/assets/15185122/3bbb1427-d5bd-44c1-ab06-0b96ce1809c8)
 
