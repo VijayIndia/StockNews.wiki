@@ -69,7 +69,17 @@ Decline|i)Revenue and profitability will fall<br>ii)Taking on More Debt<br>iii)I
 
 # Mapping between Business Growth Cycle and Valuation:
 
+![Screenshot 2024-02-04 at 6 01 39 PM](https://github.com/VijayIndia/StockNews/assets/15185122/406357c3-2e73-4773-9980-72bd237f0e4f)
+
 ![Screenshot 2024-02-02 at 7 45 41 PM](https://github.com/VijayIndia/StockNews/assets/15185122/db463dd7-53f1-480b-bd2c-3b139c42662f)
       
 ![Screenshot 2024-02-04 at 1 04 40 PM](https://github.com/VijayIndia/StockNews/assets/15185122/3bbb1427-d5bd-44c1-ab06-0b96ce1809c8)
+
+How to identify a company is in which Business Growth Cycle :<br>
+i)Using the following parameters from Income statement<br> 
+![Screenshot 2024-02-04 at 6 04 27 PM](https://github.com/VijayIndia/StockNews/assets/15185122/bfe2f159-730a-4d34-aaca-2201bba0d1c4)
+
+Mapping between Income statement and Business Growth Cycle: <br>
+i)Increasing Shares count > 10% /year is considered as Increasing rapidly<br>
+![Screenshot 2024-02-04 at 6 14 18 PM](https://github.com/VijayIndia/StockNews/assets/15185122/1aec95c6-a714-41da-a667-b2c6d36961b9)
 
