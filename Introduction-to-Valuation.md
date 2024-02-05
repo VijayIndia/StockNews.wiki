@@ -83,3 +83,4 @@ Mapping between Income statement and Business Growth Cycle: <br>
 i)Increasing Shares count > 10% /year is considered as Increasing rapidly<br>
 ![Screenshot 2024-02-04 at 6 14 18 PM](https://github.com/VijayIndia/StockNews/assets/15185122/1aec95c6-a714-41da-a667-b2c6d36961b9)
 
+Diluting Shares < 3% should be good , if its greater then its not a good thing
