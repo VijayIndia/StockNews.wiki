@@ -51,6 +51,14 @@ Future P/E ratio|i)We can provide the P/E of S&P500 which is 15 for the last 100
 
 Form to do these valuations : https://docs.google.com/spreadsheets/d/1pMwQsFwEW9JLjLKSWmnqKuQIjZfrllSaHKMtZ39nr10/<br>
 
+**Advantages vs Disadvantages:** <br>
+
+Advantages | Disadvantages
+--|--
+Easy | Overly simplified
+Highlights the Upside Potential|Assumptions can be Unrealistic
+Few assumptions|TAM & SAM change
+
 **2) Multiples:**<br> 
 
 This is always based on income Statement <br>
