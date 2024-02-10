@@ -21,3 +21,8 @@
 Don't invest in cyclical stocks (boom and bust cycles,Interest rates) Ex: Car companies,Housing Market,Semiconductor,Recruitement companies<br>
 Don't invest in trendy(fashion) related companies , as we never know when the fashion changes<br>
 <br>
+
+# Companies based on Profit Margin by Sector: <br>
+
+![Screenshot 2024-02-10 at 9 34 18 AM](https://github.com/VijayIndia/StockNews/assets/15185122/9d20fb73-6a4b-431d-853e-51b5a802f92c)<br>
+
