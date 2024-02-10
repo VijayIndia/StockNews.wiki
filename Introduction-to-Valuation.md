@@ -31,15 +31,13 @@ GARP investors|Reverse Discounted Cash Flow|
 ## Types of Valuation Methodology:
 
 **1) Total Addressable Market :**<br>
-Its useful as inorder to "Estimate the Upside potential of a Market opportunity"<br>
-This is an example of Uber<br>
-![Screenshot 2024-02-03 at 8 02 26 PM](https://github.com/VijayIndia/StockNews/assets/15185122/ab0284ab-45fe-41c4-82ea-d66543645a40)<br>
-Total Addressable Markets are not fixed market size, it can grow or shrink as time passes<br>
-There is a lot of tricks involved in this valuation <br>
+&emsp;&emsp;&emsp;&emsp;Its useful as inorder to "Estimate the Upside potential of a Market opportunity"<br>
+&emsp;&emsp;&emsp;&emsp;There is a lot of tricks involved in this valuation <br>
 
 **Formula:**<br>
 In simple terms, Valuation = Annual Revenue Target * How much Market share company can get * How much profit margin the company can get <br>
 Actual formula :`Future Market Capitalization = TAM/SAM * Estimated Market Share * Estimated Profit Margin * Estimated Future P/E ratio`<br>
+where<br>
 &emsp;&emsp;TAM - Annual revenue opportunity in the market - Total Potential customers * Avg Annual spend per customer<br>
 &emsp;&emsp;Estimated Market Share - Percentage of TAM/SAM a company can realistically capture<br>
 &emsp;&emsp;Estimated Profit Margin - (Net Income/Revenue)*100% = Net Profit %<br> 
@@ -47,13 +45,10 @@ Actual formula :`Future Market Capitalization = TAM/SAM * Estimated Market Share
 
 Finding info|Where to find |Notes
 --|--|--
-TAM | i)Go to https://www.sec.gov/edgar <br> ii)Search for the company name in "Search box"<br> iii)Find S-1 or S-1/A or 424B7 or 424B4 or 425 <br>&emsp;&emsp;Search with the keywords<br>&emsp;&emsp;&emsp; "Market Opportunity" or <br> &emsp;&emsp;&emsp;"Addressable Market"  or<br>&emsp;&emsp;&emsp;"Billion" <br> &emsp;&emsp;the above form<br>iv)Tam can be found in 1 doc and Sam can be found in a different document<br> |i)Tam related documents can also be present in investor relations or Gartner or Google search<br> ii)These values are highly inflated<br>
-Estimated Market Share|i)From the Form S-1 or S-1/A or 424B7 or 424B4 or 425 <br> ii)Search with the keyword "Competition" in those forms to find the competitors<br> |Marketshare can be found based on the Competitors <br> if more big players are there in the field then the marketshare captured will be less
+TAM | i)Go to https://www.sec.gov/edgar <br> ii)Search for the company name in "Search box"<br> iii)Find S-1 or S-1/A or 424B7 or 424B4 or 425 <br>&emsp;&emsp;Search with the keywords<br>&emsp;&emsp;&emsp; "Market Opportunity" or <br> &emsp;&emsp;&emsp;"Addressable Market"  or<br>&emsp;&emsp;&emsp;"Billion" <br> &emsp;&emsp;the above form<br>iv)Tam can be found in 1 doc and Sam can be found in a different document<br> |i)Tam related documents can also be present in investor relations or Gartner or Google search<br> ii)These values are highly inflated<br><br>This is an example of Uber<br>![Screenshot 2024-02-03 at 8 02 26 PM](https://github.com/VijayIndia/StockNews/assets/15185122/ab0284ab-45fe-41c4-82ea-d66543645a40)<br>Total Addressable Markets are not fixed market size, it can grow or shrink as time passes<br>
+Estimated Market Share|i)From the Form S-1 or S-1/A or 424B7 or 424B4 or 425 <br> ii)Search with the keyword "Competition" in those forms to find the competitors<br> |i)Marketshare can be found based on the Competitors <br> ii)if more big players are there in the field then the chances of acquiring the marketshare will be less
 Estimated Profit Margin|i)Go to finchat.io and search for the company name and click "Industry" tab<br> ii)Add the filter "Net Profit Margin" <br>iii)Now take an avg of Industry profit margin(ignore the negative profit margins , as we assume only positive scenario)|<img width="400" alt="Screenshot 2024-02-10 at 12 46 34 PM" src="https://github.com/VijayIndia/StockNews/assets/15185122/3522916f-c707-41e8-97e8-4ddba113aee6"><br>
 Future P/E ratio|i)We can provide the P/E of S&P500 which is 15 for the last 100 years<br>ii)Also we can see the P/E ratio(TTM) of Competitors from finchat<br> Based on the above P/E ratios , we can provide an estimated Future P/E ratio<br> |For the last 20 years, S&P500 P/E ratio is 20<br>
-
-
-Advantages 
 
 **2) Multiples:**<br> 
 
@@ -92,18 +87,18 @@ Decline|i)Revenue and profitability will fall<br>ii)Taking on More Debt<br>iii)I
       
 ![Screenshot 2024-02-04 at 1 04 40 PM](https://github.com/VijayIndia/StockNews/assets/15185122/3bbb1427-d5bd-44c1-ab06-0b96ce1809c8)
 
-# How to identify a company is in which Business Growth Cycle :
+# How to identify a company is in which Business Growth Cycle:
 i)Using the following parameters from Income statement<br> 
 ![Screenshot 2024-02-04 at 6 04 27 PM](https://github.com/VijayIndia/StockNews/assets/15185122/bfe2f159-730a-4d34-aaca-2201bba0d1c4)
 
-# Mapping between Income statement and Business Growth Cycle : 
+# Mapping between Income statement and Business Growth Cycle: 
 i)Increasing Shares count > 10% /year is considered as Increasing rapidly<br>
 ![Screenshot 2024-02-04 at 6 14 18 PM](https://github.com/VijayIndia/StockNews/assets/15185122/1aec95c6-a714-41da-a667-b2c6d36961b9)
 
 Form to figure out business growth cycle: https://docs.google.com/spreadsheets/d/1f0bdUgNBKVqKGPxq3520EfhGXyXS2V9RQC9E0W-s-yw<br>
 Diluting Shares < 3% should be good , if its greater then its not a good thing<br>
 
-# Questions to ask :<br>
+# Questions to ask:<br>
 
 1)As there is a huge difference between TAM/SAM , Why its specified as TAM/SAM in calculation for Total Addressable Market ? <br>
 2)
