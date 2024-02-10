@@ -47,8 +47,10 @@ Actual formula :`Future Market Capitalization = TAM/SAM * Estimated Market Share
 
 Finding info|Where to find |Notes
 --|--|--
-TAM | i)Go to https://www.sec.gov/edgar <br> ii)Search for the company name in "Search box"<br> iii)Find S-1 or S-1/A or 424B7 or 424B4 or 425 <br>&emsp;&emsp;Search with the keywords<br>&emsp;&emsp;&emsp; "Market Opportunity" or <br> &emsp;&emsp;&emsp;"Addressable Market"  or<br>&emsp;&emsp;&emsp;"Billion" <br> &emsp;&emsp;the above form<br>Tam can be found in 1 doc and Sam can be found in a different document<br> |i)Tam related documents can also be present in investor relations or Gartner or Google search<br> ii)These values are highly inflated<br>
-Market Share| Marketshare can be found based on the Competitors <br>
+TAM | i)Go to https://www.sec.gov/edgar <br> ii)Search for the company name in "Search box"<br> iii)Find S-1 or S-1/A or 424B7 or 424B4 or 425 <br>&emsp;&emsp;Search with the keywords<br>&emsp;&emsp;&emsp; "Market Opportunity" or <br> &emsp;&emsp;&emsp;"Addressable Market"  or<br>&emsp;&emsp;&emsp;"Billion" <br> &emsp;&emsp;the above form<br>iv)Tam can be found in 1 doc and Sam can be found in a different document<br> |i)Tam related documents can also be present in investor relations or Gartner or Google search<br> ii)These values are highly inflated<br>
+Estimated Market Share|i)From the Form S-1 or S-1/A or 424B7 or 424B4 or 425 <br> ii)Search with the keyword "Competition" in those forms to find the competitors<br> |Marketshare can be found based on the Competitors <br> if more big players are there in the field then the marketshare captured will be less
+Estimated Profit Margin|i)Go to finchat.io and search for the company name and click "Industry" tab<br> ii)Add the filter "Net Profit Margin" <br>iii)Now take an avg of Industry profit margin(ignore the negative profit margins , as we assume only positive scenario)|<img width="400" alt="Screenshot 2024-02-10 at 12 46 34 PM" src="https://github.com/VijayIndia/StockNews/assets/15185122/3522916f-c707-41e8-97e8-4ddba113aee6"><br>
+
 
 Advantages 
 
