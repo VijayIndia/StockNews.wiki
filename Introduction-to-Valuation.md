@@ -39,11 +39,11 @@ There is a lot of tricks involved in this valuation <br>
 
 **Formula:**<br>
 In simple terms, Valuation = Annual Revenue Target * How much Market share company can get * How much profit margin the company can get <br>
-Actual formula :`Future Market Capitalization = TAM/SAM * Estimated Market Share * Estimated Profit Margin * Estimateed Future P/E ratio`<br>
+Actual formula :`Future Market Capitalization = TAM/SAM * Estimated Market Share * Estimated Profit Margin * Estimated Future P/E ratio`<br>
 &emsp;&emsp;TAM - Annual revenue opportunity in the market - Total Potential customers * Avg Annual spend per customer<br>
 &emsp;&emsp;Estimated Market Share - Percentage of TAM/SAM a company can realistically capture<br>
 &emsp;&emsp;Estimated Profit Margin - (Net Income/Revenue)*100% = Net Profit %<br> 
-&emsp;&emsp;Estimated Future P/E ratio - 
+&emsp;&emsp;Estimated Future P/E ratio - Multiple of Earnings (We can provide the estimated S&P 500 which is 15 for the last 100 years, whereas its 20 for the last 20 years)<br>
 
 Advantages 
 
@@ -93,3 +93,8 @@ i)Increasing Shares count > 10% /year is considered as Increasing rapidly<br>
 ![Screenshot 2024-02-04 at 6 14 18 PM](https://github.com/VijayIndia/StockNews/assets/15185122/1aec95c6-a714-41da-a667-b2c6d36961b9)
 
 Diluting Shares < 3% should be good , if its greater then its not a good thing
+
+# Questions to ask :<br>
+
+1)As there is a huge difference between TAM/SAM , Why its specified as TAM/SAM in calculation for Total Addressable Market ? <br>
+2)
