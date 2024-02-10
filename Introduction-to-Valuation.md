@@ -31,12 +31,21 @@ GARP investors|Reverse Discounted Cash Flow|
 ## Types of Valuation Methodology:
 
 **1) Total Addressable Market :**<br>
-
+Its useful as inorder to "Estimate the Upside potential of a Market opportunity"<br>
 This is an example of Uber<br>
 ![Screenshot 2024-02-03 at 8 02 26 PM](https://github.com/VijayIndia/StockNews/assets/15185122/ab0284ab-45fe-41c4-82ea-d66543645a40)<br>
 Total Addressable Markets are not fixed market size, it can grow or shrink as time passes<br>
-Valuation = Annual Revenue Target * How much Market share company can get * How much profit margin the company can get <br>
 There is a lot of tricks involved in this valuation <br>
+
+**Formula:**<br>
+In simple terms, Valuation = Annual Revenue Target * How much Market share company can get * How much profit margin the company can get <br>
+Actual formula :`Future Market Capitalization = TAM/SAM * Estimated Market Share * Estimated Profit Margin * Estimateed Future P/E ratio`<br>
+&emsp;&emsp;TAM - Annual revenue opportunity in the market - Total Potential customers * Avg Annual spend per customer<br>
+&emsp;&emsp;Estimated Market Share - Percentage of TAM/SAM a company can realistically capture<br>
+&emsp;&emsp;Estimated Profit Margin - (Net Income/Revenue)*100% = Net Profit %<br> 
+&emsp;&emsp;Estimated Future P/E ratio - 
+
+Advantages 
 
 **2) Multiples:**<br> 
 
