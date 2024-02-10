@@ -45,6 +45,11 @@ Actual formula :`Future Market Capitalization = TAM/SAM * Estimated Market Share
 &emsp;&emsp;Estimated Profit Margin - (Net Income/Revenue)*100% = Net Profit %<br> 
 &emsp;&emsp;Estimated Future P/E ratio - Multiple of Earnings (We can provide the estimated S&P 500 which is 15 for the last 100 years, whereas its 20 for the last 20 years)<br>
 
+Finding info|Where to find |Notes
+--|--|--
+TAM | i)Go to https://www.sec.gov/edgar <br> ii)Search for the company name in "Search box"<br> iii)Find S-1 or S-1/A or 424B7 or 424B4 or 425 <br>&emsp;&emsp;Search with the keywords<br>&emsp;&emsp;&emsp; "Market Opportunity" or <br> &emsp;&emsp;&emsp;"Addressable Market"  or<br>&emsp;&emsp;&emsp;"Billion" <br> &emsp;&emsp;the above form<br>Tam can be found in 1 doc and Sam can be found in a different document<br> |i)Tam related documents can also be present in investor relations or Gartner or Google search<br> ii)These values are highly inflated<br>
+Market Share| Marketshare can be found based on the Competitors <br>
+
 Advantages 
 
 **2) Multiples:**<br> 
@@ -69,7 +74,7 @@ iv)Next 12 Months(NTM) or forecasted results is used especially for rapidly grow
 
 Stage | Details | Notable people| Notes
 ---|---|---|--
-Startup|i)Just Launching a Product or Service & establishing Product Market fit<br>ii)Hiring Crazy & building<br>iii)Little Revenue & Loses Money are actually growing over time<br>|Marc Andressen|Tam related documents are present in <br>&emsp;&emsp;a)Investor Relations<br>&emsp;&emsp;b)SEC doc(EDGAR) - S-1 or S-1/A or 424B7 or 424B4 or 425 <br>&emsp;&emsp;c)Search with the keywords<br>&emsp;&emsp;&emsp; "Market Opportunity" or <br> &emsp;&emsp;&emsp;"Addressable Market"  or<br>&emsp;&emsp;&emsp;"Billion" <br> in the above form<br> &emsp;&emsp;d)Its only useful when the company is in early stage startup and not useful in other places<br>| 
+Startup|i)Just Launching a Product or Service & establishing Product Market fit<br>ii)Hiring Crazy & building<br>iii)Little Revenue & Loses Money are actually growing over time<br>|Marc Andressen|Its only useful when the company is in early stage startup and not useful in other places<br>| 
 Hyper Growth|i)Found Product Market fit <br>ii)Spending a lot of money to meet the demand in future<br>iii)More Revenue(50% growth) but Loses are peaking and loses are more than the revenue<br>iv)Gross Margin Expansion<br>|Cathy Wood,David Gardner|Ex:5 years ago , Most of the SAAS companies was valued by price-to-sales ratio<br><br>**How to measure Non-Profit Making Companies Metrics ?**<br>Even if the company is non-profitable , they should have the following <br> i)Free Cash flow - Generating Free Cash flow on Gaap basis<br>ii)Revenue growth rate - They needed to grow their revenue<br>iii)Gross Margins - Gross Margins needs to be expanding<br> &emsp;&emsp;&emsp;Leverage - <br>&emsp;&emsp;&emsp;Needed details for the past 12 months<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Cash position - Its like gas in the tank<br> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Debt Position - <br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Free Cash flow - Gas putting in or coming out<br>|
 Self Funding|i)Companies in this phase are no longer dependent on outside investors<br>ii)Revenue is rapidly growing(50% growth rate) <br>iii)Also they are in Either a) or b) scenarios<br>&emsp;&emsp;&emsp;a)They are break-even with the Spendings & Revenue<br>&emsp;&emsp;&emsp;b)Also in this phase,It has reached profitability<br>|Cathy Wood,David Gardner|
 Operating Leverage|i)Revenue growing but at a slower pace(20% growth rate) than previous stages <br>ii)Company is only focused on increasing Profitability<br>iii)Proft is growing at faster rate than Revenue<br>|Peter Lynch,Mohnish Pabrai|
