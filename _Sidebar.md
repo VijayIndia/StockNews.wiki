@@ -4,11 +4,12 @@
   - [Things happen in a Bad Economy](https://github.com/VijayIndia/StockNews/wiki/Things-happen-in-a-Bad-Economy)<br>
 - Bad Economy:<br>
   - [Different Bubbles happened in history](https://github.com/VijayIndia/StockNews/wiki/Different-Bubbles-happened-in-history)<br>
-  - [Reasons for Stock Prices to Reduce](https://github.com/VijayIndia/StockNews/wiki/Reasons-for-Stock-Prices-to-Reduce)
+  - [Reasons for Stock Prices to Reduce](https://github.com/VijayIndia/StockNews/wiki/Reasons-for-Stock-Prices-to-Reduce)<br>
+- General:<br>
+  - [Index Funds vs Mutual Funds](https://github.com/VijayIndia/StockNews/wiki/Index-Funds)<br>
 - Stock Learnings:<br> 
   - [Stock Fundamental Analysis](https://github.com/VijayIndia/StockNews/wiki/Stock-Fundamental-Analysis)<br>
   - [Learnings from Others](https://github.com/VijayIndia/StockNews/wiki/Learnings)<br>
-  - [Index Funds](https://github.com/VijayIndia/StockNews/wiki/Index-Funds)<br>
   - [Different Terminologies used in Stocks](https://github.com/VijayIndia/StockNews/wiki/Different-Terminologies-used-in-Stocks)<br>
   - [Books To Read](https://github.com/VijayIndia/StockNews/wiki/Books-to-Read)<br>
 - Valuation:<br>
