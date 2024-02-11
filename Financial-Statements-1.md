@@ -50,13 +50,16 @@ Earnings per share |Net Income/Number of Shares | Its Profit per share<br>
 
 The following are the individual components of Income Statement:<br>
 
-&emsp;&emsp;&emsp;&emsp;`Current Assets` - Assets the company owns, which plans to use in the next 12 months<br>
-&emsp;&emsp;&emsp;&emsp;`Long term Assets` - Assets which the company owns , but it doesn't plan to use in the next 12 months<br>
-&emsp;&emsp;&emsp;&emsp;`Marketable Securities` - Its similar to Cash & Equivalents section like T-bills or CD's but they 12 months < maturity > 3 months<br>
-&emsp;&emsp;&emsp;&emsp;`Long term Investments` - which are investments like buying shares in other companies which they don't have plans to sell in less than an year<br>
-&emsp;&emsp;&emsp;&emsp;`Intangible Assets` - Non-Physical property which is obtained by acquiring a different company like Intellectual Property,<br>
-&emsp;&emsp;&emsp;&emsp;`Goodwill`-Premium paid over the actual share price to acquire other companies(Ex: When actual share price of target firm is $10,we buy it at $12, so $2 is goodwill per share, $2*Number of shares purchased will be goodwill)<br>
-&emsp;&emsp;&emsp;&emsp;`Long-Term Debt` is otherwise called as Long-Term notes or bonds<br>
+Balance Sheet | Details | Notes
+--|--|--
+Current Assets|i)Assets the company owns<br>ii)it plans to use in the next 12 months<br>|
+Long term Assets | i)Assets which the company owns<br>ii)it doesn't plan to use in the next 12 months<br>|
+Marketable Securities|i)Its similar to Cash & equivalents section like T-bills or CD's<br>ii)12 months < Maturity > 3 months<br>|
+Long term Investments|buying shares in other companies but won't sell < 12 months|
+Intangible Assets |i)Its an Intellectual Property and non-Physical property<br> ii)its obtained by acquiring a different company |
+Goodwill|Premium paid over the actual share price to acquire other companies|Ex:<br> When actual share price of target firm is $10<br>we buy it at $12<br>so $2 i.e($12-$10) is goodwill per share<br> $2*Number of shares purchased will be goodwill<br>
+Long-Term Debt|Its called as `Long-Term notes or bonds`|
+
 ##### Formulas : 
 &emsp;&emsp;&emsp;&emsp;`Shareholder Equity(aka Networth) = Assets - Liabilities` which is represented in Balance sheet as<br>
 &emsp;&emsp;&emsp;&emsp;`Assets = libabilties+Shareholder Equity(aka Networth)`<br>
