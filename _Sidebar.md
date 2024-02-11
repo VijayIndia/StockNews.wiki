@@ -6,7 +6,7 @@
   - [Different Bubbles happened in history](https://github.com/VijayIndia/StockNews/wiki/Different-Bubbles-happened-in-history)<br>
   - [Reasons for Stock Prices to Reduce](https://github.com/VijayIndia/StockNews/wiki/Reasons-for-Stock-Prices-to-Reduce)<br>
 - General:<br>
-  - [Index Funds vs Mutual Funds](https://github.com/VijayIndia/StockNews/wiki/Index-Funds)<br>
+  - [General reasons to invest in stocks](https://github.com/VijayIndia/StockNews/wiki/General-reasons-to-invest-in-stocks)<br>
 - Stock Learnings:<br> 
   - [Stock Fundamental Analysis](https://github.com/VijayIndia/StockNews/wiki/Stock-Fundamental-Analysis)<br>
   - [Learnings from Others](https://github.com/VijayIndia/StockNews/wiki/Learnings)<br>
