@@ -2,11 +2,11 @@
 
 |Terminologies|Meaning|
 |--|--|
-|Total Revenue|EBITA(or Top-line growth)|
-|Operation Expense|Spending|
-|Net Income|Total Profit they have from all the years|
-|Operation Income|Last Years Profit|
+|Total Revenue|Sales(or Top-line growth)|
 |Cost of Revenue|Cost spent on Manufacturing things|
+|Operation Expense|Spending|
+|Net Income|Total Profit after all the operating,non-operating expenses,Tax,Deduction,Amortization and|
+|Operation Income|Last Years Profit|
 
 # 3 Most Important Things:
 
