@@ -31,7 +31,9 @@
   - [Bank Stocks](https://github.com/VijayIndia/StockNews/wiki/Bank-Stocks)
   - [Streaming Services](https://github.com/VijayIndia/StockNews/wiki/Streaming-Services)
   - [Chips](https://github.com/VijayIndia/StockNews/wiki/Chips)
-  - [EV Stocks](https://github.com/VijayIndia/StockNews/wiki/EV-Stocks) 
+  - [EV Stocks](https://github.com/VijayIndia/StockNews/wiki/EV-Stocks)
+  - [Utility](https://github.com/VijayIndia/StockNews/wiki/Utility-Companies)
+  - [Oil](https://github.com/VijayIndia/StockNews/wiki/Oil-Companies)
   - [Startups](https://github.com/VijayIndia/StockNews/wiki/Startup-Funding-and-Small-Cap)
 - Individual Stocks Analysis:<br>
   - [Google](https://github.com/VijayIndia/StockNews/wiki/Google)
