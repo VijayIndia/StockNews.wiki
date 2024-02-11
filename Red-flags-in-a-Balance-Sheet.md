@@ -1,3 +1,5 @@
+Companies that are bsy misleading the IRS are usually are usually misleading their shareholders as well -- Warren buffett <br>
+
 # Management Redflags:
 
 &emsp;&emsp;1)Change in Management or Auditor or CFO or independent directors<br>
