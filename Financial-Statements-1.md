@@ -17,17 +17,21 @@ iii)Company shareholders pledge shares, we can see that via Quarterly reports. I
   &emsp;&emsp;&emsp;&emsp;ii)It can be `yearly` or 3 month statement<br>
  &emsp;&emsp;&emsp;&emsp;iii)This statement tells us how much money the `company earned during a set period` of time<br><br><br>
 The following are the individual components of Income Statement:<br>
-   &emsp;&emsp;&emsp;&emsp;1)`Revenue` is the total sales happened for the company which is otherwise called as `Top-line growth`<br>
-   &emsp;&emsp;&emsp;&emsp;2)`Operating Expenses` can be spending on R&D,TV commercials, rents,Selling(Sales,Marketing,Advertising),General & Administrative costs(rents,buildings,insurance,salaries,corporate buildings) which can also be called as overhead to the company<br>
-   &emsp;&emsp;&emsp;&emsp;3)`Non Operating Expenses` can be Paying Debt Interest<br>
-   &emsp;&emsp;&emsp;&emsp;4)`Normalized Income` Income after removing recurring revenue and expenses<br>
+
+Income Statement | Details | Notes
+--|--|--
+Revenue | Total sales for the company | Its also called as `Top-line growth`
+Gross Profit | Revenue - Cost of Goods sold |
+Operating Expenses|Spendings on<br> &emsp;i)R&D<br>&emsp;ii)TV commercials<br>&emsp;iii)rents<br>&emsp;iv)Selling(Sales,Marketing,Advertising)<br>&emsp;v)General & Administrative costs(rents,buildings,insurance,salaries,corporate buildings)<br>|Its an overhead to the company
+Operating Income|Gross Profit - Operating Expenses|Operating income is almost the profit without reducing Non Operating expenses
+Non Operating Expenses| Spendings on<br> &emsp;i)Paying Debt Interest<br>|
+Pre-Tax Income|Operating Income - Non Operating Expenses|Most accurate profit before taxes
+Normalized Income |Income after removing recurring revenue and expenses<br>|
+Net Income|Pre-Tax Income - Income Tax|Its `actual profit`,also called as `Bottom-line growth`<br>
+Earnings per share |Net Income/Number of Shares | Its Profit per share<br>
 
   ##### Formulas:<br>
-   &emsp;&emsp;&emsp;&emsp;1)`Gross Profit = Revenue - Cost of Goods sold` , <br>
-   &emsp;&emsp;&emsp;&emsp;2)`Operating Income = Gross Profit - Operating Expenses`, Operating income is almost the profit without reducing Non Operating expenses<br>
-   &emsp;&emsp;&emsp;&emsp;3)`Pre-Tax Income = Operating Income - Non Operating Expenses`, which is the most accurate profit which we have achieved before taxes<br>
-   &emsp;&emsp;&emsp;&emsp;4)`Net Income = Pre-Tax Income - Income Tax`, which is the `actual profit` which is also called as the `Bottom-line growth`<br>
-  &emsp;&emsp;&emsp;&emsp;5)`Earnings per share = Net Income/Number of Shares` , which is the Profit per share obtained<br>
+
 ##### Margins(divided by Revenue):
   &emsp;&emsp;&emsp;&emsp;6)`Gross Margin = Gross Profit/ Revenue` , which is also called as Gross Profit Margin<br> 
   &emsp;&emsp;&emsp;&emsp;7)`Operating Margin = Operating Income/Revenue` <br>
