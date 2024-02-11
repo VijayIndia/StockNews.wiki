@@ -48,8 +48,7 @@ Individual Stocks|Lots of choices<br>Chance to outperform the market<br>Low cost
 Target-Date Retirement Funds|Easy to buy<br>Instant diversification<br>One fund for life<br>|Can be too conservative or too aggressive”
 
 
-# Taxation for Stock Investing:<br>
-In US,
+# Taxation for Stock Investing in US:<br>
  
 Short Term Capital Gain Tax: 22% (<1 year)<br>
 Long Term Capital Gain Tax : 15% (>1 year)<br>
@@ -62,13 +61,29 @@ When interest rate goes low:<br>
     &emsp;&emsp;&emsp;i)Companies which are giving offers to acquire Users will go up, as its like free cash<br>
 
 
+# US Specific details: <br>
+
+### Average Index P/E ratios:
+
+|Index Name|Avg P/E ratio|
+|--|--|
+|S&P Index|18|
+|QQQ(Nasdaq 100)||
+|Nasdaq composite||
+
+# India Specific details: <br>
 
 Magnificient 5 Indian stocks <br>
     &emsp;&emsp;&emsp;Infosys,Reliance,HDFC,TCS,ITC<br>
 
-Avg P/E ratio of S&P 500 is 18<br>
+### Index variations by Cap:
 
-
+Nifty Index|Rank|
+--|--|
+Large Cap |1 to 100|
+Mid Cap |101 to 250|
+Small Cap|> 250|
+Small and Medium Enterprises ||
 
 
 
