@@ -1,13 +1,3 @@
-# Fundamentals Terminologies:
-
-|Terminologies|Meaning|
-|--|--|
-|Total Revenue|Sales(or Top-line growth)|
-|Cost of Revenue|Cost spent on Manufacturing things|
-|Operation Expense|Spending|
-|Net Income|Total Profit after all the operating,non-operating expenses,Tax,Deduction,Amortization and|
-|Operation Income|Last Years Profit|
-
 # 3 Most Important Things:
 
 |Important Things|Meaning|
