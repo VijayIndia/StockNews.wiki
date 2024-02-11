@@ -11,6 +11,9 @@
   - [Index Funds](https://github.com/VijayIndia/StockNews/wiki/Index-Funds)<br>
   - [Different Terminologies used in Stocks](https://github.com/VijayIndia/StockNews/wiki/Different-Terminologies-used-in-Stocks)<br>
   - [Books To Read](https://github.com/VijayIndia/StockNews/wiki/Books-to-Read)<br>
+- Valuation:<br>
+  - [Introduction to Valuation](https://github.com/VijayIndia/StockNews/wiki/Introduction-to-Valuation)<br>
+  - [Types of Valuation](https://github.com/VijayIndia/StockNews/wiki/Types-of-Valuation)<br>
 - External Factors:<br>
   - [Important Dates](https://github.com/VijayIndia/StockNews/wiki/Important-Dates)
   - [Hedge Fund Investors](https://github.com/VijayIndia/StockNews/wiki/Hedge-Fund-Investors)
