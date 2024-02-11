@@ -1,3 +1,6 @@
+- General:<br>
+  - [General reasons to invest in stocks](https://github.com/VijayIndia/StockNews/wiki/General-reasons-to-invest-in-stocks)<br>
+  - [Retirement Funds](https://github.com/VijayIndia/StockNews/wiki/Retirement-Funds)<br>
 - Macro Economics:<br>
   - [Business Cycle and Bear Market and Recession](https://github.com/VijayIndia/StockNews/wiki/Business-Cycle-and-Bear-Market-and-Recession)
   - [Fed Rate Hike](https://github.com/VijayIndia/StockNews/wiki/Fed-Rate-Hike)
@@ -5,9 +8,6 @@
 - Bad Economy:<br>
   - [Different Bubbles happened in history](https://github.com/VijayIndia/StockNews/wiki/Different-Bubbles-happened-in-history)<br>
   - [Reasons for Stock Prices to Reduce](https://github.com/VijayIndia/StockNews/wiki/Reasons-for-Stock-Prices-to-fluctuate)<br>
-- General:<br>
-  - [General reasons to invest in stocks](https://github.com/VijayIndia/StockNews/wiki/General-reasons-to-invest-in-stocks)<br>
-  - [Retirement Funds](https://github.com/VijayIndia/StockNews/wiki/Retirement-Funds)<br>
 - Stock Learnings:<br> 
   - [Stock Fundamental Analysis](https://github.com/VijayIndia/StockNews/wiki/Stock-Fundamental-Analysis)<br>
   - [Learnings from Others](https://github.com/VijayIndia/StockNews/wiki/Learnings)<br>
