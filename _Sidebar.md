@@ -7,7 +7,7 @@
   - [Things happen in a Bad Economy](https://github.com/VijayIndia/StockNews/wiki/Things-happen-in-a-Bad-Economy)<br>
 - Bad Economy:<br>
   - [Different Bubbles happened in history](https://github.com/VijayIndia/StockNews/wiki/Different-Bubbles-happened-in-history)<br>
-  - [Reasons for Stock Prices to Reduce](https://github.com/VijayIndia/StockNews/wiki/Reasons-for-Stock-Prices-to-fluctuate)<br>
+  - [Reasons for Stock Prices to fluctuate](https://github.com/VijayIndia/StockNews/wiki/Reasons-for-Stock-Prices-to-fluctuate)<br>
 - Stock Learnings:<br> 
   - [Stock Fundamental Analysis](https://github.com/VijayIndia/StockNews/wiki/Stock-Fundamental-basics-and-where-to-find)<br>
   - [Learnings from Others](https://github.com/VijayIndia/StockNews/wiki/Learnings)<br>
