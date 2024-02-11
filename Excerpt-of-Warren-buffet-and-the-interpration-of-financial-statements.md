@@ -25,7 +25,7 @@ Selling rules|i)Selling the stock if it was up 50%<br>ii)If the price didn't go 
 &emsp;&emsp;&emsp;&emsp;v)He thought instead of buying the stocks at a bargained price , buying a competitive advantage company at a fair price is fine.<br>
 &emsp;&emsp;&emsp;&emsp;vi)Holding a company for longer duration , also avoided capital gains tax<br>
 
-#### How to identify Monopoly companies: <br>
+#### How to identify Monopoly companies:(Wide Moat) <br>
 &emsp;&emsp;&emsp;&emsp;i)Warren considers 3 basic business models<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a)Sell unique product - Coke,Pepsi,Hershey,Budweiser and so on <br> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b)Sell unique service - American express,H&R block<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;c)Low-cost buyer & seller of a product or service - Walmart, Nebraska furniture<br>
 
