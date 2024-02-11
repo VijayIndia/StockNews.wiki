@@ -11,7 +11,7 @@
 - Stock Learnings:<br> 
   - [Stock Fundamental Analysis](https://github.com/VijayIndia/StockNews/wiki/Stock-Fundamental-Analysis)<br>
   - [Learnings from Others](https://github.com/VijayIndia/StockNews/wiki/Learnings)<br>
-  - [Different Terminologies used in Stocks](https://github.com/VijayIndia/StockNews/wiki/Different-Terminologies-used-in-Stocks)<br>
+  - [Stocks Terminologies](https://github.com/VijayIndia/StockNews/wiki/Different-Terminologies-used-in-Stocks)<br>
   - [Books To Read](https://github.com/VijayIndia/StockNews/wiki/Books-to-Read)<br>
   - [Companies to analyze for Begineers](https://github.com/VijayIndia/StockNews/wiki/Companies-to-Analyze-for-begineers)<br>
   - [Moat](https://github.com/VijayIndia/StockNews/wiki/Moat)<br>
