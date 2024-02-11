@@ -37,6 +37,7 @@
   - [Google](https://github.com/VijayIndia/StockNews/wiki/Google)
   - [Intuit](https://github.com/VijayIndia/StockNews/wiki/Intuit)
   - [Microsoft](https://github.com/VijayIndia/StockNews/wiki/Microsoft)
+  - [Tesla](https://github.com/VijayIndia/StockNews/wiki/Tesla)
 - Analysis on Foreign Market:<br>
   - [Indian Market](https://github.com/VijayIndia/StockNews/wiki/Indian-Investment)<br>
   - [Japanese Market](https://github.com/VijayIndia/StockNews/wiki/Japanese-Stocks)<br>
