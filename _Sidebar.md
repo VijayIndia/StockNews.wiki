@@ -1,6 +1,11 @@
-- Begineer:<br>
+- Macro Economics:<br>
   - [Business Cycle and Bear Market and Recession](https://github.com/VijayIndia/StockNews/wiki/Business-Cycle-and-Bear-Market-and-Recession)
   - [Fed Rate Hike](https://github.com/VijayIndia/StockNews/wiki/Fed-Rate-Hike)
+  - [Things happen in a Bad Economy](https://github.com/VijayIndia/StockNews/wiki/Things-happen-in-a-Bad-Economy)<br>
+- Bad Economy:<br>
+  - [Different Bubbles happened in history](https://github.com/VijayIndia/StockNews/wiki/Different-Bubbles-happened-in-history)<br>
+  - [Reasons for Stock Prices to Reduce](https://github.com/VijayIndia/StockNews/wiki/Reasons-for-Stock-Prices-to-Reduce)
+- Stock Learnings:<br> 
   - [Stock Fundamental Analysis](https://github.com/VijayIndia/StockNews/wiki/Stock-Fundamental-Analysis)<br>
   - [Learnings from Others](https://github.com/VijayIndia/StockNews/wiki/Learnings)<br>
   - [Index Funds](https://github.com/VijayIndia/StockNews/wiki/Index-Funds)<br>
@@ -9,10 +14,6 @@
 - External Factors:<br>
   - [Important Dates](https://github.com/VijayIndia/StockNews/wiki/Important-Dates)
   - [Hedge Fund Investors](https://github.com/VijayIndia/StockNews/wiki/Hedge-Fund-Investors)
-- Bad Economy:<br>
-  - [Things happen in a Bad Economy](https://github.com/VijayIndia/StockNews/wiki/Things-happen-in-a-Bad-Economy)<br>
-  - [Different Bubbles happened in history](https://github.com/VijayIndia/StockNews/wiki/Different-Bubbles-happened-in-history)<br>
-  - [Reasons for Stock Prices to Reduce](https://github.com/VijayIndia/StockNews/wiki/Reasons-for-Stock-Prices-to-Reduce)
 - Sector-wise Analysis:<br>
   - [Bank Stocks](https://github.com/VijayIndia/StockNews/wiki/Bank-Stocks)
   - [Streaming Services](https://github.com/VijayIndia/StockNews/wiki/Streaming-Services)
