@@ -18,6 +18,7 @@
 - Financial Statements:<br>
   - [Financial Statements 1](https://github.com/VijayIndia/StockNews/wiki/Financial-Statements-1)<br>
   - [Financial Statements 2](https://github.com/VijayIndia/StockNews/wiki/Financial-Statements-2)<br>
+  - [Red flags in Financial Statements](https://github.com/VijayIndia/StockNews/wiki/Red-flags-in-a-Balance-Sheet)<br>
 - Valuation:<br>
   - [Introduction to Valuation](https://github.com/VijayIndia/StockNews/wiki/Introduction-to-Valuation)<br>
   - [Types of Valuation](https://github.com/VijayIndia/StockNews/wiki/Types-of-Valuation)<br>
