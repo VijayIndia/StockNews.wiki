@@ -60,7 +60,8 @@ Highlights the Upside Potential|Assumptions can be Unrealistic
 Few assumptions|TAM & SAM change
 
 **2) Multiples:**<br> 
-
+&emsp;&emsp;&emsp;Market Cap = Stock Price * Shares Outstanding<br>
+&emsp;&emsp;&emsp;Enterprise Value = Market Cap + Total Debt - Cash<br>
 This is always based on income Statement <br>
 ![Screenshot 2024-02-03 at 9 19 29 PM](https://github.com/VijayIndia/StockNews/assets/15185122/4f4b4a04-f0c4-401e-b031-4632fa806561)<br>
 i)This 'multiple' analysis needs to be compared with Competitor companies or an industry <br>
