@@ -15,6 +15,8 @@
   - [Books To Read](https://github.com/VijayIndia/StockNews/wiki/Books-to-Read)<br>
   - [Companies to analyze for Begineers](https://github.com/VijayIndia/StockNews/wiki/Companies-to-Analyze-for-begineers)<br>
   - [Moat](https://github.com/VijayIndia/StockNews/wiki/Moat)<br>
+  - [Steps to invest in stocks](https://github.com/VijayIndia/StockNews/wiki/Steps-to-Identify-and-Invest-in-Stocks)<br>
+  - [Stock Buybacks](https://github.com/VijayIndia/StockNews/wiki/Stock-Buybacks)<br>
 - Financial Statements:<br>
   - [Financial Statements 1](https://github.com/VijayIndia/StockNews/wiki/Financial-Statements-1)<br>
   - [Financial Statements 2](https://github.com/VijayIndia/StockNews/wiki/Financial-Statements-2)<br>
