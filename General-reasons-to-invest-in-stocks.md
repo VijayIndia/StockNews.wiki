@@ -53,14 +53,6 @@ Target-Date Retirement Funds|Easy to buy<br>Instant diversification<br>One fund 
 Short Term Capital Gain Tax: 22% (<1 year)<br>
 Long Term Capital Gain Tax : 15% (>1 year)<br>
 
-
-When interest rate goes high:<br> 
-    &emsp;&emsp;&emsp;i)Companies which are giving offers to acquire Users will go down, so their revenue & share price will go down<br>
-
-When interest rate goes low:<br>
-    &emsp;&emsp;&emsp;i)Companies which are giving offers to acquire Users will go up, as its like free cash<br>
-
-
 # US Specific details: <br>
 
 ### Average Index P/E ratios:
