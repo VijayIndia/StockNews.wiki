@@ -54,7 +54,9 @@ GARP investors|Reverse Discounted Cash Flow|
 ![Screenshot 2024-02-02 at 7 45 41 PM](https://github.com/VijayIndia/StockNews/assets/15185122/db463dd7-53f1-480b-bd2c-3b139c42662f)
       
 ![Screenshot 2024-02-04 at 1 04 40 PM](https://github.com/VijayIndia/StockNews/assets/15185122/3bbb1427-d5bd-44c1-ab06-0b96ce1809c8)
+Dividend Yields:<br>
 
+![Screenshot 2024-02-04 at 1 03 05 PM](https://github.com/VijayIndia/StockNews/assets/15185122/cccfdb6a-5f98-48ac-b2fe-31672a27e627)
 # Mapping between Income statement and Business Growth Cycle: 
 i)Increasing Shares count > 10% /year is considered as Increasing rapidly<br>
 ![Screenshot 2024-02-04 at 6 14 18 PM](https://github.com/VijayIndia/StockNews/assets/15185122/1aec95c6-a714-41da-a667-b2c6d36961b9)
