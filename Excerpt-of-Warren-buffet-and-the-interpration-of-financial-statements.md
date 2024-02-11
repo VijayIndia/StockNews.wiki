@@ -2,19 +2,18 @@
 
 ## Benjamin Graham :
 
-**Ways he introduced Value Investing:** <br>
-&emsp;&emsp;&emsp;&emsp;i)Graham thought if he bought "oversold businesses" at prices below their long-term intrinsic value, eventually the market would acknowledge its mistake and revalue them upward.Once they revalued upward, he would sell them at a profit ,this is the basis for what we know today as `Value investing` <br>
-&emsp;&emsp;&emsp;&emsp;ii)He invests in companies which were trading at less than half of what they held in cash. He called it "buying a dollar for 50 cents".<br>
-&emsp;&emsp;&emsp;&emsp;iii)Never paying more than 10 times a company's earnings<br>
-&emsp;&emsp;&emsp;&emsp;iv)Selling the stock if it was up 50%<br>
-&emsp;&emsp;&emsp;&emsp;v)He used to have a broadly diversified portfolio containing hundred or more companies.<br>
-&emsp;&emsp;&emsp;&emsp;vi)He was concentrated to find whether the company earned a profit or not<br>
+**Philosophy:** <br>
+&emsp;&emsp;&emsp;&emsp;Graham thought if he bought "oversold businesses" at prices below their long-term intrinsic value, eventually the market would acknowledge its mistake and revalue them upward.Once they revalued upward, he would sell them at a profit ,this is the basis for what we know today as `Value investing` <br>
 
-**Shortcomings of Graham:** <br>
-&emsp;&emsp;&emsp;&emsp;i)he didn't care about what kind of business he was buying<br>
-&emsp;&emsp;&emsp;&emsp;ii)If the price didn't go up in 2 years, he will sell it irrespective of anything<br>
-&emsp;&emsp;&emsp;&emsp;iii)He had zero interest in where the company would be in ten years<br>
-&emsp;&emsp;&emsp;&emsp;iv)Not all undervalued business which he bought , were revalued upward.with every batch of winners, there were a few losers. They were undervalued even after 2 years<br>
+Graham Investment style|Details|Notes
+--|--|--
+Portfolio|broadly diversified portfolio with 100 or more companies|
+Stock Fundamentals |i)he didn't care about what kind of business he was buying<br>ii)He had zero interest in where the company would be in ten years<br>|
+Buying rules|i)Not buying stocks with P/E > 10<br>ii)Free Cash flow > twice of share price.He called it "buying a dollar for 50 cents"<br>iii)Only in companies which earned profit|
+Selling rules|i)Selling the stock if it was up 50%<br>ii)If the price didn't go up in 2 years, he will sell it irrespective of anything<br>|
+
+**Failures of Graham:** <br>
+&emsp;&emsp;&emsp;&emsp;Not all undervalued business which he bought , were revalued upward.with every batch of winners, there were a few losers. They were undervalued even after 2 years<br>
 
 ## Warren buffet :
 #### How Warren overcame shortcomings of Graham: <br>
