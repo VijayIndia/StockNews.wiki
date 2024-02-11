@@ -24,5 +24,34 @@
 
 &emsp;&emsp;&emsp;&emsp;Inorder to find Analyst report for a specific stock Search the following in google "company/industry + equity research filetype:pdf" or for India we will get it in 'trendlyne'
 
+# US Specific details: <br>
+
+### Average Index P/E ratios:
+
+|Index Name|Avg P/E ratio|
+|--|--|
+|S&P Index|18|
+|QQQ(Nasdaq 100)||
+|Nasdaq composite||
+
+# India Specific details: <br>
+
+Magnificient 5 Indian stocks <br>
+    &emsp;&emsp;&emsp;Infosys,Reliance,HDFC,TCS,ITC<br>
+
+### Index variations by Cap:
+
+Nifty Index|Rank|
+--|--|
+Large Cap |1 to 100|
+Mid Cap |101 to 250|
+Small Cap|> 250|
+Small and Medium Enterprises ||
+
+
+
+
+
+
 
 
