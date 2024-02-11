@@ -1,4 +1,4 @@
-Companies that are bsy misleading the IRS are usually are usually misleading their shareholders as well -- Warren buffett <br>
+Companies that are busy misleading the IRS are usually are usually misleading their shareholders as well -- Warren buffett <br>
 
 # Management Redflags:
 
