@@ -6,7 +6,7 @@ ROC| Return on Capital | |
 Free CashFlow| ||
 EBITDA |Companies Earnings before Taxes,Interest and any other expenses|Its also called top-line growth|
 P/E |Price-to-Earnings ratio|Its Share Price/Diluted EPS for Trailing Twelve Months <br> Lower the PE ratio, its better to buy|i)company growing rapidly but don't have earnings yet<br> ii)company is in a industry which is gonna disappear in 5 years<br>
-P/B | Price-to-Book ratio |Its useful only in financial and insurance sectors because other sectors have intangible assets which can't be measured through it|
+P/B | Price-to-Book ratio |Its useful only in financial and insurance sectors because other sectors have intangible assets which can't be measured through it| It isn't useful to Software companies because book value ignores intangible assets such as brand name,patent,goodwill and intellectual properties<br><br>Ex:Google owns lot of real-estate and servers which isn't directly proportional to revenue , instead only search volume are directly proportional to revenue.As Bookvalue is lesser for software companies, P/B will always be high <br>
 Industry P/E | ||
 Debt to Equity | ||
 EPS | Earnings Per Share | |
