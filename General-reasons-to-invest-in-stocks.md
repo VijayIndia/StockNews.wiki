@@ -52,33 +52,3 @@ Target-Date Retirement Funds|Easy to buy<br>Instant diversification<br>One fund 
  
 Short Term Capital Gain Tax: 22% (<1 year)<br>
 Long Term Capital Gain Tax : 15% (>1 year)<br>
-
-# US Specific details: <br>
-
-### Average Index P/E ratios:
-
-|Index Name|Avg P/E ratio|
-|--|--|
-|S&P Index|18|
-|QQQ(Nasdaq 100)||
-|Nasdaq composite||
-
-# India Specific details: <br>
-
-Magnificient 5 Indian stocks <br>
-    &emsp;&emsp;&emsp;Infosys,Reliance,HDFC,TCS,ITC<br>
-
-### Index variations by Cap:
-
-Nifty Index|Rank|
---|--|
-Large Cap |1 to 100|
-Mid Cap |101 to 250|
-Small Cap|> 250|
-Small and Medium Enterprises ||
-
-
-
-
-
-
