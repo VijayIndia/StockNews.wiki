@@ -12,14 +12,13 @@ i)**Net earnings:**<br>
 ii)10Q - Quarterly financial report, 10K - Annual report<br>
 iii)Company shareholders pledge shares, we can see that via Quarterly reports. If shareholders pledge more, that is also a bad sign, as it can recovered by Banks and sell those majority stocks which will affect the price<br>
 
-## Income Statement:
-   &emsp;&emsp;&emsp;&emsp;i)Its otherwise called as `P & L` statement<br>
-   &emsp;&emsp;&emsp;&emsp;ii)Each company reports Income statement either in more detail or less detail.Also Banks and insurance companies reports in a different style<br>
-  &emsp;&emsp;&emsp;&emsp;iii)It can be `yearly` or 3 month statement<br>
- &emsp;&emsp;&emsp;&emsp;iv)This statement tells us how much money the `company earned during a set period` of time<br><br><br>
+## Income Statement (P&L Statement):
+   &emsp;&emsp;&emsp;&emsp;i)Each company reports Income statement either in more detail or less detail.Also Banks and insurance companies reports in a different style<br>
+  &emsp;&emsp;&emsp;&emsp;ii)It can be `yearly` or 3 month statement<br>
+ &emsp;&emsp;&emsp;&emsp;iii)This statement tells us how much money the `company earned during a set period` of time<br><br><br>
 The following are the individual components of Income Statement:<br>
    &emsp;&emsp;&emsp;&emsp;1)`Revenue` is the total sales happened for the company which is otherwise called as `Top-line growth`<br>
-   &emsp;&emsp;&emsp;&emsp;2)`Operating Expenses` can be spending on R&D,TV commercials,rents,Selling(Sales,Marketing,Advertising),General & Administrative costs(rents,buildings,insurance,salaries,corporate buildings) which can also be called as overhead to the company<br>
+   &emsp;&emsp;&emsp;&emsp;2)`Operating Expenses` can be spending on R&D,TV commercials, rents,Selling(Sales,Marketing,Advertising),General & Administrative costs(rents,buildings,insurance,salaries,corporate buildings) which can also be called as overhead to the company<br>
    &emsp;&emsp;&emsp;&emsp;3)`Non Operating Expenses` can be Paying Debt Interest<br>
    &emsp;&emsp;&emsp;&emsp;4)`Normalized Income` Income after removing recurring revenue and expenses<br>
 
