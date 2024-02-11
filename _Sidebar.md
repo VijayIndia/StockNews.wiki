@@ -7,6 +7,7 @@
   - [Reasons for Stock Prices to Reduce](https://github.com/VijayIndia/StockNews/wiki/Reasons-for-Stock-Prices-to-Reduce)<br>
 - General:<br>
   - [General reasons to invest in stocks](https://github.com/VijayIndia/StockNews/wiki/General-reasons-to-invest-in-stocks)<br>
+  - [Retirement Funds](https://github.com/VijayIndia/StockNews/wiki/Retirement-Funds)<br>
 - Stock Learnings:<br> 
   - [Stock Fundamental Analysis](https://github.com/VijayIndia/StockNews/wiki/Stock-Fundamental-Analysis)<br>
   - [Learnings from Others](https://github.com/VijayIndia/StockNews/wiki/Learnings)<br>
@@ -32,5 +33,3 @@
   - [Indian Market](https://github.com/VijayIndia/StockNews/wiki/Indian-Investment)
 - Development Analysis:<br>
   - [Stock News API](https://github.com/VijayIndia/StockNews/wiki/Stock-News-API)
-- General:<br>
-  - [Retirement Funds](https://github.com/VijayIndia/StockNews/wiki/Retirement-Funds)
