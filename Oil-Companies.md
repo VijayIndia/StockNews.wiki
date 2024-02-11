@@ -1,0 +1,1 @@
+Energy Companies has cyclical earnings, when oil prices rise they have more profits and when oil price decreases, they have lesser profits.Due to the cyclical nature, investors value profits at a lower rate, Energy companies are usually traded at a lower PE ratio.
