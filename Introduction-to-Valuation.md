@@ -1,3 +1,21 @@
+
+**Stage of Business Cycle:** <br>
+
+Stage | Details | Notable people| Notes
+---|---|---|--
+Startup|i)Just Launching a Product or Service & establishing Product Market fit<br>ii)Hiring Crazy & building<br>iii)Little Revenue & Loses Money are actually growing over time<br>|Marc Andressen|Its only useful when the company is in early stage startup and not useful in other places<br>| 
+Hyper Growth|i)Found Product Market fit <br>ii)Spending a lot of money to meet the demand in future<br>iii)More Revenue(50% growth) but Loses are peaking and loses are more than the revenue<br>iv)Gross Margin Expansion<br>|Cathy Wood,David Gardner|Ex:5 years ago , Most of the SAAS companies was valued by price-to-sales ratio<br><br>**How to measure Non-Profit Making Companies Metrics ?**<br>Even if the company is non-profitable , they should have the following <br> i)Free Cash flow - Generating Free Cash flow on Gaap basis<br>ii)Revenue growth rate - They needed to grow their revenue<br>iii)Gross Margins - Gross Margins needs to be expanding<br> &emsp;&emsp;&emsp;Leverage - <br>&emsp;&emsp;&emsp;Needed details for the past 12 months<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Cash position - Its like gas in the tank<br> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Debt Position - <br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Free Cash flow - Gas putting in or coming out<br>|
+Self Funding|i)Companies in this phase are no longer dependent on outside investors<br>ii)Revenue is rapidly growing(50% growth rate) <br>iii)Also they are in Either a) or b) scenarios<br>&emsp;&emsp;&emsp;a)They are break-even with the Spendings & Revenue<br>&emsp;&emsp;&emsp;b)Also in this phase,It has reached profitability<br>|Cathy Wood,David Gardner|
+Operating Leverage|i)Revenue growing but at a slower pace(20% growth rate) than previous stages <br>ii)Company is only focused on increasing Profitability<br>iii)Proft is growing at faster rate than Revenue<br>|Peter Lynch,Mohnish Pabrai|
+Capital Return|i)Revenue is still growing at a very slower pace(10% growth rate)<br>ii)Lots of Free Cash flow<br>iii)Returning capital to its shareholders - either <br>&emsp;&emsp;&emsp;a)Debt repayment<br>&emsp;&emsp;&emsp;b)Acquisition<br>&emsp;&emsp;&emsp;c)Stock repurchase,<br>&emsp;&emsp;&emsp;d)Stock dividend<br>| Peter Lynch,Mohnish Pabrai<br>Warren buffett,Charlie Munger<br>|**Why do Companies have high PE ?**<br>&emsp;i)High Quality companies are always traded at high PE<br>&emsp;ii)They have Stronger the moat or Sustainable competitive advantage<br>&emsp;iii)Earnings are more reliable in high quality companies<br>**How to evaluate High PE ratio Company?**<br>&emsp;i)Do DCF & Reverse DCF and see what results are after 5 years<br>  |
+Decline|i)Revenue and profitability will fall<br>ii)Taking on More Debt<br>iii)It will either be acquired or bankruptcy filed<br>iii)Ben Graham,Michael Burry will also get into this phase as long as the valuations are cheap<br>|Ben Graham,Michael Burry|i)It will release certain section of companies as subsidiaries Ex: GE releasing GE Healthcare<br> ii) It will look for acquisition by other companies<br>
+
+# How to identify a company is in which Business Growth Cycle:
+i)Using the following parameters from Income statement<br> 
+![Screenshot 2024-02-04 at 6 04 27 PM](https://github.com/VijayIndia/StockNews/assets/15185122/bfe2f159-730a-4d34-aaca-2201bba0d1c4)
+
+Form to figure out business growth cycle: https://docs.google.com/spreadsheets/d/1f0bdUgNBKVqKGPxq3520EfhGXyXS2V9RQC9E0W-s-yw<br>
+
 # History of Valuation:
 
 Year| Valuation Methodology
@@ -29,17 +47,6 @@ Value Investors|Discounted Cash flow|
 GARP investors|Reverse Discounted Cash Flow|
 
 
-**Stage of Business Cycle:** <br>
-
-Stage | Details | Notable people| Notes
----|---|---|--
-Startup|i)Just Launching a Product or Service & establishing Product Market fit<br>ii)Hiring Crazy & building<br>iii)Little Revenue & Loses Money are actually growing over time<br>|Marc Andressen|Its only useful when the company is in early stage startup and not useful in other places<br>| 
-Hyper Growth|i)Found Product Market fit <br>ii)Spending a lot of money to meet the demand in future<br>iii)More Revenue(50% growth) but Loses are peaking and loses are more than the revenue<br>iv)Gross Margin Expansion<br>|Cathy Wood,David Gardner|Ex:5 years ago , Most of the SAAS companies was valued by price-to-sales ratio<br><br>**How to measure Non-Profit Making Companies Metrics ?**<br>Even if the company is non-profitable , they should have the following <br> i)Free Cash flow - Generating Free Cash flow on Gaap basis<br>ii)Revenue growth rate - They needed to grow their revenue<br>iii)Gross Margins - Gross Margins needs to be expanding<br> &emsp;&emsp;&emsp;Leverage - <br>&emsp;&emsp;&emsp;Needed details for the past 12 months<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Cash position - Its like gas in the tank<br> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Debt Position - <br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Free Cash flow - Gas putting in or coming out<br>|
-Self Funding|i)Companies in this phase are no longer dependent on outside investors<br>ii)Revenue is rapidly growing(50% growth rate) <br>iii)Also they are in Either a) or b) scenarios<br>&emsp;&emsp;&emsp;a)They are break-even with the Spendings & Revenue<br>&emsp;&emsp;&emsp;b)Also in this phase,It has reached profitability<br>|Cathy Wood,David Gardner|
-Operating Leverage|i)Revenue growing but at a slower pace(20% growth rate) than previous stages <br>ii)Company is only focused on increasing Profitability<br>iii)Proft is growing at faster rate than Revenue<br>|Peter Lynch,Mohnish Pabrai|
-Capital Return|i)Revenue is still growing at a very slower pace(10% growth rate)<br>ii)Lots of Free Cash flow<br>iii)Returning capital to its shareholders - either <br>&emsp;&emsp;&emsp;a)Debt repayment<br>&emsp;&emsp;&emsp;b)Acquisition<br>&emsp;&emsp;&emsp;c)Stock repurchase,<br>&emsp;&emsp;&emsp;d)Stock dividend<br>| Peter Lynch,Mohnish Pabrai<br>Warren buffett,Charlie Munger<br>|**Why do Companies have high PE ?**<br>&emsp;i)High Quality companies are always traded at high PE<br>&emsp;ii)They have Stronger the moat or Sustainable competitive advantage<br>&emsp;iii)Earnings are more reliable in high quality companies<br>**How to evaluate High PE ratio Company?**<br>&emsp;i)Do DCF & Reverse DCF and see what results are after 5 years<br>  |
-Decline|i)Revenue and profitability will fall<br>ii)Taking on More Debt<br>iii)It will either be acquired or bankruptcy filed<br>iii)Ben Graham,Michael Burry will also get into this phase as long as the valuations are cheap<br>|Ben Graham,Michael Burry|i)It will release certain section of companies as subsidiaries Ex: GE releasing GE Healthcare<br> ii) It will look for acquisition by other companies<br>
-
 # Mapping between Business Growth Cycle and Valuation:
 
 ![Screenshot 2024-02-04 at 6 01 39 PM](https://github.com/VijayIndia/StockNews/assets/15185122/406357c3-2e73-4773-9980-72bd237f0e4f)
@@ -48,15 +55,10 @@ Decline|i)Revenue and profitability will fall<br>ii)Taking on More Debt<br>iii)I
       
 ![Screenshot 2024-02-04 at 1 04 40 PM](https://github.com/VijayIndia/StockNews/assets/15185122/3bbb1427-d5bd-44c1-ab06-0b96ce1809c8)
 
-# How to identify a company is in which Business Growth Cycle:
-i)Using the following parameters from Income statement<br> 
-![Screenshot 2024-02-04 at 6 04 27 PM](https://github.com/VijayIndia/StockNews/assets/15185122/bfe2f159-730a-4d34-aaca-2201bba0d1c4)
-
 # Mapping between Income statement and Business Growth Cycle: 
 i)Increasing Shares count > 10% /year is considered as Increasing rapidly<br>
 ![Screenshot 2024-02-04 at 6 14 18 PM](https://github.com/VijayIndia/StockNews/assets/15185122/1aec95c6-a714-41da-a667-b2c6d36961b9)
 
-Form to figure out business growth cycle: https://docs.google.com/spreadsheets/d/1f0bdUgNBKVqKGPxq3520EfhGXyXS2V9RQC9E0W-s-yw<br>
 Diluting Shares < 3% should be good , if its greater then its not a good thing<br>
 
 # Questions to ask:<br>
