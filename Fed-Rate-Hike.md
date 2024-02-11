@@ -78,3 +78,10 @@ So based on the above 2 scenarios, Bond Prices are inversely proportional to Yie
 # Stock Prices and relationship to Fed rate hike: 
 -> When Consumer Spending is high(Consumer confidence is high - Economy is good) -> Inflation is high -> Fed Interest rate is increased -> Bond Yield is increased<br> 
 -> As when economy is good yield prices are increasing , as market is in favorable conditions investors invest in stock's for a better return than yields ,so inturn stock prices are also increasing <br>
+
+# Impact of Fed interest rate to Stock Market:<br>
+
+**Interest rate goes high :**<br>
+   i)Companies which are giving offers to acquire Users will go down, so their revenue & share price will go down<br>
+**Interest rate goes low :**<br>
+   i)Companies which are giving offers to acquire Users will go up, as its like free cash<br>
