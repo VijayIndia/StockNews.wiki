@@ -22,7 +22,7 @@
   - [Excerpt of Warren buffet and the interpration of financial statements](https://github.com/VijayIndia/StockNews/wiki/Excerpt-of-Warren-buffet-and-the-interpration-of-financial-statements)<br>
   - [Red flags in Financial Statements](https://github.com/VijayIndia/StockNews/wiki/Red-flags-in-a-Balance-Sheet)<br>
 - Valuation:<br>
-  - [Introduction to Valuation](https://github.com/VijayIndia/StockNews/wiki/Introduction-to-Valuation)<br>
+  - [Business Cycle & Introduction to Valuation](https://github.com/VijayIndia/StockNews/wiki/Business-Cycle-and-Introduction-to-Valuation)<br>
   - [Types of Valuation](https://github.com/VijayIndia/StockNews/wiki/Types-of-Valuation)<br>
 - External Factors:<br>
   - [Important Dates](https://github.com/VijayIndia/StockNews/wiki/Important-Dates)
