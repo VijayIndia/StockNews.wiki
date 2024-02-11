@@ -15,7 +15,7 @@
   - [Books To Read](https://github.com/VijayIndia/StockNews/wiki/Books-to-Read)<br>
   - [Companies to analyze for Begineers](https://github.com/VijayIndia/StockNews/wiki/Companies-to-Analyze-for-begineers)<br>
 - Financial Statements:<br>
-  - [Financial Statements 1](https://github.com/VijayIndia/StockNews/wiki/Accounting-and-Financial-Statements-%E2%80%90-Basics-1)<br>
+  - [Financial Statements 1](https://github.com/VijayIndia/StockNews/wiki/Financial-Statements-1)<br>
   - [Financial Statements 2](https://github.com/VijayIndia/StockNews/wiki/Accounting-and-Financial-Statements-%E2%80%90-Basics-2)<br>
 - Valuation:<br>
   - [Introduction to Valuation](https://github.com/VijayIndia/StockNews/wiki/Introduction-to-Valuation)<br>
