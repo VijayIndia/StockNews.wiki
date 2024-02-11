@@ -1,5 +1,3 @@
-Welcome to the StockNews wiki!
-
 In US,
  
 Short Term Capital Gain Tax: 22% (<1 year)<br>
