@@ -33,7 +33,8 @@
   - [Google](https://github.com/VijayIndia/StockNews/wiki/Google)
   - [Intuit](https://github.com/VijayIndia/StockNews/wiki/Intuit)
   - [Microsoft](https://github.com/VijayIndia/StockNews/wiki/Microsoft)
-- Analysis on Indian Market:<br>
-  - [Indian Market](https://github.com/VijayIndia/StockNews/wiki/Indian-Investment)
+- Analysis on Foreign Market:<br>
+  - [Indian Market](https://github.com/VijayIndia/StockNews/wiki/Indian-Investment)<br>
+  - [Japanese Market](https://github.com/VijayIndia/StockNews/wiki/Japanese-Stocks)<br>
 - Development Analysis:<br>
   - [Stock News API](https://github.com/VijayIndia/StockNews/wiki/Stock-News-API)
