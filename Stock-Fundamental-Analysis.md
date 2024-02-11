@@ -39,7 +39,7 @@ It helps to decide the future plans of the company |
 
 |Source|Disadvantages|
 |--|--|
-|Morning star|AI generated|
+|Morning star|Good|
 |Yahoo Finance - Morning Start and Argus|AI generated|
 |Mergent (Only for Academic purpose)|Only available to Students|
 |Bloomberg Terminal|Very Expensive|
