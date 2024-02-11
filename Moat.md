@@ -65,5 +65,5 @@ Moat:<br>
 &emsp;&emsp;&emsp;&emsp;iv)Intangible(Brand,Patents)<br>
 &emsp;&emsp;&emsp;&emsp;v)Counter Positioning - Sell Something in a differentiated way , where competitors can't match you<br>
 &emsp;&emsp;&emsp;&emsp;vi)Optionality - Different options to choose within the company<br>
-&emsp;&emsp;&emsp;&emsp;vii)Concentration
+&emsp;&emsp;&emsp;&emsp;vii)Concentration<br>
 &emsp;&emsp;&emsp;&emsp;viii)Glassdoor reviews
