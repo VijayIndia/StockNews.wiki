@@ -19,7 +19,7 @@
   - [Stock Buybacks](https://github.com/VijayIndia/StockNews/wiki/Stock-Buybacks)<br>
 - Financial Statements:<br>
   - [Financial Statements 1](https://github.com/VijayIndia/StockNews/wiki/Financial-Statements-1)<br>
-  - [Financial Statements 2](https://github.com/VijayIndia/StockNews/wiki/Financial-Statements-2)<br>
+  - [Excerpt of Warren buffet and the interpration of financial statements](https://github.com/VijayIndia/StockNews/wiki/Excerpt-of-Warren-buffet-and-the-interpration-of-financial-statements)<br>
   - [Red flags in Financial Statements](https://github.com/VijayIndia/StockNews/wiki/Red-flags-in-a-Balance-Sheet)<br>
 - Valuation:<br>
   - [Introduction to Valuation](https://github.com/VijayIndia/StockNews/wiki/Introduction-to-Valuation)<br>
