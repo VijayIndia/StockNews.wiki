@@ -33,6 +33,20 @@ Few assumptions|TAM & SAM change
   &emsp;&emsp;&emsp;i)'Multiple' analysis needs to be compared with Competitor companies or an industry <br>
   &emsp;&emsp;&emsp;ii)Multiple value is always derived from income Statement <br><br>
 &emsp;&emsp;&emsp;&emsp;![Screenshot 2024-02-03 at 9 19 29 PM](https://github.com/VijayIndia/StockNews/assets/15185122/4f4b4a04-f0c4-401e-b031-4632fa806561)<br>
+i)Determine which ratios to use based on Business growth cycle<br> 
+ii)For P/FCF => Manually do the calculation , as ratio provided in finchat is wrong<br>
+iii)Compare to MarketHistory(S&P 500) for regular stocks and not for growth stocks,Company Historical averages,competitors avg<br>
+iv)Ask yourself : "How confident am i in the denominator?"<br>
+Aspect|Deserves A higher multiple|Deserves a Lower multiple
+--|--|--
+Revenue|1)Recurring<br>2)Predictable<br>3)Recession-proof|1)Non-Recurring<br>2)Unpredictable<br>3)Cyclical<br>
+Growth|1)Above Average<br>2)Growing Market<br>3)Expanding possibilities<br>|1)Low or Negative<br> 2)Shrinking market<br> 3)Moat Under Attack<br>
+Margins|1)Above average<br>2)Stable<br>3)Expanding<br>|1)Below Average<br>2)Unpredictable<br>3)Declining
+
+v)Decide if cheap/fairly valued/expenside?<br>
+
+
+
 
 Trailing 12 Months(TTM) | Next 12 Months(NTM)
 --|--
