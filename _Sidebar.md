@@ -27,6 +27,7 @@
 - External Factors:<br>
   - [Important Dates](https://github.com/VijayIndia/StockNews/wiki/Important-Dates)
   - [Hedge Fund Investors](https://github.com/VijayIndia/StockNews/wiki/Hedge-Fund-Investors)
+  - [Different Investors Portfolio](https://github.com/VijayIndia/StockNews/wiki/Different-Investors-Portfolio)
 - Sector-wise Analysis:<br>
   - [Bank Stocks](https://github.com/VijayIndia/StockNews/wiki/Bank-Stocks)
   - [Streaming Services](https://github.com/VijayIndia/StockNews/wiki/Streaming-Services)
