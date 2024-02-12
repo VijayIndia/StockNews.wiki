@@ -45,6 +45,9 @@ Margins|1)Above average<br>2)Stable<br>3)Expanding<br>|1)Below Average<br>2)Unpr
 
 v)Decide if cheap/fairly valued/expenside?<br>
 
+![Screenshot 2024-02-11 at 10 28 59 PM](https://github.com/VijayIndia/StockNews/assets/15185122/f854c082-d00e-443e-869a-0086c7c33454)
+![Screenshot 2024-02-11 at 10 29 24 PM](https://github.com/VijayIndia/StockNews/assets/15185122/71e6a5d1-8c75-420d-8f7a-bc3e21ade93d)
+
 
 
 
