@@ -42,6 +42,8 @@ ii)When current Price-to-book,Price-to-Earnings ratio is lesser than historical 
 More restricted ,the company's future prospects are more on (valuation or PE ratio)<br>
 More Potential, less importance on (valuation or PE ratio)<br>
 
+Form to do these valuations : https://docs.google.com/spreadsheets/d/1o-DIszfOVUwc86569T31k_g6BuhTfgp3-bND_ImVFOo <br>
+
 **3) Discounted Cash Flow:**<br>
 &emsp;&emsp;&emsp;Its used to find the fair price of a company<br>
 &emsp;&emsp;&emsp; = Value Today of Projected Cash flow in 'n' years * Exit Multiple<br> 
