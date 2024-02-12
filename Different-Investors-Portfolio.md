@@ -32,6 +32,8 @@ ZG
 
 # Brian Feroldi Portfolio(2021):
 
+Brian Feroldi and Brian Stoffel are growth investors <br>
+
 Sector | Companies
 --|--
 Medical Company|ALGN,FIGS,GDRX,GH,ISRG,Nano-X Imaging(NNOX),NVCR,PGNY,SDGR,SWAV,Vivos Therapeutics(VVOS),Zynex(ZYXI),AXON
