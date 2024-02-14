@@ -64,7 +64,20 @@ Form to do these valuations : https://docs.google.com/spreadsheets/d/1o-DIszfOVU
 **3) Discounted Cash Flow:**<br>
 &emsp;&emsp;&emsp;Its used to find the fair price of a company<br>
 &emsp;&emsp;&emsp; = Value Today of Projected Cash flow in 'n' years * Exit Multiple<br> 
-&emsp;&emsp;&emsp;There are different ways to do discounted Cash Flow analysis<br>
+&emsp;The following are the ways to do discounted Cash Flow analysis<br>
+
+&emsp;&emsp;&emsp;i)Divident Discount Model<br>
+&emsp;&emsp;&emsp;ii)Weighted Average Cost of Capital <br>
+&emsp;&emsp;&emsp;iii)Total Cash flow<br>
+&emsp;&emsp;&emsp;iv)Flows to Equity <br>
+&emsp;&emsp;&emsp;v)Continuous CashFlows<br>
+&emsp;&emsp;&emsp;vi)NetPresent value<br>
+&emsp;&emsp;&emsp;vii)CAFM<br>
+&emsp;&emsp;&emsp;viii)Unlevered FCF<br>
+&emsp;&emsp;&emsp;ix)Terminal Value<br>
+&emsp;&emsp;&emsp;x)Levered FCF<br>
+&emsp;&emsp;&emsp;xi)FCF to firm<br>
+&emsp;&emsp;&emsp;xii)Exit Multiple <br>
 
 **4) Reverse Discounted Cash Flow:**<br>
 
