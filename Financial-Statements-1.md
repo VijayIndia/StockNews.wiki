@@ -43,7 +43,7 @@ Earnings per share |Net Income/Number of Shares | Its Profit per share<br>
   &emsp;&emsp;&emsp;&emsp;11)`Price-to-EBIT ratio = Market cap/Operating income` <br>
   &emsp;&emsp;&emsp;&emsp;12)`Price-to-Earnings ratio = Market cap/Net income` <br>
 
-## Balance Sheet:
+## Balance Sheet (Networth of a company):
 
 &emsp;&emsp;&emsp;&emsp;1)It shows Equity and liabilities at a point in time<br>
 &emsp;&emsp;&emsp;&emsp;2)This statement says `how much money the company has` in the bank and `how much money it owes`<br>
