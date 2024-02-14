@@ -79,6 +79,8 @@ Form to do these valuations : https://docs.google.com/spreadsheets/d/1o-DIszfOVU
 &emsp;&emsp;&emsp;xi)FCF to firm<br>
 &emsp;&emsp;&emsp;xii)Exit Multiple <br>
 
+In yahoo finance, before the company is profitable ,they are sales growth rates
+
 **4) Reverse Discounted Cash Flow:**<br>
 
 &emsp;&emsp;&emsp; we are assuming the Growth of a company and projecting it.<br>
