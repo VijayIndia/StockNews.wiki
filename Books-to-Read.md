@@ -27,6 +27,8 @@
 &emsp;&emsp;&emsp;&emsp;9.Your Money or Your Life by Vicki Robin and Joe Dominguez<br>
 &emsp;&emsp;&emsp;&emsp;10.Choose FI: Your Blueprint to Financial Independence by Chris Mamula, Brad Barrett, and Jonathan Mendonsa<br>
 
+# Game theory:
+&emsp;&emsp;&emsp;&emsp;1)The evolution of cooperation by Robert Axelrod<br>
 
 # Understanding Financial Statements :
  &emsp;&emsp;&emsp;&emsp;1)Warren Buffett & The Interpretation of Financial Statement<br>
