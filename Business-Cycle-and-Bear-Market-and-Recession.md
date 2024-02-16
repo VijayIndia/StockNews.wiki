@@ -88,3 +88,7 @@ If count of below indicators count is negative then the economy is in bad situat
 &emsp;&emsp;&emsp;vii)Too much debt,<br>
 &emsp;&emsp;&emsp;viii)Too much greed,<br> 
 &emsp;&emsp;&emsp;ix)Financial crises<br>
+
+# US recession probability :
+
+https://ycharts.com/indicators/us_recession_probability<br>
