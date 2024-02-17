@@ -44,6 +44,7 @@ can be because that sector can be in bear market. Ex: Activision blizzard from 2
 &emsp;&emsp;&emsp;vii)Look for Expanding Gross margin,Brand name is more important then check for Low Marketing costs(Sales&Marketing in percentage of Gross Profit),Low cost production<br>
 &emsp;&emsp;&emsp;viii)if a premium brand is chasing growth and selling everywhere, its gonna destroy the brand name and it will crash. Ex: Under Armour,Michael Kors premium clothing brands selling at discount stores<br>
 &emsp;&emsp;&emsp;ix)Valuation for growth Companies is ok for companies with MarketCap < 5 billion , but not ok for MarketCap > 50 billion(Needs to be updated)<br>
+&emsp;&emsp;&emsp;ix)When looking at Earnings multiple(P/E), be watchful of Tax rate (Warrens rule of thumb)<br>
 
 # Brian Stoffel Learnings
 &emsp;&emsp;&emsp;Mission statement - simple,inspirational,optionable,proven to real world<br>
