@@ -45,6 +45,9 @@ can be because that sector can be in bear market. Ex: Activision blizzard from 2
 &emsp;&emsp;&emsp;viii)if a premium brand is chasing growth and selling everywhere, its gonna destroy the brand name and it will crash. Ex: Under Armour,Michael Kors premium clothing brands selling at discount stores<br>
 &emsp;&emsp;&emsp;ix)Valuation for growth Companies is ok for companies with MarketCap < 5 billion , but not ok for MarketCap > 50 billion(Needs to be updated)<br>
 
+# Brian Stoffel Learnings
+&emsp;&emsp;&emsp;Mission statement - simple,inspirational,optionable,proven to real world<br>
+
 # Mohnish Pabrai Learnings
 
 1.Never Listen to CEO's speeches , because they are very good sellers and they have very good charisma , instead look at their previous achievements for the last 10 to 15 years<br>
