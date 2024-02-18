@@ -17,6 +17,6 @@ New kind of business which are subscription business models are
 
 # Identifying Business Models:
 
-It can be identified from reading '10-k'  'Business' section, if it didn't match with your theoretical expectation . search for "Revenue Recognition" it will say how the revenue is generated which will help identify the business model.
+It can be identified from reading '10-k'  'Business' section, if it didn't match with your theoretical expectation . search for "Revenue Recognition" or "revenue by" or other specific term in business summary , it will say how the revenue is generated which will help identify the business model.
 
 Companies revenue business model and actual business model might differ. For Ex: Spotify which is a marketplace between Creators and users which means MarketPlace business model, but it make money from Ad,so revenue is dependent on Ad based model.For investing purpose we can rely on Ad-based model.<br>
