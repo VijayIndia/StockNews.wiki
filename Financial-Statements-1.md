@@ -88,3 +88,10 @@ Investment on long term wealth such as Equipment,Property,Asset| Day-to-Day Expe
 It provides long-term benefit such as increased productivity|
 It helps to decide the future plans of the company |
 
+# Notes:
+
+Depreciation - tangible assets<br>
+Amortization - Depreciation happening to Intangible assets<br>
+
+
+
