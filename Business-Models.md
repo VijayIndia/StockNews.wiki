@@ -14,3 +14,7 @@ New kind of business which are subscription business models are
 &emsp;&emsp;&emsp;Iaas - Infrastructure as a Service<br>
 &emsp;&emsp;&emsp;Caas - Communication as a Service<br>
 &emsp;&emsp;&emsp;Taas - Transportation as a Service<br>
+
+# Identifying Business Models:
+
+It can be identified from reading '10-k'  'Business' section, if it didn't match with your theoretical expectation . search for "Revenue Recognition" it will say how the revenue is generated which will help identify the business model.
