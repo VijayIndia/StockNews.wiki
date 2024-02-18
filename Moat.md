@@ -66,4 +66,9 @@ Moat:<br>
 &emsp;&emsp;&emsp;&emsp;v)Counter Positioning - Sell Something in a differentiated way , where competitors can't match you<br>
 &emsp;&emsp;&emsp;&emsp;vi)Optionality - Different options to choose within the company<br>
 &emsp;&emsp;&emsp;&emsp;vii)Concentration<br>
-&emsp;&emsp;&emsp;&emsp;viii)Glassdoor reviews
+&emsp;&emsp;&emsp;&emsp;viii)Glassdoor reviews<br>
+
+# How Moat varies with the companies growth :
+
+![PowerProgression](https://github.com/VijayIndia/StockNews/assets/15185122/9da4b556-8803-4a59-bae1-459fedaaeb7e)
+
