@@ -17,6 +17,7 @@
   - [Moat](https://github.com/VijayIndia/StockNews/wiki/Moat)<br>
   - [Steps to invest in stocks](https://github.com/VijayIndia/StockNews/wiki/Steps-to-Identify-and-Invest-in-Stocks)<br>
   - [Stock Buybacks](https://github.com/VijayIndia/StockNews/wiki/Stock-Buybacks)<br>
+  - [Business Models](https://github.com/VijayIndia/StockNews/wiki/Business-Models)<br> 
 - Financial Statements:<br>
   - [Financial Statements 1](https://github.com/VijayIndia/StockNews/wiki/Financial-Statements-1)<br>
   - [Excerpt of Warren buffet and the interpration of financial statements](https://github.com/VijayIndia/StockNews/wiki/Excerpt-of-Warren-buffet-and-the-interpration-of-financial-statements)<br>
