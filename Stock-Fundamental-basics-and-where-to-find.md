@@ -1,10 +1,10 @@
 # 3 Most Important Things:
 
-|Important Things|Meaning|
-|--|--|
-|Balance Sheet | What company owns and owes|
-|Income Statement | How much Money business earned|
-|Statement of Cash flow | Cash went in & out|
+|Important Things|Meaning|Definition|
+|--|--|--|
+|Balance Sheet | What company owns and owes||
+|Income Statement | How much Money business earned|It uses Accrual accounting|
+|Statement of Cash flow | Cash went in & out||
 
 # Resources :
 |Materials|Details|Sections to read|Available sources|
