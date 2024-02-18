@@ -32,7 +32,7 @@ Earnings per share |Net Income/Number of Shares | Its Profit per share<br>
 
   ##### Formulas:<br>
 
-##### Margins(divided by Revenue):
+##### Margins(divided by Revenue) - How much revenue is converted to different profits:
   &emsp;&emsp;&emsp;&emsp;6)`Gross Margin = Gross Profit/ Revenue` , which is also called as Gross Profit Margin<br> 
   &emsp;&emsp;&emsp;&emsp;7)`Operating Margin = Operating Income/Revenue` <br>
   &emsp;&emsp;&emsp;&emsp;8)`Net Margin = Net Income/Revenue` <br>
