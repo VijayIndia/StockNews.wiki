@@ -9,8 +9,8 @@
 # Resources :
 |Materials|Details|Sections to read|Available sources|
 |--|--|--|--|
-|10-K or 20-F(international version)|Annual summay doc|Item1. Business(This'Business' section is mandatory as BrianFeroldi)<br> Item1A: Risk Factors<br> Item7. Managements Discussion and analysis of financial condition and results of operations<br>Item 8.Financial statements<br> Item 9.Changes in and disagreements with Accountants on Accounting and Financial disclosures<br>Item 10.Directors,Executive Officers and Corporate Governance<br> Item 12.Security Ownership of Certain beneficial owner and management and related stockholder matters<br>|AlphaResearch or Atom.finance|
-|10-Q|-||AlphaResearch or Atom.finance|
+|10-Q|Quarterly earnings report||AlphaResearch or Atom.finance|
+|10-K or 20-F(international version)|Annual earnings report|Item1. Business(This'Business' section is mandatory as BrianFeroldi)<br> Item1A: Risk Factors<br> Item7. Managements Discussion and analysis of financial condition and results of operations<br>Item 8.Financial statements<br> Item 9.Changes in and disagreements with Accountants on Accounting and Financial disclosures<br>Item 10.Directors,Executive Officers and Corporate Governance<br> Item 12.Security Ownership of Certain beneficial owner and management and related stockholder matters<br>|AlphaResearch or Atom.finance|
 |Earnings Transcripts||Robinhood|
 |Insider Trades||Vickers or TipRanks or WallstreetZen|
 
