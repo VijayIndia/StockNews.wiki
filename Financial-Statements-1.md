@@ -13,7 +13,7 @@ ii)Company shareholders pledge shares, we can see that via Quarterly reports. If
 
 ## Income Statement (P&L Statement):
    &emsp;&emsp;&emsp;&emsp;i)Each company reports Income statement either in more detail or less detail.Also Banks and insurance companies reports in a different style<br>
-  &emsp;&emsp;&emsp;&emsp;ii)It can be `yearly` or 3 month statement<br>
+  &emsp;&emsp;&emsp;&emsp;ii)It can be `3 month` (quarterly statement) or `yearly` (annual statement) <br>
  &emsp;&emsp;&emsp;&emsp;iii)This statement tells us how much money the `company earned during a set period` of time<br><br><br>
 The following are the individual components of Income Statement:<br>
 
