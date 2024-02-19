@@ -57,7 +57,7 @@ For Ex: Gross profit,Operating profit, net profit has risen from previous year b
 &emsp;&emsp;&emsp;&emsp;1)Sudden drop in revenue (Ex: 60% revenue growth dropped to 20% is a concern or company revenue growth is negative is a concern, whereas 15% dropping to 11% is not a concern)<br>
 &emsp;&emsp;&emsp;&emsp;2)Gross Margin declines.It could be because of company doesn't have pricing power or its suppliers have raised prices and company doesn't have negotiating power to reduce suppliers cost<br>
 &emsp;&emsp;&emsp;&emsp;3)Sales & marketing spend are rising (Ex: ((Sales & marketing spend)/Gross Profit)% should be steady or declining otherwise its a concern, their spending rising from 10 million to 12 million is not a concern) <br> 
-&emsp;&emsp;&emsp;&emsp;4)Goodwill - premium paid/Impairment charges, when its excess <br> 
+&emsp;&emsp;&emsp;&emsp;4)Goodwill - Impairment charges(Saying that the company it acquired is of no value), when its excess when compared to company's revenue For ex:500 million impairment for 1 billion revenue company is not acceptable , but 3 billion impairment for a 1 trillion company   <br> 
 &emsp;&emsp;&emsp;&emsp;5)Excessively diluting Shares  , High growth companies dilution < 3% , Slow growth companies dilution < 1%
 
 ## Balance Sheet (Networth of a company):
