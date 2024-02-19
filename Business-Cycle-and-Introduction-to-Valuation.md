@@ -67,6 +67,26 @@ i)Increasing Shares count > 10% /year is considered as Increasing rapidly<br>
 
 Diluting Shares < 3% should be good , if its greater then its not a good thing<br>
 
+**Operating Leverage :** <br>
+
+ &emsp;&emsp;&emsp;i)Its mostly important for growth investors<br>
+ &emsp;&emsp;&emsp;ii)This is the reason why P/E ratio of companies at Profit Near break even stage are having a high P/E ratio <br>
+ &emsp;&emsp;&emsp;iii)Reasons why operating leverage stage is more profit growth than revenue growth because 
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a)we have 2 different types of Cost which is fixed cost and variable cost 
+
+|Fixed Cost Examples | Variable Cost Examples|
+|--|--|
+|Depriciation | Steel|
+|Overhead | Tires|
+|Management| Chips|
+|Insurance| Supplies|
+|R&D | Electricity|
+</div>
+
+![FixedCosts](https://github.com/VijayIndia/StockNews/assets/15185122/79935656-856e-44c6-88ab-2ad387865742)
+
+
 # Questions to ask:<br>
 
 1)As there is a huge difference between TAM/SAM , Why its specified as TAM/SAM in calculation for Total Addressable Market ? <br>
