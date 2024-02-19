@@ -44,12 +44,19 @@ These margins are used to compare same companies(Ex:Dollar general) income state
 For Ex: Gross profit,Operating profit,net profit has risen from previous year but Gross margin has declined which is a big drawback for small margin business<br> 
 &emsp;&emsp;&emsp;&emsp;![Screenshot 2024-02-18 at 4 07 06 PM](https://github.com/VijayIndia/StockNews/assets/15185122/0e0bdb85-32c2-4dde-9a56-57a22f0963e4)
 
+**Gross and Operating Margins are declining is not a good sign for the company**<br>
 
 ##### Valuation Metrics(dividing Marketcap by following):
   &emsp;&emsp;&emsp;&emsp;9)`Price-to-Sales ratio = Market Cap/Total Revenue`<br>
   &emsp;&emsp;&emsp;&emsp;10)`Price-to-Gross Profit ratio = Market Cap/Gross Profit`<br>
   &emsp;&emsp;&emsp;&emsp;11)`Price-to-EBIT ratio = Market cap/Operating income` <br>
   &emsp;&emsp;&emsp;&emsp;12)`Price-to-Earnings ratio = Market cap/Net income` <br>
+
+**Yellow flags in Income statement:**<br>
+
+1)Sudden drop in revenue (Ex: 60% revenue growth dropped to 20% is a concern or company revenue growth is negative is a concern, whereas 15% dropping to 11% is not a concern)
+2)Gross Margin declines.It could be because of company doesn't have pricing power or its suppliers have raised prices and company doesn't have negotiating power to reduce suppliers cost<br>
+3)Sales in marketing are rising (Ex: , rising from 10 million to 12 million is not a concern)
 
 ## Balance Sheet (Networth of a company):
 
