@@ -23,8 +23,8 @@ Income Statement | Details | Notes
 Revenue | Total sales for the company | Its also called as `Top-line growth`
 Gross Profit | Revenue - Cost of Goods sold |
 Operating Expenses|Spendings on<br> &emsp;i)R&D<br>&emsp;ii)TV commercials<br>&emsp;iii)rents<br>&emsp;iv)Selling(Sales,Marketing,Advertising)<br>&emsp;v)General & Administrative costs(rents,buildings,insurance,salaries,corporate buildings)<br>|i)Its an overhead to the company<br> ii)Its already determined at the start of the quarter(For Ex: we know that we are gonna spend 10 billion this quarter on operating expenses on day 1 of the quarter)<br>
-Operating Income|Gross Profit - Operating Expenses|Operating income is almost the profit without reducing Non Operating expenses<br><br>**EBIT=Operating Income+Interest income+Non Operating Expenses(except Debt Interest expense,but includes investment in other companies)**<br>
-Non Operating Expenses| Spendings on<br> &emsp;i)Paying Debt Interest<br>&emsp;ii)Investments in other companies<br>|
+Operating Income|Gross Profit - Operating Expenses|Operating income is almost the profit without reducing Non Operating expenses<br><br>**EBIT=Operating Income+Interest income+Investment in other companies**<br>
+Non Operating Expenses| Spendings on<br> &emsp;i)Paying Debt Interest<br>&emsp;ii)Investments in other companies<br>|**EBITDA=Operating Income+Interest income+Non-Operating Expenses(it includes investment in other companies,Amortization,Depreciation,except Interest expense)**|
 Pre-Tax Income|Operating Income - Non Operating Expenses|Most accurate profit before taxes<br> Its also called as EBT <br>
 Normalized Income |Income after removing recurring revenue and expenses<br>|
 Net Income|Pre-Tax Income - Income Tax|Its `actual profit`,also called as `Bottom-line growth`<br>
