@@ -9,8 +9,7 @@
 i)**Net earnings:**<br>
         &emsp;&emsp;&emsp;&emsp;Net earning showing a historical upwards trend<br>
         &emsp;&emsp;&emsp;&emsp;Companies with durable competative advantage will report higher percentage of net earnings to total revenue<br>
-ii)10Q - Quarterly financial report, 10K - Annual report<br>
-iii)Company shareholders pledge shares, we can see that via Quarterly reports. If shareholders pledge more, that is also a bad sign, as it can recovered by Banks and sell those majority stocks which will affect the price<br>
+ii)Company shareholders pledge shares, we can see that via Quarterly reports. If shareholders pledge more, that is also a bad sign, as it can recovered by Banks and sell those majority stocks which will affect the price<br>
 
 ## Income Statement (P&L Statement):
    &emsp;&emsp;&emsp;&emsp;i)Each company reports Income statement either in more detail or less detail.Also Banks and insurance companies reports in a different style<br>
