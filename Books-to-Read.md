@@ -34,6 +34,7 @@
  &emsp;&emsp;&emsp;&emsp;1)Warren Buffett & The Interpretation of Financial Statement<br>
  &emsp;&emsp;&emsp;&emsp;2)Financial Statements: A step by step guide<br>
  &emsp;&emsp;&emsp;&emsp;3)How To Read A Financial Report - Wringing Vital Signs Out of the Numbers<br>
+ &emsp;&emsp;&emsp;&emsp;4)Quality of Earnings by Thornton L.O'Glove<br>
 
 
 # Identify Redflags in Financial Statements :
