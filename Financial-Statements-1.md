@@ -33,13 +33,17 @@ Earnings per share |Net Income/Number of Shares | Its Profit per share<br>
   ##### Formulas:<br>
 
 ##### Margins(divided by Revenue) <br>
-  These margins are used to compare business of different size and also of similar size. How much revenue is converted to profit:<br>
+   How much revenue is converted to profit:<br>
   &emsp;&emsp;&emsp;&emsp;6)`Gross Margin = Gross Profit/ Revenue` , which is also called as Gross Profit Margin<br> 
   &emsp;&emsp;&emsp;&emsp;7)`Operating Margin = Operating Income/Revenue` <br>
   &emsp;&emsp;&emsp;&emsp;8)`Net Margin = Net Income/Revenue` <br>
-  &emsp;&emsp;&emsp;&emsp;9)`EBIT` = Earnings before Interest Expense and Tax(`Whereas Interest income is still present, only interest expense is avoided`) <br>
+  &emsp;&emsp;&emsp;&emsp;9)`EBIT` = Earnings before Interest Expense and Tax(`Whereas Interest income is still present, only interest expense is avoided`) <br><br>
+These margins are used to compare business of different size Ex: Between stoffels coffee shop and Dollar general<br>
+&emsp;&emsp;&emsp;&emsp;![Screenshot 2024-02-18 at 4 01 18 PM](https://github.com/VijayIndia/StockNews/assets/15185122/bdce94f1-2f33-45dc-aea2-05ba7c682c3e)<br><br>
+These margins are used to compare same companies(Ex:Dollar general) income statement between previous year(Q2 2022) and current year(Q2 2023).<br>
+For Ex: Gross profit,Operating profit,net profit has risen from previous year but Gross margin has declined which is a big drawback for small margin business<br> 
+&emsp;&emsp;&emsp;&emsp;![Screenshot 2024-02-18 at 4 07 06 PM](https://github.com/VijayIndia/StockNews/assets/15185122/0e0bdb85-32c2-4dde-9a56-57a22f0963e4)
 
-&emsp;&emsp;&emsp;&emsp;![Screenshot 2024-02-18 at 4 01 18 PM](https://github.com/VijayIndia/StockNews/assets/15185122/bdce94f1-2f33-45dc-aea2-05ba7c682c3e)
 
 ##### Valuation Metrics(dividing Marketcap by following):
   &emsp;&emsp;&emsp;&emsp;9)`Price-to-Sales ratio = Market Cap/Total Revenue`<br>
