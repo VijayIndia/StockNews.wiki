@@ -54,9 +54,9 @@ For Ex: Gross profit,Operating profit,net profit has risen from previous year bu
 
 **Yellow flags in Income statement:**<br>
 
-1)Sudden drop in revenue (Ex: 60% revenue growth dropped to 20% is a concern or company revenue growth is negative is a concern, whereas 15% dropping to 11% is not a concern)
-2)Gross Margin declines.It could be because of company doesn't have pricing power or its suppliers have raised prices and company doesn't have negotiating power to reduce suppliers cost<br>
-3)Sales in marketing are rising (Ex: , rising from 10 million to 12 million is not a concern)
+&emsp;&emsp;&emsp;&emsp;1)Sudden drop in revenue (Ex: 60% revenue growth dropped to 20% is a concern or company revenue growth is negative is a concern, whereas 15% dropping to 11% is not a concern)<br>
+&emsp;&emsp;&emsp;&emsp;2)Gross Margin declines.It could be because of company doesn't have pricing power or its suppliers have raised prices and company doesn't have negotiating power to reduce suppliers cost<br>
+&emsp;&emsp;&emsp;&emsp;3)Sales & marketing spend are rising (Ex: ((Sales & marketing spend)/Gross Profit) should be steady or declining otherwise its a concern, their spending rising from 10 million to 12 million is not a concern)
 
 ## Balance Sheet (Networth of a company):
 
