@@ -41,7 +41,7 @@ Earnings per share |Net Income/Number of Shares | Its Profit per share<br>
 These margins are used to compare business of different size Ex: Between stoffels coffee shop and Dollar general<br>
 &emsp;&emsp;&emsp;&emsp;![Screenshot 2024-02-18 at 4 01 18 PM](https://github.com/VijayIndia/StockNews/assets/15185122/bdce94f1-2f33-45dc-aea2-05ba7c682c3e)<br><br>
 These margins are used to compare same companies(Ex:Dollar general) income statement between previous year(Q2 2022) and current year(Q2 2023).<br>
-For Ex: Gross profit,Operating profit,net profit has risen from previous year but Gross margin has declined which is a big drawback for small margin business<br> 
+For Ex: Gross profit,Operating profit, net profit has risen from previous year but Gross margin has declined which is a big drawback for small margin business<br> 
 &emsp;&emsp;&emsp;&emsp;![Screenshot 2024-02-18 at 4 07 06 PM](https://github.com/VijayIndia/StockNews/assets/15185122/0e0bdb85-32c2-4dde-9a56-57a22f0963e4)
 
 **Gross and Operating Margins are declining is not a good sign for the company**<br>
@@ -56,7 +56,9 @@ For Ex: Gross profit,Operating profit,net profit has risen from previous year bu
 
 &emsp;&emsp;&emsp;&emsp;1)Sudden drop in revenue (Ex: 60% revenue growth dropped to 20% is a concern or company revenue growth is negative is a concern, whereas 15% dropping to 11% is not a concern)<br>
 &emsp;&emsp;&emsp;&emsp;2)Gross Margin declines.It could be because of company doesn't have pricing power or its suppliers have raised prices and company doesn't have negotiating power to reduce suppliers cost<br>
-&emsp;&emsp;&emsp;&emsp;3)Sales & marketing spend are rising (Ex: ((Sales & marketing spend)/Gross Profit) should be steady or declining otherwise its a concern, their spending rising from 10 million to 12 million is not a concern)
+&emsp;&emsp;&emsp;&emsp;3)Sales & marketing spend are rising (Ex: ((Sales & marketing spend)/Gross Profit)% should be steady or declining otherwise its a concern, their spending rising from 10 million to 12 million is not a concern) <br> 
+&emsp;&emsp;&emsp;&emsp;4)Goodwill - premium paid/Impairment charges, when its excess <br> 
+&emsp;&emsp;&emsp;&emsp;5)Excessively diluting Shares  , High growth companies dilution < 3% , Slow growth companies dilution < 1%
 
 ## Balance Sheet (Networth of a company):
 
