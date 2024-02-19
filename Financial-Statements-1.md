@@ -23,7 +23,7 @@ Income Statement | Details | Notes
 Revenue | Total sales for the company | Its also called as `Top-line growth`
 Gross Profit | Revenue - Cost of Goods sold |
 Operating Expenses|Spendings on<br> &emsp;i)R&D<br>&emsp;ii)TV commercials<br>&emsp;iii)rents<br>&emsp;iv)Selling(Sales,Marketing,Advertising)<br>&emsp;v)General & Administrative costs(rents,buildings,insurance,salaries,corporate buildings)<br>|i)Its an overhead to the company<br> ii)Its already determined at the start of the quarter(For Ex: we know that we are gonna spend 10 billion this quarter on operating expenses on day 1 of the quarter)<br>
-Operating Income|Gross Profit - Operating Expenses|Operating income is almost the profit without reducing Non Operating expenses<br>EBIT=Operating Income+Non Operating Expenses(except Interest,but includes investment in other companies)<br>
+Operating Income|Gross Profit - Operating Expenses|Operating income is almost the profit without reducing Non Operating expenses<br>EBIT=Operating Income+Interest income+Non Operating Expenses(except Debt Interest expense,but includes investment in other companies)<br>
 Non Operating Expenses| Spendings on<br> &emsp;i)Paying Debt Interest<br>&emsp;ii)Investments in other companies<br>|
 Pre-Tax Income|Operating Income - Non Operating Expenses|Most accurate profit before taxes<br> Its also called as EBT <br>
 Normalized Income |Income after removing recurring revenue and expenses<br>|
@@ -37,8 +37,7 @@ Earnings per share |Net Income/Number of Shares | Its Profit per share<br>
   &emsp;&emsp;&emsp;&emsp;6)`Gross Margin = Gross Profit/ Revenue` , which is also called as Gross Profit Margin<br> 
   &emsp;&emsp;&emsp;&emsp;7)`Operating Margin = Operating Income/Revenue` <br>
   &emsp;&emsp;&emsp;&emsp;8)`Net Margin = Net Income/Revenue` <br>
-  &emsp;&emsp;&emsp;&emsp;9)`EBIT` = Earnings before Interest Expense and Tax(`Whereas Interest income is still present, only interest expense is avoided`) <br><br>
-These margins are used to compare business of different size Ex: Between stoffels coffee shop and Dollar general<br>
+These margins are used to compare business of different size Ex: Between stoffels coffee shop and Dollar general<br><br>
 &emsp;&emsp;&emsp;&emsp;![Screenshot 2024-02-18 at 4 01 18 PM](https://github.com/VijayIndia/StockNews/assets/15185122/bdce94f1-2f33-45dc-aea2-05ba7c682c3e)<br><br>
 These margins are used to compare same companies(Ex:Dollar general) income statement between previous year(Q2 2022) and current year(Q2 2023).<br>
 For Ex: Gross profit,Operating profit, net profit has risen from previous year but Gross margin has declined which is a big drawback for small margin business<br> 
