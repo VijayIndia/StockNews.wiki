@@ -32,11 +32,15 @@ Earnings per share |Net Income/Number of Shares | Its Profit per share<br>
 
   ##### Formulas:<br>
 
-##### Margins(divided by Revenue) - How much revenue is converted to different profits:
+##### Margins(divided by Revenue) <br>
+  These margins are used to compare business of different size and also of similar size. How much revenue is converted to profit:<br>
   &emsp;&emsp;&emsp;&emsp;6)`Gross Margin = Gross Profit/ Revenue` , which is also called as Gross Profit Margin<br> 
   &emsp;&emsp;&emsp;&emsp;7)`Operating Margin = Operating Income/Revenue` <br>
   &emsp;&emsp;&emsp;&emsp;8)`Net Margin = Net Income/Revenue` <br>
   &emsp;&emsp;&emsp;&emsp;9)`EBIT` = Earnings before Interest Expense and Tax(`Whereas Interest income is still present, only interest expense is avoided`) <br>
+
+&emsp;&emsp;&emsp;&emsp;![Screenshot 2024-02-18 at 4 01 18 PM](https://github.com/VijayIndia/StockNews/assets/15185122/bdce94f1-2f33-45dc-aea2-05ba7c682c3e)
+
 ##### Valuation Metrics(dividing Marketcap by following):
   &emsp;&emsp;&emsp;&emsp;9)`Price-to-Sales ratio = Market Cap/Total Revenue`<br>
   &emsp;&emsp;&emsp;&emsp;10)`Price-to-Gross Profit ratio = Market Cap/Gross Profit`<br>
