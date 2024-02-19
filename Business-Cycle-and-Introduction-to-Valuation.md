@@ -86,7 +86,7 @@ Diluting Shares < 3% should be good , if its greater then its not a good thing<b
 
 Fixed cost will remain the same irrespective of sales growth<br>
 Variable cost only increases whenever there is a sales growth<br>
-so because of which when revenue increases little bit, profit will increase 2x or 3x . Ex: revenue increases by 10%,whereas profit increases by 20% or 30% in this operating leverage stage<br>
+so because of which when sales growth is increasing even little, only variable cost increases, so which means revenue increases little bit, profit will increase 3x or 4x or 5x . Ex: revenue increases by 10%,whereas profit increases by 30% or 40% in this operating leverage stage<br>
 
 ![FixedCosts](https://github.com/VijayIndia/StockNews/assets/15185122/79935656-856e-44c6-88ab-2ad387865742)
 ![BrianFeroldi - 1431940332170665987](https://github.com/VijayIndia/StockNews/assets/15185122/8d51e19f-b592-47f6-9940-8e6ae9947e2c)
