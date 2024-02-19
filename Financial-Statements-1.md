@@ -109,5 +109,8 @@ It helps to decide the future plans of the company |
 Depreciation - tangible assets<br>
 Amortization - Depreciation happening to Intangible assets<br>
 
+# GAAP vs Non-GAAP:
+
+![Screenshot 2024-02-18 at 8 33 02 PM](https://github.com/VijayIndia/StockNews/assets/15185122/741e9876-4f56-41be-908a-e0d6cb5e012b)
 
 
