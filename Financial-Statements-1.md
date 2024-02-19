@@ -52,7 +52,7 @@ For Ex: Gross profit,Operating profit, net profit has risen from previous year b
   &emsp;&emsp;&emsp;&emsp;11)`Price-to-EBIT ratio = Market cap/Operating income` <br>
   &emsp;&emsp;&emsp;&emsp;12)`Price-to-Earnings ratio = Market cap/Net income` <br>
 
-**Yellow flags in Income statement:**<br>
+**Yellow flags in Income statement: (It means we needed to investigate further why such a thing happened , not to sell off)**<br>
 
 &emsp;&emsp;&emsp;&emsp;1)Sudden drop in revenue (Ex: 60% revenue growth dropped to 20% is a concern or company revenue growth is negative is a concern, whereas 15% dropping to 11% is not a concern)<br>
 &emsp;&emsp;&emsp;&emsp;2)Gross Margin declines.It could be because of company doesn't have pricing power or its suppliers have raised prices and company doesn't have negotiating power to reduce suppliers cost<br>
