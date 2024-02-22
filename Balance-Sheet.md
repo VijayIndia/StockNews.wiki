@@ -10,13 +10,18 @@
 
 The following are the individual components of Income Statement:<br>
 
-Main Component |Details| Sub Component|Notes
---|--|--|--
-Current Assets|i)Assets the company owns<br>ii)it plans to use in the next 12 months<br>|Marketable Securities|i)Its similar to Cash & equivalents section like T-bills or CD's<br>ii)12 months < Maturity > 3 months<br>|
-Long term Assets|i)Assets which the company owns<br>ii)it doesn't plan to use in the next 12 months<br>||
-Long term Investments|buying shares in other companies but won't sell < 12 months|Goodwill|Premium paid over the actual share price to acquire other companies|Ex:<br> When actual share price of target firm is $10<br>we buy it at $12<br>so $2 i.e($12-$10) is goodwill per share<br> $2*Number of shares purchased will be goodwill<br>
-"|"|Intangible Assets|i)Its an Intellectual Property and non-Physical property<br> ii)its obtained by acquiring a different company<br> |
+Main Component |Details| Notes
+--|--|--
+Current Assets|i)it plans to sell,consume,use or exhaust within 1 year<br>|
+Long term Assets|i)it doesn't plan to use in the next 12 months<br>|
+Long term Investments|buying shares in other companies but won't sell < 12 months|
 Long-Term Debt|Its called as `Long-Term notes or bonds`|
+
+Sub Component |Details|Notes
+--|--|--
+Marketable Securities|i)Its similar to Cash & equivalents section like T-bills or CD's<br>ii)12 months < Maturity > 3 months<br>|
+Goodwill|Premium paid over the actual share price to acquire other companies|Ex:<br> When actual share price of target firm is $10<br>we buy it at $12<br>so $2 i.e($12-$10) is goodwill per share<br> $2*Number of shares purchased will be goodwill<br>
+Intangible Assets|i)Its an Intellectual Property and non-Physical property<br> ii)it can also be obtained by acquiring a different company<br> |
 
 ##### Formulas : 
 &emsp;&emsp;&emsp;&emsp;`Shareholder Equity(aka Networth) = Assets - Liabilities` which is represented in Balance sheet as<br>
