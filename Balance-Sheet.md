@@ -12,15 +12,19 @@ The following are the individual components of Income Statement:<br>
 
 Main Component |Details| Notes
 --|--|--
-Current Assets|i)it plans to sell,consume,use or exhaust within 1 year<br>|
+Current Assets|i)Assets which it plans to sell,consume,use or exhaust within 1 year<br>|
 Long term Assets|i)it doesn't plan to use in the next 12 months<br>|
-Long term Investments|buying shares in other companies but won't sell < 12 months|
+Long term Assets|Assets that benefit the company for more than 1 year| 
 Long-Term Debt|Its called as `Long-Term notes or bonds`|
 
 Sub Component |Details|Notes
 --|--|--
-Marketable Securities|i)Its similar to Cash & equivalents section like T-bills or CD's<br>ii)12 months < Maturity > 3 months<br>|
-Goodwill|Premium paid over the actual share price to acquire other companies|Ex:<br> When actual share price of target firm is $10<br>we buy it at $12<br>so $2 i.e($12-$10) is goodwill per share<br> $2*Number of shares purchased will be goodwill<br>
+Marketable Securities|i)Its can be T-bills or CD's which have 12 months < Maturity > 3 months<br>iii)Companies stock debt|
+Long term Investments|i)Securities which can't be turned to cash < 1 year, even though by paying penalty they can bring it to cash immediately|Some companies include Long term investments also in Cash & equivalents<br>&emsp;&emsp;Ex:Apple
+Accounts receivable|Money that is unpaid by customers for the goods/services provided|
+Inventory|Goods available for sale in store|
+Prepaid Expenses|Prepaid amount that is paid by company for <= 1 year|
+Goodwill|Premium paid over the actual share price to acquire other companies|Goodwill shown in balance sheet is accumulated Ex:All the prevYear Goodwill+currYearGoodwill <br><br>  Ex:<br> When actual share price of target firm is $10<br>we buy it at $12<br>so $2 i.e($12-$10) is goodwill per share<br> $2*Number of shares purchased will be goodwill<br><br>
 Intangible Assets|i)Its an Intellectual Property and non-Physical property<br> ii)it can also be obtained by acquiring a different company<br> |
 
 ##### Formulas : 
