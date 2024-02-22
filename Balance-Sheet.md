@@ -32,6 +32,11 @@ Accrued expense|Company owes others and which is unpaid<br>|Ex: Wages,Interest,D
 Short term Debt |Interest & Principal repayment of loans < 1 year|
 Long term Debt | Convertible Debt - Debt that can be converted into stock ownership at a certain date and a certain price<br> |It can also be specified as "A security obligating repayment of loan at predetermined interest rate with a defined time frame"<br>
 Other Long-Term Liabilities|Back taxes - paying them after a certain number of years|**Deferred Revenue:**<br> &emsp;&emsp;&emsp;Prepaid Cash collected before goods or service is provided<br>&emsp;&emsp;&emsp;This is only available until service/good is provided to customer<br>&emsp;&emsp;&emsp;Prepaid cash can't be considered as 'Revenue' until the services/goods are provided to the customer<br>&emsp;&emsp;&emsp;Its also considered as `Future sales`<br>&emsp;&emsp;&emsp;Ex: Gift Cards<br>**Operating Lease Liability :**<br> &emsp;&emsp;&emsp;Agreed rent to be paid to occupy,operate or use a leased asset<br>&emsp;&emsp;&emsp;It cancels the `Operating Lease Right of Use` ,so this parameters shouldn't be taken into account<br>
+Preferred Stock|Type of stock that offers fixed income payments for these preferred stock holders| Its not usually found in good companies
+Common stock |Amoung of stock issued at the par value(It will be a part of the stock price accumulated in IPO or secondary market)|Par value is set by company usually be 0.001* Number of shares sold
+Additional Par-in capital|(IPO or secondary market price) - parValueprice |Total money raised by company by selling stocks =  Additional Par-in capital+common stock
+Retained Earnings|Total Profits earned by company till date(it also subtracts loses)|Dividends paid and stock buyback spends are excluded from this list
+Treasury stock|Number of stocks the company has repurchased|
 
 ##### Formulas : 
 &emsp;&emsp;&emsp;&emsp;`Shareholder Equity(aka Networth) = Assets - Liabilities` which is represented in Balance sheet as<br>
