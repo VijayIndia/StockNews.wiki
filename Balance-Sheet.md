@@ -5,7 +5,7 @@
 &emsp;&emsp;&emsp;&emsp;2)This statement says `how much money the company has` in the bank and `how much money it owes`<br>
 
 ## Components of Balance Sheet:
-![BalanceSheet_Detailed](https://github.com/VijayIndia/StockNews/assets/15185122/84e2a5f4-bdbf-4ffa-9df8-12222ca6abb8)
+![Screenshot 2024-02-22 at 11 19 31 AM](https://github.com/VijayIndia/StockNews/assets/15185122/3a5c36c3-092c-4cb7-882f-95e121275a7b)
 
 The following are the individual components of Income Statement:<br>
 
