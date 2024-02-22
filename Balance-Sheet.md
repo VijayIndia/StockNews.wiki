@@ -29,6 +29,9 @@ Intangible Assets|i)Its an Intellectual Property and non-Physical property<br> i
 Other Long term assets||Ex: Trademarks,Customer contacts<br>Brand Value,Hedges etc <br>//This is more like reputations & relationships in real life<br>
 Operating Lease Right of Use |Right to occupy,operate,use a leased asset<br>This is also a part of Other Long term assets<br>|Its will be a big number for retailers as they rent many shops<br>This number is of no value<br>
 Accrued expense|Company owes others and which is unpaid<br>|Ex: Wages,Interest,Dividends,Taxes which it needs to be paid in short term<br> 
+Short term Debt |Interest & Principal repayment of loans < 1 year|
+Long term Debt | Convertible Debt - Debt that can be converted into stock ownership at a certain date and a certain price<br> |It can also be specified as "A security obligating repayment of loan at predetermined interest rate with a defined time frame"<br>
+Other Long-Term Liabilities|Back taxes - paying them after a certain number of years|**Deferred Revenue:**<br> &emsp;&emsp;&emsp;Prepaid Cash collected before goods or service is provided<br>&emsp;&emsp;&emsp;This is only available until service/good is provided to customer<br>&emsp;&emsp;&emsp;Prepaid cash can't be considered as 'Revenue' until the services/goods are provided to the customer<br>&emsp;&emsp;&emsp;Its also considered as `Future sales`<br>&emsp;&emsp;&emsp;Ex: Gift Cards<br>**Operating Lease Liability :**<br> &emsp;&emsp;&emsp;Agreed amount that has to be paid to occupy,operate or use a leased asset<br>
 
 ##### Formulas : 
 &emsp;&emsp;&emsp;&emsp;`Shareholder Equity(aka Networth) = Assets - Liabilities` which is represented in Balance sheet as<br>
