@@ -14,8 +14,8 @@ Main Component |Details| Notes
 --|--|--
 Current Assets|i)Assets which it plans to sell,consume,use or exhaust within 1 year<br>|
 Long term Assets|i)it doesn't plan to use in the next 12 months<br>|
-Current Liabilities|Assets that benefit the company for more than 1 year| 
-Long-Term Liabilities|Its called as `Long-Term notes or bonds`|
+Current Liabilities|Bills that needed to be paid within the next 12 months<br>| 
+Long-Term Liabilities|Bills that is expected to be paid over the next 12 months `Long-Term notes or bonds`<br>|
 
 Sub Component |Details|Notes
 --|--|--
