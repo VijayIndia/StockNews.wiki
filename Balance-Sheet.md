@@ -28,6 +28,7 @@ Goodwill|Premium paid over the actual share price to acquire other companies|Goo
 Intangible Assets|i)Its an Intellectual Property and non-Physical property<br> ii)it can also be obtained by acquiring a different company<br> |Ex: Patents<br>
 Other Long term assets||Ex: Trademarks,Customer contacts<br>Brand Value,Hedges etc <br>//This is more like reputations & relationships in real life<br>
 Operating Lease Right of Use |Right to occupy,operate,use a leased asset<br>This is also a part of Other Long term assets<br>|Its will be a big number for retailers as they rent many shops<br>This number is of no value<br>
+Accrued expense|Company owes others and which is unpaid<br>|Ex: Wages,Interest,Dividends,Taxes which it needs to be paid in short term<br> 
 
 ##### Formulas : 
 &emsp;&emsp;&emsp;&emsp;`Shareholder Equity(aka Networth) = Assets - Liabilities` which is represented in Balance sheet as<br>
