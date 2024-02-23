@@ -44,3 +44,11 @@ Treasury stock|Number of stocks the company has repurchased|It will be shown in 
 &emsp;&emsp;&emsp;&emsp;`Retained earnings: Total Earnings earned by company in all these years - Dividends - Share buybacks` <br>
 
 Excel Sheet url : https://docs.google.com/spreadsheets/d/1AaI2RqG98YUTM3rCh_mY33jGxA8wyCyd_SPF7TJ7IEE/
+
+
+# Things to note from Balance sheet: 
+|Lookout for||
+|--|--|
+|Inventory|If inventory is increasing, then its a bad sign, but incase if they are opening new stores or expecting more people to buy things then its a different thing<br>|
+|All Liabilities|should go down|
+|||
