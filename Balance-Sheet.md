@@ -24,7 +24,7 @@ Long term Investments|i)Securities which can't be turned to cash < 1 year, even 
 Accounts receivable|Money that is unpaid by customers for the goods/services provided|
 Inventory|Goods available for sale in store|
 Prepaid Expenses|Prepaid amount that is paid by company for <= 1 year|
-Goodwill|Premium paid over the actual share price to acquire other companies|Goodwill shown in balance sheet is accumulated Ex:All the prevYear Goodwill+currYearGoodwill <br><br>  Ex:<br> When actual share price of target firm is $10<br>we buy it at $12<br>so $2 i.e($12-$10) is goodwill per share<br> $2*Number of shares purchased will be goodwill<br><br>
+Goodwill|Premium paid over the actual share price to acquire other companies|Goodwill shown in balance sheet is accumulated Ex:All the prevYear Goodwill+currYearGoodwill <br><br>  Ex:<br> When actual share price of target firm is $10<br>we buy it at $12<br>so $2 i.e($12-$10) is goodwill per share<br> $2*Number of shares purchased will be goodwill<br><br>Goodwill stays the same until Goodwill writedown(impairment) is done once(saying this goodwill has lost its value)<br>
 Intangible Assets|i)Its an Intellectual Property and non-Physical property<br> ii)it can also be obtained by acquiring a different company<br> |Ex: Patents<br>
 Other Long term assets||Ex: Trademarks,Customer contacts<br>Brand Value,Hedges etc <br>//This is more like reputations & relationships in real life<br>
 Operating Lease Right of Use |Right to occupy,operate,use a leased asset<br>This is also a part of Other Long term assets<br>|Its will be a big number for retailers as they rent many shops<br>This number is of no value<br>
