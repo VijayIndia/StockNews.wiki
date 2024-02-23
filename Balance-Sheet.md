@@ -36,7 +36,7 @@ Preferred Stock|Type of stock that offers fixed income payments for these prefer
 Common stock |Amoung of stock issued at the par value(It will be a part of the stock price accumulated in IPO or secondary market)|Par value is set by company usually be 0.001* Number of shares sold
 Additional Par-in capital|(IPO or secondary market price) - parValueprice |Total money raised by company by selling stocks =  Additional Par-in capital+common stock
 Retained Earnings|Total Profits earned by company till date(it also subtracts loses)|Dividends paid and stock buyback spends are excluded from this list
-Treasury stock|Number of stocks the company has repurchased|
+Treasury stock|Number of stocks the company has repurchased|It will be shown in negative number Ex: - 9,814 for Nvidia in 2020, because company has spend that money to buy 9,814,000 shares  
 
 ##### Formulas : 
 &emsp;&emsp;&emsp;&emsp;`Shareholder Equity(aka Networth) = Assets - Liabilities` which is represented in Balance sheet as<br>
