@@ -42,3 +42,5 @@ Treasury stock|Number of stocks the company has repurchased|It will be shown in 
 &emsp;&emsp;&emsp;&emsp;`Shareholder Equity(aka Networth) = Assets - Liabilities` which is represented in Balance sheet as<br>
 &emsp;&emsp;&emsp;&emsp;`Assets = libabilties+Shareholder Equity(aka Networth)`<br>
 &emsp;&emsp;&emsp;&emsp;`Retained earnings: Total Earnings earned by company in all these years - Dividends - Share buybacks` <br>
+
+Excel Sheet url : https://docs.google.com/spreadsheets/d/1AaI2RqG98YUTM3rCh_mY33jGxA8wyCyd_SPF7TJ7IEE/
