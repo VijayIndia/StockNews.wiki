@@ -39,4 +39,8 @@ Amortization - Depreciation happening to Intangible assets<br>
 
 ![Screenshot 2024-02-18 at 8 33 02 PM](https://github.com/VijayIndia/StockNews/assets/15185122/741e9876-4f56-41be-908a-e0d6cb5e012b)
 
+# Overall Company things to look for :
+
+![OVerall_Company_requirements](https://github.com/VijayIndia/StockNews/assets/15185122/825c44af-84e4-42dc-b0dc-fe9e42dda618)
+
 
