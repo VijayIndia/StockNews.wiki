@@ -16,6 +16,7 @@ Pre-Tax Income|Operating Income - Non Operating Expenses|Most accurate profit be
 Normalized Income |Income after removing recurring revenue and expenses<br>|
 Net Income|Pre-Tax Income - Income Tax|Its `actual profit`,also called as `Bottom-line growth`<br>
 Earnings per share |Net Income/Number of Shares | Its Profit per share<br>
+Diluted Stocks|It can be <br> &emsp;i)Common stock<br>&emsp;ii)Convertible Stock<br> &emsp;iii)Employee stock options<br>&emsp;iv)Secondary Offerings<br>|
 
   ##### Formulas:<br>
 
