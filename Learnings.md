@@ -53,4 +53,14 @@ can be because that sector can be in bear market. Ex: Activision blizzard from 2
 # Mohnish Pabrai Learnings
 
 1.Never Listen to CEO's speeches , because they are very good sellers and they have very good charisma , instead look at their previous achievements for the last 10 to 15 years<br>
+
+# Peter Lynch Learnings
+
+There are 5 types of categories of a company<br>
+&emsp;&emsp;1.Fast growers<br>
+&emsp;&emsp;2.Slow growers<br>
+&emsp;&emsp;3.Cyclicals<br>
+&emsp;&emsp;4.Asset plays<br>
+&emsp;&emsp;5.Turnarounds<br>
+
  
