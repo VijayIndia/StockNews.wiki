@@ -17,7 +17,7 @@ Normalized Income |Income after removing recurring revenue and expenses<br>|
 Net Income|Pre-Tax Income - Income Tax|Its `actual profit`,also called as `Bottom-line growth`<br>
 Earnings per share |Net Income/Number of Shares | Its Profit per share<br>EPS based on Diluted stocks is included only in GAAP basis<br>
 Basic Stocks|It can be<br> &emsp;i)Common stock<br>&emsp;ii)Secondary Offerings<br>&emsp;iii)Convertible Stock<br>|
-Diluted Stocks|It can be <br>&emsp;i)Performance stock,<br>&emsp;ii)RSU(Vesting stocks at specified time)<br> &emsp;ii)Employee stock options(They needed to pay to buy stocks at discounted price)<br>&emsp;|Diluted stocks can go down whenever there is<br> &emsp;&emsp;i)Stock Buyback<br>&emsp;&emsp;ii)Stocks based compensation if the stock isn't purchased by employee For ex:Stock Market price is $50, whereas he can excercise stock options at $100 so in such cases he won't buy the stock<br> 
+Diluted Stocks|It can be <br>&emsp;i)Performance stock,<br>&emsp;ii)RSU(Vesting stocks at specified time)<br> &emsp;iii)Employee stock options(They needed to pay to buy stocks at discounted price)<br>&emsp;iv)Acquiring other company by providing shares(When our companies valuation is very high, they usually use that to acquire other companies)<br>|Diluted stocks can go down whenever there is<br> &emsp;&emsp;i)Stock Buyback<br>&emsp;&emsp;ii)Stocks based compensation if the stock isn't purchased by employee For ex:Stock Market price is $50, whereas he can excercise stock options at $100 so in such cases he won't buy the stock<br> 
 
   ##### Formulas:<br>
 
