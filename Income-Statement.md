@@ -16,7 +16,7 @@ Pre-Tax Income|Operating Income - Non Operating Expenses|Most accurate profit be
 Normalized Income |Income after removing recurring revenue and expenses<br>|
 Net Income|Pre-Tax Income - Income Tax|Its `actual profit`,also called as `Bottom-line growth`<br>
 Earnings per share |Net Income/Number of Shares | Its Profit per share<br>
-Diluted Stocks|It can be <br> &emsp;i)Common stock<br>&emsp;ii)Convertible Stock<br> &emsp;iii)Employee stock options<br>&emsp;iv)Secondary Offerings<br>|
+Diluted Stocks|It can be <br> &emsp;i)Common stock<br>&emsp;ii)Convertible Stock<br> &emsp;iii)Employee stock options<br>&emsp;iv)Secondary Offerings<br>|Diluted stocks can go down whenever there is<br> &emsp;&emsp;i)Stock Buyback<br>&emsp;&emsp;ii)Stocks based compensation if the stock isn't purchased by employee For ex:Stock price is $50, whereas according to contract he can buy at $100 so in such cases he won't buy the stock<br> 
 
   ##### Formulas:<br>
 
