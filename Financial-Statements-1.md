@@ -31,9 +31,9 @@ It provides long-term benefit such as increased productivity|
 It helps to decide the future plans of the company |
 
 # Notes:
-
-Depreciation - tangible assets<br>
-Amortization - Depreciation happening to Intangible assets and paying loan(Regular principal & interests)<br>
+These can be part of Cost of Goods Sold(COGS) or Operating Expenses<br>
+&emsp;&emsp;i)Depreciation - tangible assets(Physical Assets)<br>
+&emsp;&emsp;ii)Amortization - Depreciation happening to Intangible assets and paying loan(Regular principal & interests)<br>
 
 # GAAP vs Non-GAAP:
 
