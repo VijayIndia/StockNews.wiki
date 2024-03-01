@@ -33,7 +33,7 @@ It helps to decide the future plans of the company |
 # Notes:
 
 Depreciation - tangible assets<br>
-Amortization - Depreciation happening to Intangible assets<br>
+Amortization - Depreciation happening to Intangible assets and paying loan(Regular principal & interests)<br>
 
 # GAAP vs Non-GAAP:
 
