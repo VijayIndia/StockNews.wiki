@@ -43,4 +43,12 @@ These can be part of Cost of Goods Sold(COGS) or Operating Expenses<br>
 
 ![OVerall_Company_requirements](https://github.com/VijayIndia/StockNews/assets/15185122/825c44af-84e4-42dc-b0dc-fe9e42dda618)
 
+# Profitability Analysis:
+ When the company made the profit in the recent times , we are trying to understand how much profit it can earn maximum.<br>
+ We are trying to narrow the gap between Revenue and Profit(green arrow), so we are trying to increase the profit as depicted in red arrow.<br>
+![Screenshot 2024-03-07 at 10 50 54 PM](https://github.com/VijayIndia/StockNews/assets/15185122/783d4009-4552-4017-9a95-e1fedea0d566)
+![Screenshot 2024-03-07 at 10 47 31 PM](https://github.com/VijayIndia/StockNews/assets/15185122/8eb1c5b1-1605-423e-ae8f-6fad7ad93c21)
+
+
+
 
