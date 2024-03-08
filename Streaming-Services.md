@@ -15,6 +15,7 @@ According to Aswath for Netflix , <br>
 &emsp;&emsp;&emsp;Total Revenue = Number of Subscribers * Subscription Amount
 
 # Spotify:
+The business model for Spotify is little different from Netflix, Netflix buys a movie and any number of users can watch it, whereas spotify doesn't own that song and it needs to pay royalty for that song based on number of users listened<br>
 
 As spotify is free, <br>&emsp;&emsp;&emsp;Revenue = Ad Revenue + (Number of Subscribed Users - Number of Non-Subscibed Users)<br>
 Even though Monthly Active Users are increasing, Gross Margin is not increasing <br><br>
