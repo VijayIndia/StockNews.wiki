@@ -72,3 +72,15 @@ Moat:<br>
 
 ![PowerProgression](https://github.com/VijayIndia/StockNews/assets/15185122/9da4b556-8803-4a59-bae1-459fedaaeb7e)
 
+# Network Effect :
+
+&emsp;&emsp;**i)Types of Network Effect :**<br><br>
+    &emsp;&emsp;&emsp;There are 2 types of Network effects<br>
+    &emsp;&emsp;&emsp;&emsp;&emsp;i)Direct Network effect Ex: Telephone , Social Media - Fb,Twitter<br>
+    &emsp;&emsp;&emsp;&emsp;&emsp;ii)Indirect Network Effect Ex: One group grows , its advantages to other Ex: Visa,MasterCard (Merchants grow, Customer grows),Marketplace<br>
+    &emsp;&emsp;&emsp;whereas Direct > Indirect Network effect which means Direct Network effect is better to have than Indirect Network<br>
+    &emsp;&emsp;&emsp;Also 'Strong > Weak Network effect' (applies for both direct and indirect i.e Strong direct network effect,Strong indirect network effect)<br><br>
+&emsp;&emsp;**ii)How to identify Network Effects:**<br>
+    &emsp;&emsp;&emsp;&emsp;&emsp;i)Follow the numbers - Revenue,Profitability,Margins,KPIS - Card growth,Transactions,Payment volume<br>
+    &emsp;&emsp;&emsp;&emsp;&emsp;ii)Moat Attacks -<br>
+    &emsp;&emsp;&emsp;&emsp;&emsp;iii)Mental Excercise -<br>
