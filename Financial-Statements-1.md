@@ -48,7 +48,12 @@ These can be part of Cost of Goods Sold(COGS) or Operating Expenses<br>
  We are trying to narrow the gap between Revenue and Profit(green arrow), so we are trying to increase the profit as depicted in red arrow.<br>
 ![Screenshot 2024-03-07 at 10 50 54 PM](https://github.com/VijayIndia/StockNews/assets/15185122/783d4009-4552-4017-9a95-e1fedea0d566)
 ![Screenshot 2024-03-07 at 10 47 31 PM](https://github.com/VijayIndia/StockNews/assets/15185122/8eb1c5b1-1605-423e-ae8f-6fad7ad93c21)
-
-
-
+so based on the above , Only the following components can be used to considered for how profitable the company can become. Also we wanted to maximize the operational Income to increase the profit margin.<br>
+![Screenshot 2024-03-07 at 10 56 36 PM](https://github.com/VijayIndia/StockNews/assets/15185122/e39d0f37-329b-4fc4-9524-76c27958aeeb)
+There are 3 ways to expand Operational profit margin<br>
+Increasing operational profit margin|Pros|Cons|Notes
+--|--|--|--
+Increase Price|i)Can demonstrate how valuable a product/service really is<br>ii)Effective when used sparingly|i)Most companies should already be charging highest possible price<br>ii)Can lose business when done ineffectively<br>|There are chances it can backfire
+Cut Operational expense|i)Can show how efficiently a company can be run<br>ii)When used effectively, can make company more profitable in short and long-run<br>|i)Can cut off lifeline to long-term growth prospects<br>ii)When done ineffectively, profits stall after temporary boost in cash flows<br>|There are chances it can backfire
+Scale up Operating leverage<br>![BrianFeroldi - 1431940332170665987](https://github.com/VijayIndia/StockNews/assets/15185122/8d51e19f-b592-47f6-9940-8e6ae9947e2c)<br>|i)Maintains the same level of product or service quality.<br>ii)Improves profitability.<br>|N/A|This is the most efficient way to increase profit without any backfiring<br>
 
