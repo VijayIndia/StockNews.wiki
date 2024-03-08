@@ -29,3 +29,6 @@ Don't invest in trendy(fashion) related companies , as we never know when the fa
 # Companies based on Gross Profit Margin by sector: <br>
 ![Screenshot 2024-03-07 at 11 33 56 PM](https://github.com/VijayIndia/StockNews/assets/15185122/f18926fe-a58f-43d7-8e40-a3eab497756e)
 
+# Companies based on Operating Expenses by sector: <br>
+![Screenshot 2024-03-08 at 7 12 17 AM](https://github.com/VijayIndia/StockNews/assets/15185122/5ded7128-342d-46c2-8050-c94e786a7653)
+
