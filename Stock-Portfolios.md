@@ -93,3 +93,22 @@ Self funding| CRWD - 11%,<br>SHOP - 6%,<br>DDOG - 5%,<br>MDB - 5%,<br>SNOW - 5%,
 Operating Leverage|MELI - 12%,<br>AXON - 8%,<br>TEAM - 4%,<br>VEEV - 4%,<br>PAYC - 2%,<br>ISRG -  2%,<br>TSLA - 2%,<br>|34%
 Capital Return|AMZN - 6%,<br>ABNB-4%,<br>GOOG-4%<br>|14%
 
+Brian Withers companies are invested in :<br>
+
+Business Stage |Companies|Total
+--|--|--
+Hyper Growth|NET-5%,<br>LMND-2%<br>TOST - 2%<br>|9%
+Self funding|MDB - 9%,<br>TEAM - 9%,<br>SHOP - 9%,<br>CRWD - 6%,<br>DDOG - 5%,<br> UBER - 2%<br>|40%
+Operating Leverage|MELI - 22%,<br>TTD - 5%,<br>AXON - 4%,<br>VEEV - 2%,<br>ETSY - 2%,<br>ZM - 2%<br>|37%
+Capital Return|PLD-5%,<br>HD-5%,<br>DLR-4%<br>|13%
+
+Mathew :<br>
+
+Business Stage |Companies|Total
+--|--|--
+Hyper Growth|RBLX <1%,<br>RDFN <1%,<br>| < 1%
+Self funding|GWRE - 3%| 3%
+Operating Leverage|AXON -4%,<br>NOW -4%,<br>ADYEY -1.4%,<br>|9.4%
+Capital Return|AMZN -10%,<br>MSFT  -8%,<br>META  -8%,<br>HD  -7%,<br>MA  -6%,<br>GOOGL -5%,<br>DPZ - 4%<br>|87%
+
+
