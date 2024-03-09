@@ -49,3 +49,40 @@ SMLR|< 1%|
 VVOS|< 1%|
 ZM|< 1%|
 
+Following companies are invested in :<br>
+
+Business Stage | Companies | Total 
+--|--|--
+Hyper Growth | VVOS < 1%,<br>NNOX < 1% ,<br> RBLX < 1%,<br>AYX < 1%,<br>ROKU < 1%,<br>PINS < 1%<br>| 5%
+Self-funding |SHOP - 2%(2018),<br>HUBS - 2%,<br>SQ - 2%,<br>SWAV - 1%<br>Z- 1%<br>NVCR - 1%<br> MDB - 1%<br>|15%
+Operating leverage |MELI - 10%,<br>TSLA - 8%,<br>TTD- 3%,<br>PAYC - 2%,<br>PINS - 2%,<br>DOCU - 2%,<br>SMLR - 2% <br>|35%
+Capital return  | GOOG - 7%(2008),<br> MA - 7%(2013),<br>META - 5%,<br>NFLX - 4%,<br>AMZN -6%,<br>ISRG - 5%(2012),<br>ADBE - 4%<br>|45%
+
+# Brian Stoffel :
+
+Companies|Invested percentage|Year Invested
+--|--|--
+MELI|11.7%|
+CRWD|10.5%|
+AXON|8.0%|
+AMZN|6.2%|
+SHOP|5.6%|
+DDOG|5.3%|
+MDB|5.0%|
+SNOW|4.8%|
+ABNB|4.5%|
+TEAM|4.3%|
+VEEV|4.2%|
+GOOGL|3.6%|
+HUBS|2.9%|
+PAYC|2.1%|
+NET|2.0%|
+ISRG|2.0%|
+TSLA|1.7%|
+TMDX|1.6%|
+RKLB|1.1%|
+RDFN|0.9%|
+RELY|0.6%|
+
+
+
