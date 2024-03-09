@@ -1,3 +1,92 @@
+
+Testing Business Growth Cycle : <br>
+
+Company Name | Business growth cycle | Revenue | Gross Profit|Operating profit|Net Profit | Share Count | Test
+--|--|--|--|--|--|--|-- 
+GOOG|Operating Leverage|Growing Modestly|Growing slowly|Growing Rapidly|Growing Rapidly|Declining|False(Capital Return)
+MA|Operating Leverage|Growing Modestly|Growing Slowly|Growing Rapidly|Growing Rapidly|Declining|False(Capital Return)
+META|Operating Leverage|Growing Rapidly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Declining|False(Capital Return)
+AMZN|Operating leverage|Growing Modestly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Increasing slowly|False(Capital Return)
+HUBS|Hyper Growth|Growing Rapidly|Growing Rapidly|Negative/Expanding|Negative/Expanding|Increasing slowly|False(Self-Funding)
+ADSK|Capital Return|Growing Slowly|Growing Slowly|Growing Slowly|Growing Slowly|Declining|Couldn't Verify
+
+Company Name | Business growth cycle | Revenue | Gross Profit|Operating profit|Net Profit | Share Count | Test
+--|--|--|--|--|--|--|--
+MELI|Operating leverage|Growing Rapidly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Increasing slowly|True
+TSLA|Operating leverage|Growing Rapidly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Increasing slowly|True
+ISRG|Capital Return|Growing Slowly|Growing Slowly|Growing Slowly|Increasing slowly|True
+NFLX|Capital Return|Growing Slowly|Growing Slowly|Growing Slowly|Growing Rapidly|Declining|True
+ADBE|Capital Return|Growing Modestly|Growing Slowly|Growing Slowly|Growing Slowly|Declining|True
+TTD|Operating leverage|Growing Rapidly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Increasing slowly|True
+V|Capital Return|Growing Modestly|Growing Slowly|Growing Slowly|Growing Rapidly|Declining|True
+PAYC|Operating leverage|Growing Rapidly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Declining|True
+SHOP|Self-Funding|Growing Rapidly|Growing Rapidly|Near Break-Even|Near Break-Even|Increasing slowly|True
+SBUX||||||
+SQ||||||
+SWAV||||||
+ACN||||||
+ALGN||||||
+AMT||||||
+AXON||||||
+BKNG||||||
+BL||||||
+CMG||||||
+CRWD||||||
+DDOG||||||
+DOCU||||||
+EPAM||||||
+ETSY||||||
+FDS||||||
+FVRR||||||
+MDB||||||
+MKTX||||||
+MSFT||||||
+NNOX||||||
+NVCR||||||
+PCTY||||||
+PGNY||||||
+PINS||||||
+PYPL||||||
+ROKU||||||
+SEMR||||||
+SMLR||||||
+VVOS||||||
+ZM||||||
+SNOW||||||
+ABNB||||||
+TEAM||||||
+VEEV||||||
+GOOGL||||||
+NET||||||
+TMDX||||||
+RKLB||||||
+RDFN||||||
+RELY||||||
+DLR||||||
+PLD||||||
+HD||||||
+LMND||||||
+TOST||||||
+UBER||||||
+FRDM||||||
+NOW||||||
+DPZ||||||
+BRO||||||
+GWRE||||||
+ICE||||||
+MCO||||||
+LMT||||||
+TFIN||||||
+PFLT||||||
+HDB||||||
+LHX||||||
+ADYEY||||||
+AAPL||||||
+TXN||||||
+NTDOY||||||
+HAS||||||
+RBLX||||||
+
 # Brian Feroldi:
 
 Companies|Invested percentage|Year Invested
@@ -110,91 +199,3 @@ Hyper Growth|RBLX <1%,<br>RDFN <1%,<br>| < 1%
 Self funding|GWRE - 3%| 3%
 Operating Leverage|AXON -4%,<br>NOW -4%,<br>ADYEY -1.4%,<br>|9.4%
 Capital Return|AMZN -10%,<br>MSFT  -8%,<br>META  -8%,<br>HD  -7%,<br>MA  -6%,<br>GOOGL -5%,<br>DPZ - 4%<br>|87%
-
-Testing Business Growth Cycle : <br>
-
-Company Name | Business growth cycle | Revenue | Gross Profit|Operating profit|Net Profit | Share Count | Test
---|--|--|--|--|--|--|-- 
-GOOG|Operating Leverage|Growing Modestly|Growing slowly|Growing Rapidly|Growing Rapidly|Declining|False(Capital Return)
-MA|Operating Leverage|Growing Modestly|Growing Slowly|Growing Rapidly|Growing Rapidly|Declining|False(Capital Return)
-META|Operating Leverage|Growing Rapidly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Declining|False(Capital Return)
-AMZN|Operating leverage|Growing Modestly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Increasing slowly|False(Capital Return)
-
-Company Name | Business growth cycle | Revenue | Gross Profit|Operating profit|Net Profit | Share Count | Test
---|--|--|--|--|--|--|--
-MELI|Operating leverage|Growing Rapidly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Increasing slowly|True
-TSLA|Operating leverage|Growing Rapidly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Increasing slowly|True
-ISRG|Capital Return|Growing Slowly|Growing Slowly|Growing Slowly|Increasing slowly|True
-NFLX|Capital Return|Growing Slowly|Growing Slowly|Growing Slowly|Growing Rapidly|Declining|True
-ADBE|Capital Return|Growing Modestly|Growing Slowly|Growing Slowly|Growing Slowly|Declining|True
-TTD||||||
-V||||||
-HUBS||||||
-PAYC||||||
-SHOP||||||
-ADSK||||||
-SBUX||||||
-SQ||||||
-SWAV||||||
-ACN||||||
-ALGN||||||
-AMT||||||
-AXON||||||
-BKNG||||||
-BL||||||
-CMG||||||
-CRWD||||||
-DDOG||||||
-DOCU||||||
-EPAM||||||
-ETSY||||||
-FDS||||||
-FVRR||||||
-MDB||||||
-MKTX||||||
-MSFT||||||
-NNOX||||||
-NVCR||||||
-PCTY||||||
-PGNY||||||
-PINS||||||
-PYPL||||||
-ROKU||||||
-SEMR||||||
-SMLR||||||
-VVOS||||||
-ZM||||||
-SNOW||||||
-ABNB||||||
-TEAM||||||
-VEEV||||||
-GOOGL||||||
-NET||||||
-TMDX||||||
-RKLB||||||
-RDFN||||||
-RELY||||||
-DLR||||||
-PLD||||||
-HD||||||
-LMND||||||
-TOST||||||
-UBER||||||
-FRDM||||||
-NOW||||||
-DPZ||||||
-BRO||||||
-GWRE||||||
-ICE||||||
-MCO||||||
-LMT||||||
-TFIN||||||
-PFLT||||||
-HDB||||||
-LHX||||||
-ADYEY||||||
-AAPL||||||
-TXN||||||
-NTDOY||||||
-HAS||||||
-RBLX||||||
