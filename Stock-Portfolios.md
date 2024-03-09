@@ -49,15 +49,6 @@ SMLR|< 1%|
 VVOS|< 1%|
 ZM|< 1%|
 
-Following companies are invested in :<br>
-
-Business Stage | Companies | Total 
---|--|--
-Hyper Growth | VVOS < 1%,<br>NNOX < 1% ,<br> RBLX < 1%,<br>AYX < 1%,<br>ROKU < 1%,<br>PINS < 1%<br>| 5%
-Self-funding |SHOP - 2%(2018),<br>HUBS - 2%,<br>SQ - 2%,<br>SWAV - 1%<br>Z- 1%<br>NVCR - 1%<br> MDB - 1%<br>|15%
-Operating leverage |MELI - 10%,<br>TSLA - 8%,<br>TTD- 3%,<br>PAYC - 2%,<br>PINS - 2%,<br>DOCU - 2%,<br>SMLR - 2% <br>|35%
-Capital return  | GOOG - 7%(2008),<br> MA - 7%(2013),<br>META - 5%,<br>NFLX - 4%,<br>AMZN -6%,<br>ISRG - 5%(2012),<br>ADBE - 4%<br>|45%
-
 # Brian Stoffel :
 
 Companies|Invested percentage|Year Invested
@@ -84,5 +75,21 @@ RKLB|1.1%|
 RDFN|0.9%|
 RELY|0.6%|
 
+Brian Feroldi companies are invested in :<br>
 
+Business Stage | Companies | Total 
+--|--|--
+Hyper Growth | VVOS < 1%,<br>NNOX < 1% ,<br> RBLX < 1%,<br>AYX < 1%,<br>ROKU < 1%,<br>PINS < 1%<br>| 5%
+Self-funding |SHOP - 2%(2018),<br>HUBS - 2%,<br>SQ - 2%,<br>SWAV - 1%<br>Z- 1%<br>NVCR - 1%<br> MDB - 1%<br>|15%
+Operating leverage |MELI - 10%,<br>TSLA - 8%,<br>TTD- 3%,<br>PAYC - 2%,<br>PINS - 2%,<br>DOCU - 2%,<br>SMLR - 2% <br>|35%
+Capital return  | GOOG - 7%(2008),<br> MA - 7%(2013),<br>META - 5%,<br>NFLX - 4%,<br>AMZN -6%,<br>ISRG - 5%(2012),<br>ADBE - 4%<br>|45%
+
+Brian Stoffel companies are invested in :<br>
+
+Business Stage | Companies | Total 
+--|--|--|
+HyperGrowth|NET-2%,<br>TMDX - 2%,<br>RELY - 1%,<br>RKLB - 1%,<br>RDFN - 1%<br>|7%
+Self funding| CRWD - 11%,<br>SHOP - 6%,<br>DDOG - 5%,<br>MDB - 5%,<br>SNOW - 5%,<br>HUBS - 3%,<br>NET - 2%,<br>|37%
+Operating Leverage|MELI - 12%,<br>AXON - 8%,<br>TEAM - 4%,<br>VEEV - 4%,<br>PAYC - 2%,<br>ISRG -  2%,<br>TSLA - 2%,<br>|34%
+Capital Return|AMZN - 6%,<br>ABNB-4%,<br>GOOG-4%<br>|14%
 
