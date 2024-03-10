@@ -10,6 +10,8 @@ AMZN|Operating leverage|Growing Modestly|Growing Rapidly|Growing Rapidly|Growing
 HUBS|Hyper Growth|Growing Rapidly|Growing Rapidly|Negative/Expanding|Negative/Expanding|Increasing slowly|False(Self-Funding)
 ADSK|Capital Return|Growing Slowly|Growing Slowly|Growing Slowly|Growing Slowly|Declining|Couldn't Verify
 ACN|Capital Return|Growing Slowly|Growing Slowly|Growing Slowly|Growing Slowly|Declining|Couldn't Verify
+SBUX|Operating leverage|Growing Modestly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Declining|Couldn't Verify
+ALGN|Capital Return|Growing Slowly|Growing Slowly|Growing Slowly|Growing Slowly|Declining|Couldn't Verify
 
 Company Name | Business growth cycle | Revenue | Gross Profit|Operating profit|Net Profit | Share Count | Test
 --|--|--|--|--|--|--|--
@@ -22,10 +24,8 @@ TTD|Operating leverage|Growing Rapidly|Growing Rapidly|Growing Rapidly|Growing R
 V|Capital Return|Growing Modestly|Growing Slowly|Growing Slowly|Growing Rapidly|Declining|True
 PAYC|Operating leverage|Growing Rapidly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Declining|True
 SHOP|Self-Funding|Growing Rapidly|Growing Rapidly|Near Break-Even|Near Break-Even|Increasing slowly|True
-SBUX|Operating leverage|Growing Modestly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Declining|True
 SQ|Self-Funding|Growing Rapidly|Growing Rapidly|Near Break-Even|Near Break-Even|Increasing slowly|True
 SWAV|Self-Funding|Growing Rapidly|Growing Rapidly|Near Break-Even|Near Break-Even|Increasing slowly|True
-ALGN||||||
 AMT||||||
 AXON||||||
 BKNG||||||
