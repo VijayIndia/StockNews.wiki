@@ -18,6 +18,9 @@ BKNG|Operating leverage|Growing Rapidly|Growing Rapidly|Growing Rapidly|Growing 
 BL|Self-Funding|Growing Modestly|Negative/Expanding|Near Break-Even|Increasing slowly|Couldn't Verify
 CMG|Operating leverage|Growing Modestly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Declining|Couldn't Verify
 EPAM|Capital Return|Growing Slowly|Growing Slowly|Growing Slowly|Growing Slowly|Increasing slowly|Couldn't Verify
+DDOG|Hyper-Growth|||||
+DOCU||||||
+ETSY||||||
 
 Company Name | Business growth cycle | Revenue | Gross Profit|Operating profit|Net Profit | Share Count | Test
 --|--|--|--|--|--|--|--
@@ -33,9 +36,6 @@ SHOP|Self-Funding|Growing Rapidly|Growing Rapidly|Near Break-Even|Near Break-Eve
 SQ|Self-Funding|Growing Rapidly|Growing Rapidly|Near Break-Even|Near Break-Even|Increasing slowly|True
 SWAV|Self-Funding|Growing Rapidly|Growing Rapidly|Near Break-Even|Near Break-Even|Increasing slowly|True
 CRWD|Self-Funding|Growing Rapidly|Growing Rapidly|Near Break-Even|Near Break-Even|Declining|True
-DDOG|Hyper-Growth|||||
-DOCU||||||
-ETSY||||||
 FDS||||||
 FVRR||||||
 MDB||||||
