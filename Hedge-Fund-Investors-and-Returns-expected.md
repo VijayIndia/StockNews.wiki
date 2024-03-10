@@ -16,10 +16,10 @@ Martin Investment Management, Llc | Patrick A. Martin| 31.87% |100 Million
 Wedgewood Partners Inc | David Rolfe| 53.14 % | 295 Million
 Brandes Investment Partners LP | Charles Brandes | 13.88 % |500 Million
 
+# Investors and their expected return:
 
+![Screenshot 2024-03-09 at 5 24 36 PM](https://github.com/VijayIndia/StockNews/assets/15185122/447ea70f-b0a1-423a-b167-152d8b0942fe)
 
-
- 
 
  
  
