@@ -12,6 +12,12 @@ ADSK|Capital Return|Growing Slowly|Growing Slowly|Growing Slowly|Growing Slowly|
 ACN|Capital Return|Growing Slowly|Growing Slowly|Growing Slowly|Growing Slowly|Declining|Couldn't Verify
 SBUX|Operating leverage|Growing Modestly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Declining|Couldn't Verify
 ALGN|Capital Return|Growing Slowly|Growing Slowly|Growing Slowly|Growing Slowly|Declining|Couldn't Verify
+AMT|Capital Return|Growing Slowly|Growing Slowly|Growing Slowly|Negative/Expanding|Declining|Couldn't Verify
+AXON|Self-Funding|Growing Rapidly|Growing Rapidly|Near Break-Even|Near Break-Even|Increasing modestly|False(Operating leverage)
+BKNG|Operating leverage|Growing Rapidly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Declining|Couldn't Verify
+BL|Self-Funding|Growing Modestly|Negative/Expanding|Near Break-Even|Increasing slowly|Couldn't Verify
+CMG|Operating leverage|Growing Modestly|Growing Rapidly|Growing Rapidly|Growing Rapidly|Declining|Couldn't Verify
+EPAM|Capital Return|Growing Slowly|Growing Slowly|Growing Slowly|Growing Slowly|Increasing slowly|Couldn't Verify
 
 Company Name | Business growth cycle | Revenue | Gross Profit|Operating profit|Net Profit | Share Count | Test
 --|--|--|--|--|--|--|--
@@ -26,15 +32,9 @@ PAYC|Operating leverage|Growing Rapidly|Growing Rapidly|Growing Rapidly|Growing 
 SHOP|Self-Funding|Growing Rapidly|Growing Rapidly|Near Break-Even|Near Break-Even|Increasing slowly|True
 SQ|Self-Funding|Growing Rapidly|Growing Rapidly|Near Break-Even|Near Break-Even|Increasing slowly|True
 SWAV|Self-Funding|Growing Rapidly|Growing Rapidly|Near Break-Even|Near Break-Even|Increasing slowly|True
-AMT||||||
-AXON||||||
-BKNG||||||
-BL||||||
-CMG||||||
-CRWD||||||
-DDOG||||||
+CRWD|Self-Funding|Growing Rapidly|Growing Rapidly|Near Break-Even|Near Break-Even|Declining|True
+DDOG|Hyper-Growth|||||
 DOCU||||||
-EPAM||||||
 ETSY||||||
 FDS||||||
 FVRR||||||
