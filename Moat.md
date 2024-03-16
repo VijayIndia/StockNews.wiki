@@ -74,6 +74,8 @@ Moat:<br>
 
 # Network Effect :
 
+The more users it gets, the more users it attracts, which creates a positive feedback loop<br>
+
 &emsp;&emsp;**i)Types of Network Effect :**<br><br>
     &emsp;&emsp;&emsp;There are 2 types of Network effects<br>
     &emsp;&emsp;&emsp;&emsp;&emsp;i)Direct Network effect Ex: Telephone , Social Media - Fb,Twitter<br>
@@ -87,6 +89,6 @@ Moat:<br>
 
 **Comparison between Business Model and Moat:** <br>
 
-Business Model |Switching cost|Network effect|Low cost Advantage|Counter Positioning|Optionality|Customer Concentration|Example
+Business Model |Switching cost|Network effect|Low cost Advantage|Counter Positioning|Optionality|Customer Concentration|Example|
 ---|---|---|---|---|---|---|---
 MarketPlace |Nil|Important|||||Airbnb
