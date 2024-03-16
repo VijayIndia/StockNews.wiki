@@ -84,3 +84,9 @@ Moat:<br>
     &emsp;&emsp;&emsp;&emsp;&emsp;i)Follow the numbers - Revenue,Profitability,Margins,KPIS - Card growth,Transactions,Payment volume<br>
     &emsp;&emsp;&emsp;&emsp;&emsp;ii)Moat Attacks -<br>
     &emsp;&emsp;&emsp;&emsp;&emsp;iii)Mental Excercise -<br>
+
+**Comparison between Business Model and Moat:** <br>
+
+Business Model |Switching cost|Network effect|Low cost Advantage|Counter Positioning|Optionality|Customer Concentration|Example
+---|---|---|---|---|---|---|---
+MarketPlace |Nil|Important|||||Airbnb
