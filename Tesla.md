@@ -30,7 +30,7 @@
 
 # Number of Manufacturing Factories:
 
-&emsp;&emsp;&emsp;Added 2 new factories in 2022 <br>
+&emsp;&emsp;&emsp;Added 2 new factories in 2022 <br> Car production Capacity is increasing by 30% yearly which inturn is reducing the cost of car manufacturing<br>
 
 # Deliveries :
 
