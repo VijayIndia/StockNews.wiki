@@ -52,3 +52,16 @@ Target-Date Retirement Funds|Easy to buy<br>Instant diversification<br>One fund 
  
 Short Term Capital Gain Tax: 22% (<1 year)<br>
 Long Term Capital Gain Tax : 15% (>1 year)<br>
+
+
+Brian Stoffels 1%:
+
+For Tesla,<br>
+&emsp;&emsp;&emsp;50 Shares *172.16 => 8600 => 60.24 % increase of Tesla shares<br>
+To find the number of total tesla shares:<br>
+         &emsp;&emsp;&emsp;(x *60.24)/100   = 50 <br>
+         &emsp;&emsp;&emsp;50 * 100 /60.24 => 83 Tesla shares <br>
+         &emsp;&emsp;&emsp;83+50=> 133 shares => 22,977.08<br>
+         &emsp;&emsp;&emsp;3.69% of Tesla Shares => 22,977.08 <br>
+&emsp;&emsp;&emsp;1% => 6,226<br>
+&emsp;&emsp;&emsp;100% => 622,600<br> 
