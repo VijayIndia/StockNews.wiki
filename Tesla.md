@@ -75,3 +75,9 @@
  &emsp;&emsp;&emsp;1)US-China relationship, as around 30% of overall revenue is generated in china<br>
  &emsp;&emsp;&emsp;2)Stronger Dollar value, Lower domestic sales & won't be able to compete with the current price in EU & China,so revenue generated will be lesser<br>
 
+# Notable People to get data:<br>
+
+&emsp;&emsp;&emsp;Troy Teslike - Car Delivery Estimates (From twitter)<br>
+&emsp;&emsp;&emsp;Alojoh       - Financial analysis on Tesla (From twitter)<br> 
+
+
