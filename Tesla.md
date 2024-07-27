@@ -87,7 +87,22 @@ Twitter name | Job
 |DirtyTesla(@DirtyTesLa)|FSD videos<br>|
 |Warren Redlich(@WR4NYGov)||
 
+**Quarterly Earnings:** <br>
+
+Quarter| 2022 |2023 |2024
+-------|---|---|----
+Q1 | April 20, 2022|April 19, 2023 | April 23, 2024 
+Q2 | July 20, 2022 |July 19, 2023  | July 23, 2024
+Q3 | October 19, 2022 | October 18, 2023 | 
+Q4 |January 25, 2023 | Jan 24,2024 |
+
 # Robotaxi:<br>
 
 i)Tesla hasn't got license so far to test Autonomous vehicle in California yet. It only takes 30 days to get that license(https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/autonomous-vehicle-testing-permit-holders/)
 ii)Tesla has released v12.5 
+
+
+**Dates of Events :** <br>
+
+Oct 10,2024 - RoboTaxi event<br>
+Oct 18,2024 - Q3 Earnings<br>
