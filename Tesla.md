@@ -80,4 +80,7 @@
 &emsp;&emsp;&emsp;Troy Teslike - Car Delivery Estimates (From twitter)<br>
 &emsp;&emsp;&emsp;Alojoh       - Financial analysis on Tesla (From twitter)<br> 
 
+# Robotaxi:<br>
 
+i)Tesla hasn't got license so far to test Autonomous vehicle in California yet. It only takes 30 days to get that license(https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/autonomous-vehicle-testing-permit-holders/)
+ii)Tesla has released v12.5 
