@@ -81,8 +81,8 @@ Twitter name | Job
 --|--
 |&emsp;&emsp;&emsp;Troy Teslike (@TroyTeslike)| Car Delivery Estimates,Inventory,Production <br>|
 |&emsp;&emsp;&emsp;Alojoh ()      | Financial analysis on Tesla (From twitter)<br>|
-|Omar Qazi[@WholeMarsBlog]|Tesla Expert and FSD|
 |Sawer[@SawyerMerritt]|Instant Tesla News|
+|Omar Qazi[@WholeMarsBlog]|Tesla Expert and FSD|
 |James Douma (@jamesdouma)|AI, FSD, Robots<br>|
 |DirtyTesla(@DirtyTesLa)|FSD videos<br>|
 |Warren Redlich(@WR4NYGov)||
