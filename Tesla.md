@@ -121,7 +121,9 @@ FSD :<br>
 
 &emsp;&emsp;&emsp;i)Reversing - Not Exist <br>
 &emsp;&emsp;&emsp;ii)Smart Summon - Exist <br>
-&emsp;&emsp;&emsp;
+&emsp;&emsp;&emsp;iii)Lane changes so smooth. <br> 
+&emsp;&emsp;&emsp;iv)Drives through yellows without hesitating.  <br>
+&emsp;&emsp;&emsp;v)Handles complex intersections better <br>
 
 EV Self Driving
 
