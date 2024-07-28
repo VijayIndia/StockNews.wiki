@@ -117,6 +117,12 @@ Chinese EV's currently in testing Saike Technology,Baidu,Auto X,Pony.ai<br>
   &emsp;&emsp;&emsp;ii)EV's even though has lesser parts require more repairs and faster replacements of cars every 6 years.Also they have a faster depreciating cost, they have an avg EV age of 4 years<br>
 &emsp;&emsp;&emsp;iii)In EU, More tax on Chinese EV cars, Along with 10% tax + extra 20-40% based on the subsidy provided<br>
 
+FSD :<br>
+
+&emsp;&emsp;&emsp;i)Reversing - Not Exist <br>
+&emsp;&emsp;&emsp;ii)Smart Summon - Exist <br>
+&emsp;&emsp;&emsp;
+
 EV Self Driving
 
 **Dates of Events :** <br>
