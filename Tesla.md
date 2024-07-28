@@ -114,7 +114,7 @@ Chinese EV's currently in testing Saike Technology,Baidu,Auto X,Pony.ai<br>
 
 **Disadvantage:** <br>
   &emsp;&emsp;&emsp;i)Getting approval for Car without Pedals,Brakes,Mirrors is difficult - GM robotaxi , they are using conventional cars<br> 
-  &emsp;&emsp;&emsp;ii)EV's even though has lesser parts require more repairs and faster replacements of cars every 6 years.Also they have a faster depreciating cost<br>
+  &emsp;&emsp;&emsp;ii)EV's even though has lesser parts require more repairs and faster replacements of cars every 6 years.Also they have a faster depreciating cost, they have an avg EV age of 4 years<br>
 
 EV Self Driving
 
