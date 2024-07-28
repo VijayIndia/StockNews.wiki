@@ -132,6 +132,10 @@ FSD :<br>
 &emsp;&emsp;&emsp;iii)Lane changes so smooth. <br> 
 &emsp;&emsp;&emsp;iv)Drives through yellows without hesitating.  <br>
 &emsp;&emsp;&emsp;v)Handles complex intersections better <br>
+&emsp;&emsp;&emsp;vi)It uses Eight 1.2 Megapixel cameras to get 360 degree view<br>
+&emsp;&emsp;&emsp;vii)<br>
+&emsp;&emsp;&emsp;viii)it doesn't use LIDAR,Ultrasonic,RADAR,HD maps <br>
+&emsp;&emsp;&emsp;ix)Metric to look for is "Miles between Intervention is greatly improving"<br>
 
 EV Self Driving
 
