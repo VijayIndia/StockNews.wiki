@@ -119,6 +119,12 @@ Chinese EV's currently in testing Saike Technology,Baidu,Auto X,Pony.ai<br>
 &emsp;&emsp;&emsp;iii)In EU, More tax on Chinese EV cars, Along with 10% tax + extra 20-40% based on the subsidy provided<br>
 &emsp;&emsp;&emsp;iv)FSD isn't mature enough for unsupervised operation
 
+Tesla | Waymo
+--|--
+i)Cameras for FSD |i)High Definition Maps and Lidar for FSD 
+ii)As it only uses cameras, it requires Human supervision<br>| LIDAR sensors are calibrated (upgraded often to fix errors),It won't sell Cars to Public, so expanding at mass scale won't be possible<br>
+i)Driving assistance to individual road trips|Its main intention is to use Taxis and Deliveries in main cities<br>
+
 FSD :<br>
 
 &emsp;&emsp;&emsp;i)Reversing - Not Exist <br>
