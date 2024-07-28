@@ -111,11 +111,13 @@ Chinese EV's currently in testing Saike Technology,Baidu,Auto X,Pony.ai<br>
 **Advantage :** <br>
   &emsp;&emsp;&emsp;i)Ford lost $1.3 billion <br>
   &emsp;&emsp;&emsp;ii)100 Tax on Chinese EV cars<br>
+  &emsp;&emsp;&emsp;iii)Can Deploying FSD unsupervised to 1 million Fleets in an year , whereas competitors needed to develop vehicle external infrastructure for each kind of vehicle (each company model) and a support personnel to support each vehicle.
 
 **Disadvantage:** <br>
   &emsp;&emsp;&emsp;i)Getting approval for Car without Pedals,Brakes,Mirrors is difficult - GM robotaxi , they are using conventional cars<br> 
   &emsp;&emsp;&emsp;ii)EV's even though has lesser parts require more repairs and faster replacements of cars every 6 years.Also they have a faster depreciating cost, they have an avg EV age of 4 years<br>
 &emsp;&emsp;&emsp;iii)In EU, More tax on Chinese EV cars, Along with 10% tax + extra 20-40% based on the subsidy provided<br>
+&emsp;&emsp;&emsp;iv)FSD isn't mature enough for unsupervised operation
 
 FSD :<br>
 
