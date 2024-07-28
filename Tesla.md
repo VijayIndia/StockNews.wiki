@@ -106,7 +106,12 @@ iii)Other country revenue is lesser than Jun 23<br>
 i)Tesla hasn't got license so far to test Autonomous vehicle in California yet. It only takes 30 days to get that license(https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/autonomous-vehicle-testing-permit-holders/)
 ii)Tesla has released v12.5 
 
-Getting approval for Car without Pedals,Brakes,Mirrors is difficult - GM robotaxi , they are using conventional cars<br>
+
+**Advantage :** <br>
+  &emsp;&emsp;&emsp;i)Ford lost $1.3 billion <br>
+
+**Disadvantage:** <br>
+  &emsp;&emsp;&emsp;i)Getting approval for Car without Pedals,Brakes,Mirrors is difficult - GM robotaxi , they are using conventional cars<br> 
 
 **Dates of Events :** <br>
 
