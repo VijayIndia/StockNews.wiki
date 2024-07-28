@@ -113,6 +113,8 @@ ii)Tesla has released v12.5
 **Disadvantage:** <br>
   &emsp;&emsp;&emsp;i)Getting approval for Car without Pedals,Brakes,Mirrors is difficult - GM robotaxi , they are using conventional cars<br> 
 
+EV Self Driving
+
 **Dates of Events :** <br>
 
 &emsp;&emsp;&emsp;Oct 10,2024 - RoboTaxi event<br>
