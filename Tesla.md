@@ -172,6 +172,11 @@ EV Self Driving
 &emsp;&emsp;&emsp;Oct 18,2024 - Q3 Earnings<br>
 &emsp;&emsp;&emsp;Jan 1,2024  - Trump presidency , removes $7500 Fed tax credit for EV cars<br>
 
+** Reasons why to sell in Nov : **<br>
+
+i)Trump is gonna remove EV tax credit , which will reduce the sales of Tesla<br>
+ii)Miles Per Intervention will take time to solve as only recently NN models are introduced<br>
+iii)if Trump comes to power, US-China relationship might suffer, which also affects Tesla sales<br>
 
 References: 
 
