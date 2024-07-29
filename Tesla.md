@@ -138,6 +138,7 @@ FSD :<br>
 &emsp;&emsp;&emsp;vii)<br>
 &emsp;&emsp;&emsp;viii)it doesn't use LIDAR,Ultrasonic,RADAR,HD maps <br>
 &emsp;&emsp;&emsp;ix)Metric to look for is "Miles between Intervention is greatly improving"<br>
+&emsp;&emsp;&emsp;x)Reference : https://www.teslafsdtracker.com/FSD-Survey<br>
 
 **Testing pattern :** <br>
 
