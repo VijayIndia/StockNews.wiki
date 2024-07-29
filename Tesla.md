@@ -155,6 +155,15 @@ FSD :<br>
 &emsp;&emsp;&emsp;6.FSD is required by law.<br>
 &emsp;&emsp;&emsp;7.Then comes Robotaxi <br>
 
+** Tesla Dojo : ** <br>
+
+i)It can process 1 million video clips where each video is 10 sec long and each video contains 36 frames/sec taken from Tesla autopilot camera<br>
+ii)It was ready for use from Aug 2023<br>
+iii)Jan 2024, Musk said its a long shot worth taking, has high probability of success<br>
+iv)Before Dojo1, Tesla AI was producing 1.8 exaflops of performance and using 5,760 GPUs<br>
+v)Dojo1, Tesla AI is producing 100 exaflops of performance , 8,000 H100 GPUS -> 8,000 GPUS<br>
+vi)Dojo2, Tesla AI is gonna have 50,000 GPUs<br>
+
 EV Self Driving
 
 **Dates of Events :** <br>
