@@ -88,6 +88,8 @@ Twitter name | Job
 |Warren Redlich(@WR4NYGov)||
 [@CYBRLFT]|FSD Miles between Interventions / Critical Disengagements <br>|
 [@eliasmrtnz1]|FSD Miles between Interventions / Critical Disengagements <br>|
+[@TaiigerBlue]|FSD tester <br>|
+@nowteslafy|FSD tester <br>|
 
 **Quarterly Earnings:** <br>
 
