@@ -162,7 +162,7 @@ ii)It was ready for use from Aug 2023<br>
 iii)Jan 2024, Musk said its a long shot worth taking, has high probability of success<br>
 iv)Before Dojo1, Tesla AI was producing 1.8 exaflops of performance and using 5,760 GPUs<br>
 v)Dojo1, Tesla AI is producing 100 exaflops of performance , 8,000 H100 GPUS -> 8,000 GPUS<br>
-vi)Dojo2, Tesla AI is gonna have 50,000 GPUs<br>
+vi)Dojo2, Tesla AI is gonna have 50,000 GPUs in SCUS<br>
 
 EV Self Driving
 
@@ -172,3 +172,7 @@ EV Self Driving
 &emsp;&emsp;&emsp;Oct 18,2024 - Q3 Earnings<br>
 &emsp;&emsp;&emsp;Jan 1,2024  - Trump presidency , removes $7500 Fed tax credit for EV cars<br>
 
+
+References: 
+
+https://www.datacenterdynamics.com/en/news/elon-musk-tesla-to-bring-50000-gpu-cluster-online-doubling-down-on-dojo-supercomputer/
