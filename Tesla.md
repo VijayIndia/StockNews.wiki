@@ -86,6 +86,8 @@ Twitter name | Job
 |James Douma (@jamesdouma)|AI, FSD, Robots<br>|
 |DirtyTesla(@DirtyTesLa)|FSD videos<br>|
 |Warren Redlich(@WR4NYGov)||
+[@CYBRLFT]|FSD Miles between Interventions / Critical Disengagements <br>|
+[@eliasmrtnz1]|FSD Miles between Interventions / Critical Disengagements <br>|
 
 **Quarterly Earnings:** <br>
 
