@@ -125,6 +125,8 @@ i)Cameras for FSD |i)High Definition Maps and Lidar for FSD
 ii)As it only uses cameras, it requires Human supervision<br>| LIDAR sensors are calibrated (upgraded often to fix errors),It won't sell Cars to Public, so expanding at mass scale won't be possible<br>
 i)Driving assistance to individual road trips|Its main intention is to use Taxis and Deliveries in main cities<br>
 
+
+
 FSD :<br>
 
 &emsp;&emsp;&emsp;i)Reversing - Not Exist <br>
@@ -136,6 +138,16 @@ FSD :<br>
 &emsp;&emsp;&emsp;vii)<br>
 &emsp;&emsp;&emsp;viii)it doesn't use LIDAR,Ultrasonic,RADAR,HD maps <br>
 &emsp;&emsp;&emsp;ix)Metric to look for is "Miles between Intervention is greatly improving"<br>
+
+**Testing pattern :** <br>
+
+&emsp;&emsp;&emsp;1.No intervention drive...sometimes.<br>
+&emsp;&emsp;&emsp;2.No intervention for several days. (We are *HERE* based on v12.3)<br>
+&emsp;&emsp;&emsp;3.No intervention for weeks.<br>
+&emsp;&emsp;&emsp;4.No intervention for months.<br>
+&emsp;&emsp;&emsp;5.No intervention for a year<br>
+&emsp;&emsp;&emsp;6.FSD is required by law.<br>
+&emsp;&emsp;&emsp;7.Then comes Robotaxi <br>
 
 EV Self Driving
 
