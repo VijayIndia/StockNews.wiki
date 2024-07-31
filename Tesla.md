@@ -143,7 +143,7 @@ FSD :<br>
 &emsp;&emsp;&emsp;viii)it doesn't use LIDAR,Ultrasonic,RADAR,HD maps <br>
 &emsp;&emsp;&emsp;ix)Metric to look for is "Miles between Intervention is greatly improving"<br>
 &emsp;&emsp;&emsp;x)Reference : https://www.teslafsdtracker.com/FSD-Survey<br>
-&emsp;&emsp;&emsp;xi)Tesla FSD rule based code is entirely replaced by Neural Network trained model in v12.3 
+&emsp;&emsp;&emsp;xi)Tesla FSD has multiple models , there is a rule based code(c++ code) which decides which model to use(planner),that planner is entirely replaced by Neural Network trained model in v12.3.Now Planner model will invoke other models to use for switching lanes, taking right etc<br> 
 
 **Testing pattern :** <br>
 
