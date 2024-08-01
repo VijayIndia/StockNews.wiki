@@ -163,6 +163,7 @@ iii)Jan 2024, Musk said its a long shot worth taking, has high probability of su
 iv)Before Dojo1, Tesla AI was producing 1.8 exaflops of performance and using 5,760 GPUs<br>
 v)Dojo1, Tesla AI is producing 100 exaflops of performance , 8,000 H100 GPUS -> 8,000 GPUS<br>
 vi)Dojo2, Tesla AI is gonna have 50,000 GPUs in SCUS<br>
+vii)By End of Dec 2024,Tesla will have 90,000 H100 and 40,000 AI4 (1:2 ratio of Nvidia's H100 to Internally developed hardware AI4)<br>
 
 EV Self Driving
 
