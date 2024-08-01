@@ -145,6 +145,10 @@ FSD :<br>
 &emsp;&emsp;&emsp;x)Reference : https://www.teslafsdtracker.com/FSD-Survey<br>
 &emsp;&emsp;&emsp;xi)Tesla FSD has multiple models , there is a rule based code(c++ code) which decides which model to use(planner),that planner is entirely replaced by Neural Network trained model in v12.3.Now Planner model will invoke other models to use for switching lanes, taking right etc<br> 
 
+Steps to watch for in FSD : <br>
+&emsp;&emsp;&emsp;i)Once Tesla Autopilot is 10 times safer than US vehicle average, the 'beta' label will be removed.<br>
+&emsp;&emsp;&emsp;ii)Worldwide regulatory approval will require 6 billion miles, current fleet learning is 3 million miles per day<br>
+
 **Testing pattern :** <br>
 
 &emsp;&emsp;&emsp;1.No intervention drive...sometimes.<br>
