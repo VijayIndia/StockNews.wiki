@@ -161,7 +161,7 @@ Steps to watch for in FSD : <br>
 
 ** Tesla Dojo : ** <br>
 
-i)It can process 1 million video clips where each video is 10 sec long and each video contains 36 frames/sec taken from Tesla autopilot camera<br>
+i)It can process 1 million video clips where each video is 10 sec long and each video contains 36 frames/sec taken from Tesla autopilot camera. Its not training on images with manual mappings,its training on videos<br>
 ii)It was ready for use from Aug 2023<br>
 iii)Jan 2024, Musk said its a long shot worth taking, has high probability of success<br>
 iv)Before Dojo1, Tesla AI was producing 1.8 exaflops of performance and using 5,760 GPUs<br>
