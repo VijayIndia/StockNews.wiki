@@ -149,6 +149,7 @@ FSD :<br>
 Steps to watch for in FSD : <br>
 &emsp;&emsp;&emsp;i)Once Tesla Autopilot is 10 times safer than US vehicle average, the 'beta' label will be removed.<br>
 &emsp;&emsp;&emsp;ii)Worldwide regulatory approval will require 6 billion miles, current fleet learning is 3 million miles per day<br>
+&emsp;&emsp;&emsp;iii)Only when 1 in 10,000,000 miles have no intervention, then a human won't see disengagement in his life (Ref : https://x.com/CernBasher/status/1819019847289770320)<br>  
 
 **Testing pattern :** <br>
 
