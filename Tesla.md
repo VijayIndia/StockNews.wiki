@@ -144,6 +144,7 @@ FSD :<br>
 &emsp;&emsp;&emsp;ix)Metric to look for is "Miles between Intervention is greatly improving"<br>
 &emsp;&emsp;&emsp;x)Reference : https://www.teslafsdtracker.com/FSD-Survey<br>
 &emsp;&emsp;&emsp;xi)Tesla FSD has multiple models , there is a rule based code(c++ code) which decides which model to use(planner),that planner is entirely replaced by Neural Network trained model in v12.3.Now Planner model will invoke other models to use for switching lanes, taking right etc<br> 
+&emsp;&emsp;&emsp;xii)Tesla is spending $10 billion in 2024 related to AI, where half of that is for building Dojo and internal Hardware cluster<br> 
 
 Steps to watch for in FSD : <br>
 &emsp;&emsp;&emsp;i)Once Tesla Autopilot is 10 times safer than US vehicle average, the 'beta' label will be removed.<br>
