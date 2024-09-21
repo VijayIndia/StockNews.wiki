@@ -99,3 +99,10 @@ ix)Walter Schloss - he trained warren to spot undervalued stocks, while he was w
 # Courses:
 
 &emsp;&emsp;&emsp;&emsp;Investopedia Academy (https://academy.investopedia.com/collections/investing-courses-catalog):<br>
+
+# Groups :
+
+Value Investing Club :(To look for Investing ideas)<br>
+&emsp;&emsp;&emsp;&emsp;https://www.valueinvestorsclub.com/  <br>
+
+
