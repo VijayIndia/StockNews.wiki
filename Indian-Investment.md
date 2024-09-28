@@ -10,6 +10,8 @@ i)When Rupee value falls against US dollars, then Stock Market should also fall 
 ii)To know whether more money is floating in the market:<br>
    For Ex:Nifty 50's P/E ratio is on avg 16, but it can go till 18 , but if its more than that then it will correct itself at some point
 
+# Advantages of Investing in India :
+  i)Stock Taxes in India is lesser compared to USA. For Ex: USA has Fed tax(35%)+State tax(10%), so totally 41% for ShortTerm , whereas its only 15% in india<br>
 
 
 # Indian investors to follow:
