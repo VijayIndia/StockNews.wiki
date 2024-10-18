@@ -36,11 +36,11 @@ Google AI chips | Its chips are 1.7 times faster than Nvidia chips and its used 
 
 **Other Normal Chip Manufacturing Companies:**<br>
 
-Company Name|Work
---|--
-Taiwan Semiconductor Manufacturing(TSM)|It manufactures GPU chips ordered by Nvidia
-ASML | TSM orders ASML to produce machines required for creating Semiconductors
-Texas Instruments| --
+Company Name|Work|Effects
+--|--|--
+Taiwan Semiconductor Manufacturing(TSM)|It manufactures GPU chips ordered by Nvidia|
+ASML | TSM orders ASML to produce machines required for creating Semiconductors|If ASML revenue is decreasing then chip demand will come down
+Texas Instruments| --|
 
 
 Nvidia Chips | Cloud Provider | Availability |Released
