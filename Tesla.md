@@ -145,6 +145,7 @@ FSD :<br>
 &emsp;&emsp;&emsp;x)Reference : https://www.teslafsdtracker.com/FSD-Survey<br>
 &emsp;&emsp;&emsp;xi)Tesla FSD has multiple models , there is a rule based code(c++ code) which decides which model to use(planner),that planner is entirely replaced by Neural Network trained model in v12.3.Now Planner model will invoke other models to use for switching lanes, taking right etc<br> 
 &emsp;&emsp;&emsp;xii)In 2024 its spending $3-4 billion related to AI training compute related to Nvidia chips and $1-2 billion related to Dojo chips and also $5 billion for internal Hardware cluster for training AI4 chips which is needed for each car<br> 
+&emsp;&emsp;&emsp;xiii)Project Rodeo is the team of drivers who are testing FSD<br>
 
 Steps to watch for in FSD : <br>
 &emsp;&emsp;&emsp;i)Once Tesla Autopilot is 10 times safer than US vehicle average, the 'beta' label will be removed.<br>
