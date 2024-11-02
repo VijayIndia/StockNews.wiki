@@ -171,6 +171,8 @@ iv)Before Dojo1, Tesla AI was producing 1.8 exaflops of performance and using 5,
 v)Dojo1, Tesla AI is producing 100 exaflops of performance , 8,000 H100 GPUS -> 8,000 GPUS<br>
 vi)Dojo2, Tesla AI is gonna have 50,000 GPUs in SCUS<br>
 vii)By End of Dec 2024,Tesla will have 90,000 H100 and 40,000 AI4 (1:2 ratio of Nvidia's H100 to Internally developed hardware AI4),where 6 AI4 = 1 H100<br>
+viii)Cortex AI Supercluster contains 50,000 H100 GPUS and 20,000 AI4 hardware
+ix)xAI supercomputer has 100,000 NVIDIA H100 GPUs to 300,000 NVIDIA B200 GPUs in 2025
 
 EV Self Driving
 
