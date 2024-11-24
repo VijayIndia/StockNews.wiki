@@ -12,4 +12,10 @@ ii)Book Value of bank Stock should be considered before buying that stock, (Book
                                        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;c)We should refer Non-performing ratio(NPA ratio), good gross NPA is <2%, good Net NPA is <1%
 &emsp;&emsp;&emsp; i)Fractional reserve banking - They keep less deposit money in hand and give the rest of deposit money as loan<br>
 
+# Differences between US vs Indian banks 
+
+US Bank | Indian bank
+--|--
+If there is a problem in Bank, Govt doesn't bail out|Indian Govt will bail out
+It will depend on interest cycle, if interest decreases stock price increases and vice-versa|Its independent of interest cycle
                                        
