@@ -17,5 +17,5 @@ ii)Book Value of bank Stock should be considered before buying that stock, (Book
 US Bank | Indian bank
 --|--
 If there is a problem in Bank, Govt doesn't bail out|Indian Govt will bail out
-It will depend on interest cycle, if interest decreases stock price increases and vice-versa|Its independent of interest cycle
+It will depend on interest cycle, if interest decreases stock price increases and vice-versa|Its independent of interest cycle<br> Credit risk is cyclical in the economy. PSU Banks have large exposure to big corporate borrowers. <br>
                                        
