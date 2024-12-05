@@ -147,7 +147,8 @@ FSD :<br>
 &emsp;&emsp;&emsp;xii)end-to-end neural networks for driving across highways, city streets and parking lots has been introduced in v12.5.6.3<br>
 &emsp;&emsp;&emsp;xiii)In 2024 its spending $3-4 billion related to AI training compute related to Nvidia chips and $1-2 billion related to Dojo chips and also $5 billion for internal Hardware cluster for training AI4 chips which is needed for each car<br> 
 &emsp;&emsp;&emsp;xiv)Project Rodeo is the team of drivers who are testing FSD<br>
-&emsp;&emsp;&emsp;xv)Earlier FSD was trained by manual image processing where brightness,Detecting edges, objects are manually controlled whereas after its migrated to End-to-End Neural network, training is automatically taken care by itself.it can also use raw images from camera without transformation.<br>       
+&emsp;&emsp;&emsp;xv)Earlier FSD was trained by manual image processing where brightness,Detecting edges, objects are manually controlled whereas after its migrated to End-to-End Neural network, training is automatically taken care by itself.it can also use raw images from camera without transformation.<br> 
+&emsp;&emsp;&emsp;xvi)Now the model's spatial context(Broader area around vehicle),Temporal Context(longer duration of Past events),Decision Context(Expanding memory to account for more historical events) is expanded by 3X.<br>      
 
 Steps to watch for in FSD : <br>
 &emsp;&emsp;&emsp;i)Once Tesla Autopilot is 10 times safer than US vehicle average, the 'beta' label will be removed.<br>
