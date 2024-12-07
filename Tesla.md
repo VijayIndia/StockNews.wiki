@@ -60,6 +60,10 @@
  &emsp;&emsp;&emsp;Models with batteries made in china, Govt Subsidy is removed. Ex: Model 3<br>
  &emsp;&emsp;&emsp;Solar Panels and Battery cost will reduce faster than Tesla can reduce <br>
  &emsp;&emsp;&emsp;Musk consumes drugs<br>
+ &emsp;&emsp;&emsp;Federal EV Tax credit of $7500 will be removed once Trump is in power, which will affect tesla in shortrun<br>
+ &emsp;&emsp;&emsp;California Governor has said to cut state EV Tax Credit for Tesla<br>
+ &emsp;&emsp;&emsp;If Trump has problems with China,It will directly affect Tesla car sales, which is where Tesla sales is higher currently<br>
+ &emsp;&emsp;&emsp;Tesla sales is declining in US and Europe and increasing only in China so it will affect in the longrun<br>
 
 
 # Why Stock price dipped in 2022 to $100:
