@@ -1,5 +1,9 @@
 Quantum Computing : 
 
+&emsp;&emsp;&emsp;i)Its faster than Super Computers<br>
+&emsp;&emsp;&emsp;ii)It doesn't use 1's and 0's, its entirely different from Traditional computers<br> 
+&emsp;&emsp;&emsp;iii)
+
 Qubits required to break Encryption : 
         
 |Usage|Encryption Algorithm|Number of Logical Qubits required|
