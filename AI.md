@@ -1,1 +1,25 @@
-Data Compute <br>
+Different Components of AI :<br> 
+     &emsp;&emsp;&emsp;i)Data <br>
+    &emsp;&emsp;&emsp;ii)Compute <br>
+   &emsp;&emsp;&emsp;iii)Power<br>
+
+**Data :** <br>
+   &emsp;&emsp;&emsp;i)Scale AI CEO said when asked to AI CEO's recently "compute, power, data: which do you run out of first?". A general answer around the room is Data.<br>
+  &emsp;&emsp;&emsp;ii)They filter out the bullshit data in internet and only train with the proper data.<br>
+ &emsp;&emsp;&emsp;iii)Even if they train with bullshit data, they will run out of data by 2027,2028.<br>
+  &emsp;&emsp;&emsp;iv)"Data is not growing at the same pace as Compute" is ilya on Dec 2024.<br>
+
+      
+**Compute :**<br>
+    &emsp;&emsp;&emsp;Nvidia won this space already.<br>
+
+**Data Interpretation:**<br>
+  &emsp;&emsp;&emsp;i)In AI, Parameters are adjustable dials within a model that are fine tuned during training process.More the number of parameters than a model has, the more it can distinguish by adjusting those parameters.For Example distinguishing between rose,tulips,daisies , based on the features it sees in the image (petal,shape,color) by adjusting these dials in the parameter it will be able to distinguish them.<br>
+  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a)Perplexity AI has 175 billion parameters (June 2024)<br> 
+  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b)Gemini Ultra has 1.56 trillion parameters(June 2024)<br>
+  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;c)Chat GPT has 1 trillion parameters (June 2024)<br>
+  &emsp;&emsp;&emsp;ii)Once they run out of data, The real competition is<br>
+       &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)Who is able to interpret the same data better than everyone else<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)Who is able to put it to more profitable uses<br>
+
+    
