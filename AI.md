@@ -22,4 +22,9 @@ Different Components of AI :<br>
        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)Who is able to interpret the same data better than everyone else<br>
       &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)Who is able to put it to more profitable uses<br>
 
+
+AI Companies : <br>
+
+ &emsp;&emsp;&emsp;i)SoundHound AI - Nvidia invested company<br>
+&emsp;&emsp;&emsp;ii)Perplexity AI - Amazon invested company<br>
     
