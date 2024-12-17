@@ -45,6 +45,8 @@
   - [Intuit](https://github.com/VijayIndia/StockNews/wiki/Intuit)
   - [Microsoft](https://github.com/VijayIndia/StockNews/wiki/Microsoft)
   - [Tesla](https://github.com/VijayIndia/StockNews/wiki/Tesla)
+  - [Quantum Computing](https://github.com/VijayIndia/StockNews/wiki/Quantum-Computing)
+  - [AI](https://github.com/VijayIndia/StockNews/wiki/AI)
 - Analysis on Foreign Market:<br>
   - [Indian Market](https://github.com/VijayIndia/StockNews/wiki/Indian-Investment)<br>
   - [Japanese Market](https://github.com/VijayIndia/StockNews/wiki/Japanese-Stocks)<br>
