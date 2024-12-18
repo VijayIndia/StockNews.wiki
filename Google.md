@@ -3,7 +3,17 @@
 &emsp;&emsp;&emsp;i)Its less overvalued compared to other MAANG stocks(Aug 2023)<br>
 &emsp;&emsp;&emsp;ii)Its has multi-model AI which will be able to search based on text & Videos.As its a long game, it was taking time to merge multiple different teams together to form a single team named 'Google Deepmind'.Now competition is only between Google Gemini vs Chat GPT<br>
 &emsp;&emsp;&emsp;iii)Its investing in Quantum Computing which is 1 Logical Qubits with less error rate, whereas we need 4000 Logical qubits to break RS 2048(General Internet Encryption algorithms) and 8000 Logical qubits to break SHA-256(Bitcoin secure transaction algorithm).But chinese companies are 5 times advanced in Qubits generated(Need to analyze this).<br>
-&emsp;&emsp;&emsp;iv)They are investing in Waymo which is one of the 2 companies in Self-Driving cars<br> 
+&emsp;&emsp;&emsp;iv)They are investing in Waymo which is one of the 2 companies in Self-Driving cars<br>
+&emsp;&emsp;&emsp;v)Gemini has only 1 competitor and its Chat GPT<br>
+&emsp;&emsp;&emsp;vi)Google Gemini 
+
+Feature|Google | Open AI | Winner
+--|--|--|--| 
+Video Generation|Google Veo 2 and Imagen-3|Sora|Google provides more cinematic and high quality videos (as on Dec 17)
+Audio Generation|Google Gemini Live|ChatGPT Voice Mode| ChatGPT voice is Natural and Emotion detection and more smooth than Gemini(as on Dec 17)<br> but Gemini supports multiple languages and multiple voices<br> 
+ChatGPT Canvas|||
+|OpenAI o1 Model||| 
+Voice||| 
 
 **Bads:**<br>
 &emsp;&emsp;&emsp;Ad Revenue making companies should of a concern(Aswath Damodaran)<br>
