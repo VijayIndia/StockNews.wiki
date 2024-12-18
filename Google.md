@@ -9,6 +9,7 @@
 
 Feature|Google | Open AI | Winner
 --|--|--|--| 
+Parameters|Gemini Ultra has 1.56 trillion parameters(June 2024)|Chat GPT has 1 trillion parameters (June 2024)|They both are in similar range|
 Video Generation|Google Veo 2 and Imagen-3|Sora|Google provides more cinematic and high quality videos (as on Dec 17)
 Audio Generation|Google Gemini Live|ChatGPT Voice Mode| ChatGPT voice is Natural and Emotion detection and more smooth than Gemini(as on Dec 17)<br> but Gemini supports multiple languages and multiple voices<br> 
 ChatGPT Canvas|||
