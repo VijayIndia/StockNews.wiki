@@ -14,16 +14,17 @@ Different Components of AI :<br>
     &emsp;&emsp;&emsp;Nvidia won this space already.<br>
 
 **Data Interpretation:**<br>
-  &emsp;&emsp;&emsp;i)There are 3 basic forms of AI<br>
+  &emsp;&emsp;&emsp;There are 3 basic forms of AI<br>
           &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a)Generative AI - Creating stuff - Large Language Models(LLM's)<br>
           &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b)Cognitive AI  - Making decisions<br>
           &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;c)Analytical AI - Does Analytics<br>
-  &emsp;&emsp;&emsp;ii)In AI, key to the quality of an LLM is the number of parameters it has.Parameters are adjustable dials within a model that are fine tuned during training process.More the number of parameters than a model has, the more it can distinguish by adjusting those parameters.For Example distinguishing between rose,tulips,daisies , based on the features it sees in the image (petal,shape,color) by adjusting these dials in the parameter it will be able to distinguish them.<br>
+   &emsp;&emsp;**Generative AI :**<br> 
+  &emsp;&emsp;&emsp;&emsp;&emsp;i)In AI, key to the quality of an LLM is the number of parameters it has.Parameters are adjustable dials within a model that are fine tuned during training process.More the number of parameters than a model has, the more it can distinguish by adjusting those parameters.For Example distinguishing between rose,tulips,daisies , based on the features it sees in the image (petal,shape,color) by adjusting these dials in the parameter it will be able to distinguish them.<br>
   &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a)Perplexity AI has 175 billion parameters (June 2024)<br> 
   &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b)Gemini Ultra has 1.56 trillion parameters(June 2024)<br>
   &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;c)Chat GPT has 1 trillion parameters (June 2024)<br>
-  &emsp;&emsp;&emsp;iii)LLMs just deal in text, and people started using voice, images and video these days, which is why Instagram, TikTok and YouTube are winning, and text publishers are losing. No one reads any more.<br>
-  &emsp;&emsp;&emsp;iv)Once they run out of data, The real competition in Generative AI is<br>
+  &emsp;&emsp;&emsp;&emsp;&emsp;ii)LLMs just deal in text, and people started using voice, images and video these days, which is why Instagram, TikTok and YouTube are winning, and text publishers are losing. No one reads any more.<br>
+  &emsp;&emsp;&emsp;&emsp;&emsp;iii)Once they run out of data, The real competition in Generative AI is<br>
        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)Who is able to interpret the same data better than everyone else<br>
       &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)Who is able to put it to more profitable uses<br>
 
