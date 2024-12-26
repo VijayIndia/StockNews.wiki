@@ -65,3 +65,8 @@ To find the number of total tesla shares:<br>
          &emsp;&emsp;&emsp;3.69% of Tesla Shares => 22,977.08 <br>
 &emsp;&emsp;&emsp;1% => 6,226<br>
 &emsp;&emsp;&emsp;100% => 622,600<br> 
+
+Margin Investing : <br>
+
+&emsp;&emsp;&emsp;Don't buy Margins for more than 20% of your networth , as if stock price drops it will lead to margin call where you will be forced to sell
+all your shares.<br>
