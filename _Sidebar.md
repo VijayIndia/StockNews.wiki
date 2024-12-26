@@ -47,6 +47,8 @@
   - [Tesla](https://github.com/VijayIndia/StockNews/wiki/Tesla)
   - [Quantum Computing](https://github.com/VijayIndia/StockNews/wiki/Quantum-Computing)
   - [AI](https://github.com/VijayIndia/StockNews/wiki/AI)
+  - [Healthcare AI](https://github.com/VijayIndia/StockNews/wiki/HealthCare-AI)
+  - [DataAnalytics AI]()
 - Analysis on Foreign Market:<br>
   - [Indian Market](https://github.com/VijayIndia/StockNews/wiki/Indian-Investment)<br>
   - [Japanese Market](https://github.com/VijayIndia/StockNews/wiki/Japanese-Stocks)<br>
