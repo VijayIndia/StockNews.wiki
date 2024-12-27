@@ -7,6 +7,7 @@
 &emsp;&emsp;&emsp;v)Gemini has only 1 competitor and its Chat GPT<br>
 &emsp;&emsp;&emsp;vi)Google Gemini 
 
+AI:<br>
 Feature|Google | Open AI | Winner
 --|--|--|--| 
 Parameters|Gemini Ultra has 1.56 trillion parameters(June 2024)|Chat GPT has 1 trillion parameters (June 2024)|They both are in similar range|
@@ -15,6 +16,10 @@ Audio Generation|Google Gemini Live|ChatGPT Voice Mode| ChatGPT voice is Natural
 ChatGPT Canvas|||
 |OpenAI o1 Model||| 
 Voice||| 
+
+&emsp;&emsp;&emsp;i)Whoever has private Data they are gonna win the AI race - Chamath<br>
+&emsp;&emsp;&emsp;ii)All these models are gonna be better and equally talented, so it won't be different for consumer<br>
+&emsp;&emsp;&emsp;iii)These models all will become Agents where they expose API's which can be used by consumers.As google has cloud infrastructure and API capability it will be easy for them to expose and get more cloud revenue.<br>
 
 **Bads:**<br>
 &emsp;&emsp;&emsp;Ad Revenue making companies should of a concern(Aswath Damodaran)<br>
