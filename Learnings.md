@@ -63,4 +63,7 @@ There are 5 types of categories of a company<br>
 &emsp;&emsp;4.Asset plays<br>
 &emsp;&emsp;5.Turnarounds<br>
 
+# Chris Camillo Learnings
+
+&emsp;&emsp;1.Wall street knows the spendings of a particular company based on CreditCard,DebitCard data.<br> 
  
