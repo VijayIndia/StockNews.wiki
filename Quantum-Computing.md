@@ -2,7 +2,12 @@ Quantum Computing :
 
 &emsp;&emsp;&emsp;i)Its faster than Super Computers<br>
 &emsp;&emsp;&emsp;ii)It doesn't use 1's and 0's, its entirely different from Traditional computers<br> 
-&emsp;&emsp;&emsp;iii)
+
+
+Why not to invest in 2025 : <br>
+&emsp;&emsp;&emsp;i)Mark Zuckerberg said in Joe rogans interview that Quantum Computing is decades away.<br>
+&emsp;&emsp;&emsp;ii)Jensen Huang said in CES event that Quantum Computing is 2 decades away.<br>
+&emsp;&emsp;&emsp;iii)Chamath said The entire programming model using Quantum computing is different.so entire software,compiler,hardware all these needs to be changed which will take a lot of time.<br>
 
 Qubits required to break Encryption : 
         
