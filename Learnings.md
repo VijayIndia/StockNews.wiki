@@ -66,4 +66,10 @@ There are 5 types of categories of a company<br>
 # Chris Camillo Learnings
 
 &emsp;&emsp;1.Wall street knows the spendings of a particular company based on CreditCard,DebitCard data.<br> 
+&emsp;&emsp;2.Going over Twitter,Fb to manually look for things that i thought were happening was inefficient.so instead he went words or word combinations related to that company<br>
+&emsp;&emsp;&emsp;&emsp;i)Name of Public traded company<br>
+&emsp;&emsp;&emsp;&emsp;ii)CEO of that company<br>
+&emsp;&emsp;&emsp;&emsp;iii)Every product of that company<br>
+&emsp;&emsp;&emsp;&emsp;iv)Every brand<br>
+&emsp;&emsp;&emsp;&emsp;v)Every 
  
