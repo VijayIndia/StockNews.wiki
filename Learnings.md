@@ -72,4 +72,7 @@ There are 5 types of categories of a company<br>
 &emsp;&emsp;&emsp;&emsp;iii)Every product of that company<br>
 &emsp;&emsp;&emsp;&emsp;iv)Every brand<br>
 &emsp;&emsp;&emsp;&emsp;v)Every 
+
+Note : Twitter data can be bought via RapidAPI,"The Old Bird" provider. we can get it based on Get 'hashtag' and 'Hashtag' Continuation api's<br>
+
  
