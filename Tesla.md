@@ -24,9 +24,9 @@
 &emsp;&emsp;&emsp;6)Selling cars to individuals and companies(fleet)<br>
 
 # New Models:
-
-&emsp;&emsp;&emsp;1)Affordable Vehile Program to launch sedan,small SUV to announce in Jan 2024(known as $25000 vehicle)<br>
-&emsp;&emsp;&emsp;2)Light truck,semi truck ,sports car to launch in upcoming years<br>
+&emsp;&emsp;&emsp;1)Sedan Models -> S,E(3) , SUV Models - X,Y , where the first one is always expensive.<br>
+&emsp;&emsp;&emsp;2)Affordable Vehile Program to launch sedan,small SUV to announce in Jan 2024(known as $25000 vehicle)<br>
+&emsp;&emsp;&emsp;3)Light truck,semi truck ,sports car to launch in upcoming years<br>
 
 # Number of Manufacturing Factories:
 
