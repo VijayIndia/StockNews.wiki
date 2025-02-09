@@ -20,6 +20,10 @@ Voice|||
 &emsp;&emsp;&emsp;i)Whoever has private Data they are gonna win the AI race - Chamath<br>
 &emsp;&emsp;&emsp;ii)All these models are gonna be better and equally talented, so it won't be different for consumer<br>
 &emsp;&emsp;&emsp;iii)These models all will become Agents where they expose API's which can be used by consumers.As google has cloud infrastructure and API capability it will be easy for them to expose and get more cloud revenue.<br>
+&emsp;&emsp;&emsp;iv)Google's models are best in broader perspective<br>
+&emsp;&emsp;&emsp;v)Google needs to translate the AI models into Products<br>
+&emsp;&emsp;&emsp;vi)Google AI is specifically trained for Ads , only other company which is equivalent is Meta who trained for Ads.<br>
+vii)Google TPU's are energy efficient and best suited for Tensorflow,Its comparable to GPU's.<br> 
 
 **Bads:**<br>
 &emsp;&emsp;&emsp;Ad Revenue making companies should of a concern(Aswath Damodaran)<br>
