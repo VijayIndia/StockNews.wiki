@@ -111,8 +111,12 @@ iii)Other country revenue is lesser than Jun 23<br>
 
 # Robotaxi:<br>
 
-i)Tesla hasn't got license so far to test Autonomous vehicle in California yet. It only takes 30 days to get that license(https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/autonomous-vehicle-testing-permit-holders/)
-ii)Tesla has released v12.5 
+i)Tesla hasn't got license so far to test Autonomous vehicle in California yet. It only takes 30 days to get that license(https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/autonomous-vehicle-testing-permit-holders/)<br>
+ii)Tesla has released v12.5<br> 
+iii)For getting Robotaxi license , Tesla needs to get permission from utility commision and DMV. The first step is<br> 
+         &emsp;&emsp;&emsp;i)unpaid rides with a safety driver - Tesla got this permission in Mar 20,2025,<br> 
+        &emsp;&emsp;&emsp;ii)paid rides with a safety driver and <br>
+       &emsp;&emsp;&emsp;iii)paid rides with no driver at all.<br>
 
 Chinese EV's currently in testing Saike Technology,Baidu,Auto X,Pony.ai<br>
 
