@@ -36,5 +36,12 @@ Don't invest in trendy(fashion) related companies , as we never know when the fa
 
 <img width="2549" height="1115" alt="Megatrends" src="https://github.com/user-attachments/assets/81567eb6-8d8c-4ea4-8281-014a11f23562" />
 
+## Criterias to choose stock : <br>
+
+Stock Screeners: <br>
+  -> Stock Exchange : NYSE <br>
+  -> Revenue 5Y CAGR  -> 15% min <br>
+  -> Revenue on Invested Capital -> 20% min <br>
+
 
 
