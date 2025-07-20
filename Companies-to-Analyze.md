@@ -32,3 +32,9 @@ Don't invest in trendy(fashion) related companies , as we never know when the fa
 # Companies based on Operating Expenses by sector: <br>
 ![Screenshot 2024-03-08 at 7 12 17 AM](https://github.com/VijayIndia/StockNews/assets/15185122/5ded7128-342d-46c2-8050-c94e786a7653)
 
+## Innovation Sectors list shared by feroldi : <br>
+
+<img width="2549" height="1115" alt="Megatrends" src="https://github.com/user-attachments/assets/81567eb6-8d8c-4ea4-8281-014a11f23562" />
+
+
+
