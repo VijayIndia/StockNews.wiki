@@ -1,7 +1,7 @@
 Order of Choosing Companies:
 
 i)Whichever stocks are earning and profit well <br>
-ii)Whether those stocks are in Stage 3/4 <br>
+ii)Whether those stocks are in Stage 4/5 (Operating Leverage/Capital Return) <br>
 iii)Identify Key metrics for those Stocks <br>
 iv)Check whether those Key Metrics will keep on increasing<br>
 v)Identify whether they are involved with any fraudelant activities <br>
