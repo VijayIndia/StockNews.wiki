@@ -13,3 +13,7 @@ Analyst reports are present in
 
 &emsp;&emsp;&emsp;i)Fiedility<br>
 &emsp;&emsp;&emsp;ii)Morning Star<br>
+
+# Difficult level to research Stock from Business stage,Valuation :
+
+<img width="978" height="554" alt="Screenshot 2025-07-24 at 5 33 43 PM" src="https://github.com/user-attachments/assets/0d8ad180-b39e-4696-b207-ddbb419ee7ff" />
