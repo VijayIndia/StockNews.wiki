@@ -10,3 +10,8 @@ v)Retail Square foot (i.e Revenue/Retail Square foot should be growing which den
 
 i)Ads<br>
 ii)Credit Card Sharing revenue (Ex: Target Red Credit Card)<br>
+
+
+# Companies selected for First round: 
+
+i)Performance Food Group Company (PFGC)<br>
