@@ -61,7 +61,6 @@ SEMR | Yes (1%) |  
 SMLR | Yes (1%) |  
 VVOS | Yes (1%) |  
 ZM | Yes (1%) |  
-Cash |   | Yes (27.61%)
 DUOL |   | Yes (6.17%)
 RKLB |   | Yes (6.13%)
 UBER |   | Yes (5.66%)
