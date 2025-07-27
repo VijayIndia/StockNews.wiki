@@ -29,6 +29,8 @@ Margins | • Above Average<br>• Stable<br> • Expanding | • Below Average<
 
 # Comparing Multiples 
 
-• Comparing multiples to its `competitors` <br>
-• Comparing multiples to `sector average` <br>
-• Comparing to itself the `same business` over time <br>
+Comparison Method | Best Suited For | Description | When to Use
+-- | -- | -- | --
+Compare to Itself Over Time | 'Category of One' Companies | Track historical valuation trends of the same business | • Unique business model<br>• No meaningful comparables<br>• Pioneering new market
+Compare to Sector Average | Companies with Sector Peers | Benchmark against broader industry average | • Fits clearly into established industry<br>• Multiple comparable companies exist<br>• Standard industry practices
+Compare to Direct Competitors | Companies with Direct Comparables | Compare to most similar companies | • Business model matches<br>• Company size similar<br>• Growth stage aligned<br>• Market dynamics identical
