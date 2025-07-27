@@ -1,0 +1,34 @@
+# Multiple to use in each Stages :
+
+
+Growth Stage | Primary Valuation Metrics | Secondary Valuation Metrics | Rationale
+-- | -- | -- | --
+Startup Phase | Price to Sales | - | Revenue focus as profits may be minimal or negative
+HyperGrowth Phase | Price to Sales | - | Continued revenue focus during rapid expansion
+Self Funding | Price to Sales | Price to Gross Profit | Operating profit not optimized yet, so gross profit becomes relevant
+Operating Leverage | Price to Forward Earnings | Price to Free Cash Flow | Not optimized for trailing earnings, forward-looking metrics preferred
+Capital Return | Price to Trailing Earnings | Price to Free Cash Flow | Mature operations with consistent trailing performance
+Decline | Price to Trailing Earnings | Price to Free Cash Flow | Focus on current profitability and cash generation
+
+# Avg Multiple of Index : 
+
+Index | Median P/S Ratio | Median P/E Ratio | Median P/FCF Ratio
+-- | -- | -- | --
+Dow Jones | 2.7 | 27 | 22
+S&P 500 | 3.0 | 27 | 26
+Nasdaq 100 | 6.0 | 35 | 35
+Russell 2000 | 2.0 | 96 | 37
+
+# Companies differ in multiple 
+
+Business Metric | Deserves A Higher Than Average Multiple | Deserves A Lower Than Average Multiple
+-- | -- | --
+Revenue | • Recurring<br>• Predictable<br>• Recession-Proof | • Non-Recurring<br>• Unpredictable<br>• Cyclical
+Growth | • Above Average<br>• Growing Market<br>• Expanding Possibilities | • Low or Negative<br>• Shrinking Market<br>• Moat Under Attack
+Margins | • Above Average<br>• Stable<br> • Expanding | • Below Average<br>• Unpredictable<br> • Declining<br>
+
+# Comparing Multiples 
+
+• Comparing multiples to its `competitors` <br>
+• Comparing multiples to `sector average` <br>
+• Comparing to itself the `same business` over time <br>
