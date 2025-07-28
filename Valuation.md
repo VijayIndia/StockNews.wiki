@@ -7,7 +7,7 @@ Growth Stage | Primary Valuation Metrics | Secondary Valuation Metrics | Rationa
 Startup Phase | Price to Sales | - | Revenue focus as profits may be minimal or negative
 HyperGrowth Phase | Price to Sales | - | Continued revenue focus during rapid expansion
 Self Funding | Price to Sales | Price to Gross Profit | Operating profit not optimized yet, so gross profit becomes relevant
-Operating Leverage | Price to Forward Earnings | Price to Free Cash Flow | Not optimized for trailing earnings, forward-looking metrics preferred
+Operating Leverage | Price to Forward Earnings | Price to Forward Free Cash Flow | Not optimized for trailing earnings, forward-looking metrics preferred
 Capital Return | Price to Trailing Earnings | Price to Free Cash Flow | Mature operations with consistent trailing performance
 Decline | Price to Trailing Earnings | Price to Free Cash Flow | Focus on current profitability and cash generation
 
