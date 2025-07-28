@@ -41,6 +41,11 @@ Choosing Valuation Mindset Spectrum based on the following factors :<br>
 &emsp;&emsp;&emsp;&emsp;iii)Bargain Hunter<br>
 &emsp;&emsp;&emsp;&emsp;iv)Upside vs Downside<br>
 
+**Identifying Business Growth Cycle :**<br>
+
+<img width="1055" height="432" alt="Screenshot 2025-07-27 at 8 29 32 PM" src="https://github.com/user-attachments/assets/181add39-ad3b-48b4-9afa-5ccf2e932393" />
+
+ 
 **Mapping between Investing style to Valuation Methodology:** <br>
 
 Type of Investors|Valuation Methodology|Notable People
