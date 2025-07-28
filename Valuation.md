@@ -35,3 +35,7 @@ Comparison Method | Best Suited For | Description | When to Use
 Compare to Itself Over Time | 'Category of One' Companies | Track historical valuation trends of the same business | • Unique business model<br>• No meaningful comparables<br>• Pioneering new market
 Compare to Sector Average | Companies with Sector Peers | Benchmark against broader industry average | • Fits clearly into established industry<br>• Multiple comparable companies exist<br>• Standard industry practices
 Compare to Direct Competitors | Companies with Direct Comparables | Compare to most similar companies | • Business model matches<br>• Company size similar<br>• Growth stage aligned<br>• Market dynamics identical
+
+# Common Multiple Tools url :
+
+[COMMUNITY: Common Multiples Tool](https://docs.google.com/spreadsheets/d/1rw82dVNn8K_uO7c-EK4drNo-S8nXDcQpxzTqiEQ4IQw/edit?gid=1606551021#gid=1606551021) (vijayjobemailid acc)<br>
