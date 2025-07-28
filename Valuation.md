@@ -1,5 +1,6 @@
 # Multiple to use in each Stages :
 
+Multiple analysis is a great way for figuring out which company is a better buy among competitors but it doesn't say whether its a better price to buy the stock.<br>
 
 Growth Stage | Primary Valuation Metrics | Secondary Valuation Metrics | Rationale
 -- | -- | -- | --
