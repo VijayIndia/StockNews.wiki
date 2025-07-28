@@ -1,6 +1,8 @@
 # Multiple to use in each Stages :
 
-Multiple analysis is a great way for figuring out which company is a better buy among competitors but it doesn't say whether its a better price to buy the stock.<br>
+i)Multiple analysis is a great way for figuring out which company is a better buy among competitors but it doesn't say whether its a better price to buy the stock.<br> 
+ii)When current Multiple is in the range of Median Multiple only in those scenarios, we needed to make use of multiples, in other scenarios don't use multiples for valuation.Ex: You can only invest in the range of median multiple 34.5 , not during +115 or -108 <br>
+<img width="1184" height="484" alt="Screenshot 2025-07-27 at 10 06 15 PM" src="https://github.com/user-attachments/assets/f49298a9-4da4-43f0-afb5-eced0dd1c826" />
 
 Growth Stage | Primary Valuation Metrics | Secondary Valuation Metrics | Rationale
 -- | -- | -- | --
