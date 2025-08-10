@@ -22,3 +22,12 @@ v)Add Valuation filters based on multiples<br>
 
 
 i)Docker Desktop(locally installed) -> Superset Docker image -> Mysql Connector -> mysql(locally installed) 
+
+
+**Taking Backup from Superset using Export Command:**<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Currently Superset UI download and import is not working because its downloading file as a yaml files in a folder , whereas import expects json files in a zip . so instead we are using the following command <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Step 0 : Login to superset bash and go to cd /tmp<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Step 1:** superset export-dashboards<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Step 2: docker cp /tmp/dashboard_export_20250810T145605.zip /Users/vijay/Downloads/chart_export_20250810T065457 <br>
+ 
+**Importing the Superset file to create new Dashboard :** <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;superset import-dashboards -p /tmp/dashboard_export_20250810T145605.zip -u admin <br>
