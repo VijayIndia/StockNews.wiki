@@ -31,3 +31,7 @@ i)Docker Desktop(locally installed) -> Superset Docker image -> Mysql Connector 
  
 **Importing the Superset file to create new Dashboard :** <br>
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;superset import-dashboards -p /tmp/dashboard_export_20250810T145605.zip -u admin <br>
+
+# High Level Design :<br>
+
+Hit finchat Url -> Chrome extension scraps and downloads page -> Converts Html to Nosql json -> Converts to MySql -> Populate data in Superset
