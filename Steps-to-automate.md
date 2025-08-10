@@ -19,3 +19,6 @@ iv)Add filters such as<br>
      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Revenue on Invested Capital -> 20% min<br>
 
 v)Add Valuation filters based on multiples<br>
+
+
+i)Docker Desktop(locally installed) -> Superset Docker image -> Mysql Connector -> mysql(locally installed) 
