@@ -13,7 +13,8 @@ Companies that are busy misleading the IRS are usually are usually misleading th
 &emsp;&emsp;2)Depending on acquisitions to grow - when having more cashflow is fine , but for acquisition if they increase debt or dilute their stock then its bad<br>
 &emsp;&emsp;3)Company investing in an totally different kind of business . Ex: Theatre chain investing in gold mining company<br>
 &emsp;&emsp;4)Company which has High debt to equity and Net Profit is still red , whereas the company is buying fixed assets of significant value.These companies will file bankruptcy and will be acquired by founders for a lesser price.<br>
-&emsp;&emsp;5)If the Account receivables are growing faster than the revenue,that means company is not caring about the money to be paid<br>
+&emsp;&emsp;5)If the Account receivables are growing faster than the revenue, that means company is not caring about the money to be paid<br>
+&emsp;&emsp;6)Whenever a CFO departs and if he is not retiring then the stock will tank as CFO has better sense of numbers than anybody else at the company , he might depart if business is heading in wrong direction or problems with financial reporting<br>
 
 
 
