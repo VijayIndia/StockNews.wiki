@@ -6,6 +6,10 @@
 &nbsp;&nbsp;This is able to read data from website(authenticated sites, as our chrome had login sessions of those authenticated sites)<br>
 &nbsp;&nbsp;iii)Will use MCP server to connect to Local DB and query using Claude. Table Design yet to be finalized.<br>
 
+**Phase 2:**<br>
+&nbsp;&nbsp;i)We can create a "Project" in Claude and entire context of that project is loaded while thinking<br>
+&nbsp;&nbsp;ii)Select search using "Research" which will do deep-thinking <br>
+&nbsp;&nbsp;iii)Use "Control Chrome" Connector and share the fool urls in this and do Research in a Project context.So entire context is maintained<br>
 
 **Phase 2:**<br>
 &nbsp;&nbsp;i)Find Patterns based on the articles<br>
