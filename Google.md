@@ -27,3 +27,10 @@ vii)Google TPU's are energy efficient and best suited for Tensorflow,Its compara
 
 **Bads:**<br>
 &emsp;&emsp;&emsp;Ad Revenue making companies should of a concern(Aswath Damodaran)<br>
+
+
+|Difficulty Tier|Symptoms|
+|--|--|
+|Tier-1|i)Snap Earnings guidance warnings<br> ii)Consumer Discretionary sector Weakness<br>iii)Azure Cloud acceleration<br>|
+|Tier-2|i)Meta's Price-per-ad metrics decline<br>ii)AWS growth decline<br>iii)Tiktok search Advertising Expansion<br>iv)Declining Consumer Confidence<br>|
+|Tier-3|i)Regulatory Antitrust actions<br> ii)OpenAI partnership instability<br> iii)Enterprise Spending cuts<br> iv)Interest rate increase<br>|
