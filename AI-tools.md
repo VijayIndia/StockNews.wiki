@@ -13,5 +13,10 @@
 &nbsp;&nbsp;iii)Use "Control Chrome" Connector and share the fool urls in this and do Research in a Project context.So entire context is maintained along with using better models like "Opus 4.1"<br>
 &nbsp;&nbsp;iv)As opening all the urls and doing Scrapping is not done at runtime , i wanted to scrap these articles and upload to the project , As inorder to scrap these articles - I can open multiple Claude Desktop instances by using open -n -a "Claude" --args --new-instance<br>
 
+
+# Existing Problems : 
+   i)Scrapping the urls from fool and SA site<br>
+  ii)Loading that url and scrapping that article context not able to do it in parallel<br> 
+
 **Phase 2:**<br>
 &nbsp;&nbsp;i)Find Patterns based on the articles<br>
