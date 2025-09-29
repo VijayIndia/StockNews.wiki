@@ -15,8 +15,10 @@
 
 
 # Existing Problems : 
-   i)Scrapping the urls from fool and SA site<br>
   ii)Loading that url and scrapping that article context not able to do it in parallel<br> 
 
 **Phase 2:**<br>
 &nbsp;&nbsp;i)Find Patterns based on the articles<br>
+
+i)Decided to use "Control Chrome" to extract Urls from fool and SA site as it requires to click button- <br>
+i)Decided to use "Playwright" to extract Contents from this site as its a static page <br>
