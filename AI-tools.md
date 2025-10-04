@@ -17,7 +17,10 @@
 **Context Window :**<br>
       &nbsp;&nbsp;i)Context Window has a limited size ,so only quality contents can be uploaded to project<br>
      &nbsp;&nbsp;ii)Repetitive Content needed to be avoided from being stored <br>
-    &nbsp;&nbsp;iii)Content needed to be stored 
+    &nbsp;&nbsp;iii)Content needed to be stored <br>
+    &nbsp;&nbsp;iv)Maintaining Large context window is a challenge <br>
+           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Google Drive - Only through RAG search which searches only by keywords<br>
+           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Embedding data in chromaDB - Need to try<br>
 
 Claude Desktop | Claude Code | Claude Web UI
 --|---|--
