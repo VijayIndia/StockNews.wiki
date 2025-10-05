@@ -41,3 +41,11 @@ To open multiple Claude Desktop instance "open -n -a "Claude" --args --new-insta
 # Existing Problems : 
   ii)Loading that url and scrapping that article context not able to do it in parallel<br>
 
+
+# Chroma DB : 
+ i) Its a Vector DB which can be interacted with Claude via MCP. Advantage of using Vector DB is it uses semantic search(it searches Same word with similar meaning)<br>
+ii)Loading data and retrieval from this DB is usual<br>
+iii)Tagging required for our articles requires a lot of work to use Transformers<br>
+
+
+
