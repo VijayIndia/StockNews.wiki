@@ -65,3 +65,10 @@ NVIDIA DGX™ H100
 Nvidia A100, 
 Nvidia A30, 
 Nvidia H100
+
+
+**Google TPU :** <br> 
+   &nbsp;&nbsp;&nbsp;Micron Technology(MU) - Supply Memory for TPU<br>
+   &nbsp;&nbsp;&nbsp;Lumentum(LITE)        - Optical Network (i.e OCS(Optical Computer Switch, but OCS is still in early stages on Nov 2025))<br>
+   
+ 
