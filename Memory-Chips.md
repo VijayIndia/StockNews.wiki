@@ -17,6 +17,6 @@ Stock Name | Role | Notes
 --|--|--
 Micron |Supplier|**Versions :**<br><br> HBM3E - Previous generation<br> HBM4 ramps(Latest) - 36 GB 12 high product , 48 GB 16 high Variant<br>HBM4E -Higher version beyond HBM4<br>
 Samsung Electronics|Supplier|
-Sk hynix|Supplier|
+Sk hynix|Supplier|Planning for US listing to raise $14B<br>
 Nvidia |Buyer from MU| 
 
