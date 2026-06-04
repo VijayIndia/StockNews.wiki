@@ -28,7 +28,7 @@ Samsung  - 28% , Outsourced - <br>
 Micron   - 18% , DRAM,base die for HBM4 , but planning to outsource base die<br>
 
 
-** DRAM:**
+**DRAM:**
 
 Stock Name | Role | Adv | DisAdv | Notes
 --|--|--|--|--
@@ -45,7 +45,7 @@ Micron|Vendor|||
 
  Agents needed to communicate among each other which will internally need memory.<br>
 
-**Bust Cycle:** 
+**Bust Cycle:**<br> 
     i)Last happened in 2018-19<br>
     ii)There are only 3 ways to address Memory shortage<br>
          &emsp;&emsp;&emsp;a)Software - Compression<br>
