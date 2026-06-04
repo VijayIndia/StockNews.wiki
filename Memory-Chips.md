@@ -41,4 +41,23 @@ Stock Name | Role | Adv | DisAdv | Notes
 Micron|Vendor|||
 
 
+**Need for Memory Chips :** 
+
+ Agents needed to communicate among each other which will internally need memory.<br>
+
+**Bust Cycle:** 
+    i)Last happened in 2018-19<br>
+    ii)There are only 3 ways to address Memory shortage<br>
+         &emsp;&emsp;&emsp;a)Software - Compression<br>
+         &emsp;&emsp;&emsp;b)Reducing Quantization<br>
+
+**Business:**
+
+i)They dont build factories, as it requires a lot of Capex, takes more than an year to build.If Memory shortage gets over within that timeframe, then the factory is useless.<br>
+ii)As Capacity(factories) are not gonna increase , So They increase the price of RAM , so Net profit is high for this company<br>
+
+
+
+
+
 
