@@ -21,6 +21,17 @@ iii)Copying HBM4 is impossible, Its difficult to even copy competitors HBM becau
 iv)Earlier SK Hyinx had max share of 10% to each customer,but now Nvidia holds more than 27% and hyperscalers contribute to next level.<br>
 v)
 
+**Disadvantages of SK Hyinx :**
+
+i)Sk Hyinx(10 Gbps,2.6 TB/s) Hbm4 Speed and Bandwidth Speed is lower than Samsung(11.7 GBPS,3.0 TB/S) and Micron(>11 Gbps,>2.8 TB/s).Samsung HBM4 <br>
+ii)
+
+Name |Sk Hyinx|Samsung Electronics|Micron|Notes
+--|---|--|--|--
+Pin Speed per pin|10–11.7 Gbps|11.7 Gbps, up to 13 Gbps|>11 Gbps|aaa
+HBM Bandwidth/Throughput ||||HBM Bandwidth = Pin Speed × Number of Pins (interface width)
+Yield ||||
+Advantage|First Mover Advantage<br> Got Qualified first and Nvidia designed based on it<br>||||
 
 **Memory Parts:**
 
