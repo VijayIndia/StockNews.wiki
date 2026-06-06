@@ -38,10 +38,11 @@ HBM Bandwidth/Throughput ||||HBM Bandwidth = Pin Speed × Number of Pins (interf
 Yield ||||
 Advantage|First Mover Advantage<br> Got Qualified first and Nvidia designed based on it<br>|HBM4 couldn't meet speed demands , they outsourced basedie and increased pinspeed which took 9 months for that redesign, so they lost the contract|Their Yield is lower than SK hyinx so they got lesser contract||
  
-Memory cost is almost 50% of GPU cost:<br>
+**HBM cost is almost 7.5% of GPU cost (even though Overall cost is around 50%):**<br>
 
 <img width="709" height="408" alt="Memory" src="https://github.com/user-attachments/assets/fc41d863-6e62-49a8-8a3d-7857d0f0586b" />
 
+HBM 36 GB(1 unit) Cost - $560(i.e $15.5/GB) which will be 330,000 for 20.7 TB for Entire 72 GPU rack<br>
 
 **Memory Parts:**
 
@@ -110,7 +111,13 @@ i)They dont build factories, as it requires a lot of Capex, takes more than an y
 ii)As Capacity(factories) are not gonna increase , So They increase the price of RAM , so Net profit is high for this company<br>
 
 
+-----
+i)what is this AMD's Instinct MI455X accelerator 
 
+ii)Can you explain this 
 
+Memory now accounts for 26% of the entire NVL72 system cost, with a total estimated Bill of Materials of $7.8 million — driven by a 435% surge in memory expenses for HBM4 and LPDDR5X combined, totaling ~$2M per rack.
+
+iii)
 
 
