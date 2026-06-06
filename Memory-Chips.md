@@ -1,6 +1,11 @@
 Memory chips are Cyclical in nature<br>
 
+***
+
 **Importance of Data Warehousing:**
+
+
+***
 
 **Importance of Nvidia:**
 
@@ -8,10 +13,14 @@ i)NVIDIA Vera Rubin is designed for Agentic AI with longer context,Multi-step pr
 ii) 
 
 
+***
+
 **Importance of HBM :**<br>
 <br>
 i)This is Memory at GPU level . This is at MicroChip level. If this memory is removed it will affect the Performance of GPU<br> 
 ii)HBM is part of D-Ram<br>
+
+***
 
 **Importance of Sk Hyinx :** 
 
@@ -21,15 +30,14 @@ iii)Copying HBM4 is impossible, Its difficult to even copy competitors HBM becau
 iv)Earlier SK Hyinx had max share of 10% to each customer,but now Nvidia holds more than 27% and hyperscalers contribute to next level.<br>
 v)
 
+***
+
 **Disadvantages of SK Hyinx :**
 
 i)Sk Hyinx(10 Gbps,2.6 TB/s) Hbm4 Speed and Bandwidth Speed is lower than Samsung(11.7 GBPS,3.0 TB/S) and Micron(>11 Gbps,>2.8 TB/s).Samsung HBM4 <br>
 ii)
 
-**Memory Capacity Requirement :**<br>
-
-1 GPU      -> 288 GB of HBM<br>
-72 GPU per -> 72 GPU * 288 GB -> 20.7 TB of HBM<br>
+***
 
 Name |Sk Hyinx|Samsung Electronics|Micron|Notes
 --|---|--|--|--
@@ -37,12 +45,23 @@ Pin Speed per pin|10–11.7 Gbps|11.7 Gbps, up to 13 Gbps|>11 Gbps|aaa
 HBM Bandwidth/Throughput ||||HBM Bandwidth = Pin Speed × Number of Pins (interface width)
 Yield ||||
 Advantage|First Mover Advantage<br> Got Qualified first and Nvidia designed based on it<br>|HBM4 couldn't meet speed demands , they outsourced basedie and increased pinspeed which took 9 months for that redesign, so they lost the contract|Their Yield is lower than SK hyinx so they got lesser contract||
+***
+
+**Memory Capacity Requirement :**<br>
+
+1 GPU      -> 288 GB of HBM<br>
+72 GPU per -> 72 GPU * 288 GB -> 20.7 TB of HBM<br>
+
+***
  
 **HBM cost is almost 7.5% of GPU cost (even though Overall cost is around 50%):**<br>
 
 <img width="709" height="408" alt="Memory" src="https://github.com/user-attachments/assets/fc41d863-6e62-49a8-8a3d-7857d0f0586b" />
 
-HBM 36 GB(1 unit) Cost - $560(i.e $15.5/GB) which will be 330,000 for 20.7 TB for Entire 72 GPU rack<br>
+HBM 36 GB(1 unit) Cost - $560(i.e $15.5/GB) 
+20.7 TB for Entire 72 GPU rack - 330,000 (15.5 * 20.7 TB)<br>
+
+***
 
 **Memory Parts:**
 
