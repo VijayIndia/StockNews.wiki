@@ -26,12 +26,22 @@ v)
 i)Sk Hyinx(10 Gbps,2.6 TB/s) Hbm4 Speed and Bandwidth Speed is lower than Samsung(11.7 GBPS,3.0 TB/S) and Micron(>11 Gbps,>2.8 TB/s).Samsung HBM4 <br>
 ii)
 
+**Memory Capacity Requirement :**<br>
+
+1 GPU      -> 288 GB of HBM<br>
+72 GPU per -> 72 GPU * 288 GB -> 20.7 TB of HBM<br>
+
 Name |Sk Hyinx|Samsung Electronics|Micron|Notes
 --|---|--|--|--
 Pin Speed per pin|10–11.7 Gbps|11.7 Gbps, up to 13 Gbps|>11 Gbps|aaa
 HBM Bandwidth/Throughput ||||HBM Bandwidth = Pin Speed × Number of Pins (interface width)
 Yield ||||
-Advantage|First Mover Advantage<br> Got Qualified first and Nvidia designed based on it<br>||||
+Advantage|First Mover Advantage<br> Got Qualified first and Nvidia designed based on it<br>|HBM4 couldn't meet speed demands , they outsourced basedie and increased pinspeed which took 9 months for that redesign, so they lost the contract|Their Yield is lower than SK hyinx so they got lesser contract||
+ 
+Memory cost is almost 50% of GPU cost:<br>
+
+<img width="709" height="408" alt="Memory" src="https://github.com/user-attachments/assets/fc41d863-6e62-49a8-8a3d-7857d0f0586b" />
+
 
 **Memory Parts:**
 
@@ -40,6 +50,7 @@ Name|Product Placement| Usage |Company | Reason |Stock
 High Bandwidth Memory(HBM) | Its closest to GPU/accelerator, Its required to feed data at high bandwidth  |AI training/Inference|||
 DRAM  |GPU uses it to load featureMaps,Coverage frames in memory | AI Training| Data Center buildout
 NAND (including SSDs) | | | | 
+
 High Bandwidth Flash(HBF)| | AI Inference| Flash based HBM layer ,Next big thing alongside HBM
 On-chip SRAM| | AI Inference| More on-chip can improve performance , The same beneficiaries as SRAM IP, EDA and Foundries
 |||
