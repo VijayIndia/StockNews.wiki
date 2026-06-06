@@ -54,7 +54,7 @@ Advantage|First Mover Advantage<br> Got Qualified first and Nvidia designed base
 
 ***
  
-**HBM cost is almost 7.5% of GPU cost (even though Overall cost is around 50%):**<br>
+**HBM cost is almost 7.5% of GPU cost (even though Overall cost is around 50%) - Nvidia Revenue comes from GPU+CPU+so many other things:**<br>
 
 <img width="709" height="408" alt="Memory" src="https://github.com/user-attachments/assets/fc41d863-6e62-49a8-8a3d-7857d0f0586b" />
 
