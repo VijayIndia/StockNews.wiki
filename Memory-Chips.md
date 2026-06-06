@@ -1,5 +1,13 @@
 Memory chips are Cyclical in nature<br>
 
+**Importance of Data Warehousing:**
+
+**Importance of Nvidia:**
+
+i)NVIDIA Vera Rubin is designed for Agentic AI with longer context,Multi-step problem solving better than Blackwell<br>
+ii) 
+
+
 **Importance of HBM :**<br>
 <br>
 i)This is Memory at GPU level . This is at MicroChip level. If this memory is removed it will affect the Performance of GPU<br> 
@@ -9,8 +17,9 @@ ii)HBM is part of D-Ram<br>
 
 i)Sk Hyinx has multi-year contract with Nvidia , even though this contract can be terminated any time.This contract is giving first preference for Scarcity<br>
 ii)Only 3 companies are manufacturing HBM4 - Samsung Electronics,Micron. Also Microns HBM4 was rejected and then accepted <br>
-iii)Copying HBM4 is impossible, Its difficult to even copy competitors HBM<br>
-iv)
+iii)Copying HBM4 is impossible, Its difficult to even copy competitors HBM because Yield will go down.Even Micron Yield is very low<br>
+iv)Earlier SK Hyinx had max share of 10% to each customer,but now Nvidia holds more than 27% and hyperscalers contribute to next level.<br>
+v)
 
 
 **Memory Parts:**
