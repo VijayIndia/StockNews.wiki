@@ -1,5 +1,18 @@
 Memory chips are Cyclical in nature<br>
 
+**Importance of HBM :**<br>
+<br>
+i)This is Memory at GPU level . This is at MicroChip level. If this memory is removed it will affect the Performance of GPU<br> 
+ii)HBM is part of D-Ram<br>
+
+**Importance of Sk Hyinx :** 
+
+i)Sk Hyinx has multi-year contract with Nvidia , even though this contract can be terminated any time.This contract is giving first preference for Scarcity<br>
+ii)Only 3 companies are manufacturing HBM4 - Samsung Electronics,Micron. Also Microns HBM4 was rejected and then accepted <br>
+iii)Copying HBM4 is impossible, Its difficult to even copy competitors HBM<br>
+iv)
+
+
 **Memory Parts:**
 
 Name|Product Placement| Usage |Company | Reason |Stock
