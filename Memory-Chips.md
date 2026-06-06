@@ -28,6 +28,15 @@ Samsung  - 28% , Outsourced - <br>
 Micron   - 18% , DRAM,base die for HBM4 , but planning to outsource base die<br>
 
 
+HBM4 is attached to GPU,so it can't be removed 
+
+GPU Memory | CPU Memory
+--|--
+Can't be removed as its Physically Hardwired|Can be removed as its part of Removable slots<br>
+Reducing size would need Chip redesign/Performance Impact|
+
+Vera Rubin -> 22 TB/S of bandwidth provided by 2048 bit HBM4 Interface<br>
+
 **DRAM:**
 
 Stock Name | Role | Adv | DisAdv | Notes
