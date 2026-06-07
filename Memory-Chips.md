@@ -1,3 +1,4 @@
+Korea Discount <br>
 Memory chips are Cyclical in nature<br>
 Same Wafer Capacity is allocated between DDR5 and HBM Capacity,which causes scarcity in DDR5 and HBM is also in demand<br>
 P/E is not considered for Memory business as its cyclical , so its measured in Free cash Flow , 30 x FCF itself is expensive<br>  
