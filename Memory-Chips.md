@@ -1,4 +1,5 @@
 Memory chips are Cyclical in nature<br>
+Same Wafer Capacity is allocated between DDR5 and HBM Capacity,which causes scarcity in DDR5 and HBM is also in demand<br>
 
 ***
 
@@ -149,5 +150,9 @@ ii)Can you explain this 
 Memory now accounts for 26% of the entire NVL72 system cost, with a total estimated Bill of Materials of $7.8 million — driven by a 435% surge in memory expenses for HBM4 and LPDDR5X combined, totaling ~$2M per rack.
 
 iii)
+
+***
+
+
 
 
