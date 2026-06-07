@@ -58,8 +58,19 @@ Advantage|First Mover Advantage<br> Got Qualified first and Nvidia designed base
 
 <img width="709" height="408" alt="Memory" src="https://github.com/user-attachments/assets/fc41d863-6e62-49a8-8a3d-7857d0f0586b" />
 
-HBM 36 GB(1 unit) Cost - $560(i.e $15.5/GB) 
+HBM 36 GB(1 unit) Cost - $560(i.e $15.5/GB)<br> 
 20.7 TB for Entire 72 GPU rack - 330,000 (15.5 * 20.7 TB)<br>
+
+
+DRAM Sub-segment |2025 Annualized | Q1 2026/quarter | Annualized
+-- |--|-- | --
+HBM4 + HBM3E (AI Datacenter) | |~$14.5B | ~$58B (Verified)
+DDR5 Server | | ~$5.8B | ~$23B
+LPDDR5X Mobile | |~$3.4B | ~$14B
+GDDR7 + other | |~$2.8B | ~$11B
+Total DRAM | |~$26.5B/quarter | ~$106B/year
+
+
 
 ***
 
