@@ -153,6 +153,12 @@ iii)
 
 ***
 
+**CPU side Memory :**
+
+LPDDR5X | DDR5
+--|--
+Nvidia Vera CPU Memory| AWS MI300X servers 
+AWS Trainium/Inferentia |  Traditional CPU Memory
 
 
 
