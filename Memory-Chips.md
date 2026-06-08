@@ -1,3 +1,9 @@
+photonics , optical networking <br>
+aaoi stock 324 million transceiver backlog 
+
+***
+
+
 Korea Discount <br>
 Memory chips are Cyclical in nature<br>
 Same Wafer Capacity is allocated between DDR5 and HBM Capacity,which causes scarcity in DDR5 and HBM is also in demand<br>
