@@ -57,9 +57,9 @@ They believe on Renewable energy,so they can't move to non-renewable energy<br>
  
 Count|State|Power Capacity|Status | Power Supplier | Power Cost
 --|---|---|--|--|--
-1 | Texas|750 MW|Active|ERCOT  |$0.02 - $0.04 kwh
-1 | Texas|1400|Energized|ERCOT |$0.02 - $0.04 kwh
-1 | Texas|600|Inprogress|ERCOT |$0.02 - $0.04 kwh
+1 | Texas|750 MW|Active|ERCOT  |$0.02 - $0.04 kwh(This is not correct)
+1 | Texas|1400|Energized|ERCOT |$0.02 - $0.04 kwh(This is not correct)
+1 | Texas|600|Inprogress|ERCOT |$0.02 - $0.04 kwh(This is not correct)
 3 | BC,Canada | 160 MW | Active|Water grid | $0.03–$0.04/kWh
 1 | Oklahoma |1600 MW|2028 Pipeline|
     
