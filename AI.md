@@ -51,6 +51,14 @@ Land        →  Substation    →   Energized   →  Data Halls Built  →  GPU
 Acquired       Constructed       (grid        & Commissioned         & Commissioned      (Revenue
                                  connected)                                               Generating)
 
+DataCenter Companies :
+
+i)IREN<br>
+ii)Coreweave<br>
+iii)Google<br>
+iv)Microsoft<br>
+v)
+
 **IREN :**
 
 They believe on Renewable energy,so they can't move to non-renewable energy<br>
@@ -71,15 +79,27 @@ They are located near Population areas and mostly used for Inference purposes<br
 They are all rental properties and power is leased<br>
 Total Capacity is 1 GWH
 
+**Power Supply :** 
+
+i) - ,
+|Power Type|Companies involved|Cost|Power generated|Currently Operated|
+|---|--|--|--|---|
+|Gas Turbine|GE(Major),Caterpillar|250 million|385 MW|Microsoft bought 7,OpenAI bought 1 GW,Also XAI colassus has bought it|
+
 **Bloom Energy:**
 
 Company Name | Power Capacity | Status
 --|--|-- 
 Equinix|100+ MW | Active
-Oracle| |
+Oracle|2.8 GW|
 AEP(for AWS)|upto 1 GW|
-Google||
 Coreweve|14 MW|Only pilot done
+
+Company|Power Source|
+--|--|--
+Google||
+Microsoft||
+
 
 
 
