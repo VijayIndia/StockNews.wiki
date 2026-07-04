@@ -32,4 +32,26 @@ AI Companies : <br>
 
  &emsp;&emsp;&emsp;i)SoundHound AI - Nvidia invested company<br>
 &emsp;&emsp;&emsp;ii)Perplexity AI - Amazon invested company<br>
+
+AI Memory : <br>
+
+2 kinds of Memory <br>
+   i)GPU memory - HBM, NAND <br>
+  ii)CPU memory -  <br>
+
+i)All memory components requires Wafers and fabs to be built which takes years to built<br>
+ii)
+
+
+Data Centers:<br>
+
+**IREN :**
+
+Count|State|Power Capacity|Status
+--|---|---|--
+1 | Texas|750 MW|Active
+1 | Texas|1400|Energized
+1 | Texas|600|Inprogress
+3 | BC,Canada | 160 MW | Active
+1 | Oklahoma |1600 MW|2028 Pipeline
     
