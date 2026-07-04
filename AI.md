@@ -65,6 +65,21 @@ Count|State|Power Capacity|Status | Power Supplier | Power Cost
 3 | BC,Canada | 160 MW | Active|Water grid | $0.03–$0.04/kWh
 1 | Oklahoma |1600 MW|2028 Pipeline|
     
-**Coreweave : **
+**Coreweave :**
 
-1 GWH
+They are located near Population areas and mostly used for Inference purposes<br>
+They are all rental properties and power is leased<br>
+Total Capacity is 1 GWH
+
+**Bloom Energy:**
+
+Company Name | Power Capacity | Status
+--|--|-- 
+Equinix|100+ MW | Active
+Oracle| |
+AEP(for AWS)|upto 1 GW|
+Google||
+Coreweve|14 MW|Only pilot done
+
+
+
