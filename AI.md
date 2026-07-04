@@ -82,9 +82,9 @@ Total Capacity is 1 GWH
 **Power Supply :** 
 
 i) - ,
-|Power Type|Companies involved|Cost|Power generated|Currently Operated|
+|Power Type|Companies involved|Cost per Turbine|Power generated per Turbine|Currently Operated|Dedicated Turbines for AI Datacenters
 |---|--|--|--|---|
-|Gas Turbine|GE(Major),Caterpillar,Simens,Mistubshi| 250 million|385 MW|Microsoft bought 7,OpenAI bought 1 GW,Also XAI colassus has bought it|
+|Gas Turbine|GE(Major)| 250 million|385 MW|Microsoft bought 7,OpenAI bought 1 GW,Also XAI colassus has bought it|20% of overall Capacity
 
 **Bloom Energy:**
 
