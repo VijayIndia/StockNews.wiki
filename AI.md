@@ -54,6 +54,8 @@ Acquired       Constructed       (grid        & Commissioned         & Commissio
 **IREN :**
 
 They believe on Renewable energy,so they can't move to non-renewable energy<br>
+They own land and are located far away from population<br>
+They are mainly used for Training purpose<br>
  
 Count|State|Power Capacity|Status | Power Supplier | Power Cost
 --|---|---|--|--|--
@@ -63,3 +65,6 @@ Count|State|Power Capacity|Status | Power Supplier | Power Cost
 3 | BC,Canada | 160 MW | Active|Water grid | $0.03–$0.04/kWh
 1 | Oklahoma |1600 MW|2028 Pipeline|
     
+**Coreweave : **
+
+1 GWH
