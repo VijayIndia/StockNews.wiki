@@ -84,7 +84,7 @@ Total Capacity is 1 GWH
 i) - ,
 |Power Type|Companies involved|Cost|Power generated|Currently Operated|
 |---|--|--|--|---|
-|Gas Turbine|GE(Major),Caterpillar|250 million|385 MW|Microsoft bought 7,OpenAI bought 1 GW,Also XAI colassus has bought it|
+|Gas Turbine|GE(Major),Caterpillar,Simens,Mistubshi| 250 million|385 MW|Microsoft bought 7,OpenAI bought 1 GW,Also XAI colassus has bought it|
 
 **Bloom Energy:**
 
