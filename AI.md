@@ -100,6 +100,8 @@ Solar Energy Plant.The reason why Solar Energy wont be a good choice because<br>
 &nbsp;&nbsp;&nbsp;ii)it wont be avilable during winter<br>
 &nbsp;&nbsp;&nbsp;iii)it requires a lot of space<br>
 
+Even Tesla didn't use Solar Power for its Datacenters<br>
+
 **Bloom Energy:**
 
 Company Name | Power Capacity | Status
