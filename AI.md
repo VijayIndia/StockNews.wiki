@@ -83,12 +83,14 @@ Total Capacity is 1 GWH
 
 **Power Supply :** 
 
+US exports a lot of Natural gas, so because of its surplous resources natural gas can be used as a fuel for powering whereas Hydrogen is expensive so its very rare that someone will use hydrogen as a fuel.<br> 
+
 i) Different ways to get Power Supply
 
 |Power Type|Companies involved|Cost per Turbine|Power generated per Turbine|Currently Operated|Dedicated Turbines for AI Datacenters
 |---|--|--|--|---|--|
 |Gas Turbine|GE(Major)| 250 million|385 MW|Microsoft bought 7,OpenAI bought 1 GW,Also XAI colassus has bought it|5 GW(20% of overall Capacity 20 GW capacity)
-|Gas Turbine|||
+|Gas Turbine|Siemens Energy||
 
 **Bloom Energy:**
 
