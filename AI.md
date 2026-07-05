@@ -53,11 +53,13 @@ Acquired       Constructed       (grid        & Commissioned         & Commissio
 
 DataCenter Companies :
 
-i)IREN<br>
-ii)Coreweave<br>
-iii)Google<br>
-iv)Microsoft<br>
-v)
+&nbsp;&nbsp;&nbsp;i)IREN<br>
+&nbsp;&nbsp;&nbsp;ii)Coreweave<br>
+&nbsp;&nbsp;&nbsp;iii)Google<br>
+&nbsp;&nbsp;&nbsp;iv)Microsoft<br>
+&nbsp;&nbsp;&nbsp;v)
+
+Ref : https://cleanview.co/
 
 **IREN :**
 
@@ -81,10 +83,12 @@ Total Capacity is 1 GWH
 
 **Power Supply :** 
 
-i) - ,
+i) Different ways to get Power Supply
+
 |Power Type|Companies involved|Cost per Turbine|Power generated per Turbine|Currently Operated|Dedicated Turbines for AI Datacenters
-|---|--|--|--|---|
-|Gas Turbine|GE(Major)| 250 million|385 MW|Microsoft bought 7,OpenAI bought 1 GW,Also XAI colassus has bought it|20% of overall Capacity
+|---|--|--|--|---|--|
+|Gas Turbine|GE(Major)| 250 million|385 MW|Microsoft bought 7,OpenAI bought 1 GW,Also XAI colassus has bought it|5 GW(20% of overall Capacity 20 GW capacity)
+|Gas Turbine|||
 
 **Bloom Energy:**
 
