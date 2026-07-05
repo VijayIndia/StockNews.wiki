@@ -95,7 +95,10 @@ i) Different ways to get Power Supply
 
 **T1-Energy:**
 
-Solar Energy Plant<br>
+Solar Energy Plant.The reason why Solar Energy wont be a good choice because<br> 
+&nbsp;&nbsp;&nbsp;i)it wont be available 24/7<br>
+&nbsp;&nbsp;&nbsp;ii)it wont be avilable during winter<br>
+&nbsp;&nbsp;&nbsp;iii)it requires a lot of space<br>
 
 **Bloom Energy:**
 
