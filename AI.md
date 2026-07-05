@@ -91,6 +91,7 @@ i) Different ways to get Power Supply
 |---|--|--|--|---|--|
 |Gas Turbine|GE(Major)| 250 million|385 MW|Microsoft bought 7,OpenAI bought 1 GW,Also XAI colassus has bought it|5 GW(20% of overall Capacity 20 GW capacity)
 |Gas Turbine|Siemens Energy||
+|T1-Energy||||||
 
 **Bloom Energy:**
 
